@@ -1,0 +1,12 @@
+# 작성 양식 예시. 실제 소식이 아님. draft: true인 글은 공개 화면에 나오지 않는다.
+# 새 글은 이 파일을 복사해 draft 줄을 지우고 채운다.
+# price: 무료 / 일부 유료 / 유료 / 해당 없음
+draft: true
+title: "(예시) 직접 쓴 한국어 제목이 들어가는 자리"
+summary: "(예시) 원문을 확인하고 내 말로 쓴 한두 문장 요약."
+url: "https://example.com/original"
+source: "출처 이름"
+date: "2026-12-10"
+price: "무료"
+use: "(예시) 과제 자료 정리, 회의록 요약처럼 쓸 곳"
+tried: false

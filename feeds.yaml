@@ -1,0 +1,17 @@
+# enabled: 로컬 수집 여부(생략하면 켜짐). publish: 이용 조건상 공개 목록에 실어도 되는 출처만 true.
+# terms/checked: 확인한 약관 주소와 날짜. 법률 자문 아님.
+sources:
+  # 출처 표시, 원문 링크, 제목 그대로, 피드에 광고 금지 조건
+  - {name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/", category: news, lang: en, publish: true, terms: "https://techcrunch.com/rss-terms-of-use/", checked: "2026-12-10"}
+  # RSS 재게시 규정 없음(자동 추출·배포 제한 일반 조항 있음)
+  - {name: OpenAI, url: "https://openai.com/news/rss.xml", category: official, lang: en, publish: false, terms: "https://openai.com/policies/terms-of-use/", checked: "2026-12-10"}
+  # RSS 전용 규정 없음
+  - {name: Google AI, url: "https://blog.google/technology/ai/rss/", category: official, lang: en, publish: false, terms: "https://policies.google.com/terms", checked: "2026-12-10"}
+  - {name: DeepMind, url: "https://deepmind.google/blog/rss.xml", category: official, lang: en, publish: false, terms: "https://policies.google.com/terms", checked: "2026-12-10"}
+  - {name: Hugging Face, url: "https://huggingface.co/blog/feed.xml", category: official, lang: en, publish: false, terms: "https://huggingface.co/terms-of-service", checked: "2026-12-10"}
+  # 약관 확인 못 함
+  - {name: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", category: news, lang: en, publish: false}
+  # 재게시 규정 없음
+  - {name: GeekNews, url: "https://news.hada.io/rss/news", category: news, lang: ko, ai_only: true, publish: false, terms: "https://news.hada.io/terms", checked: "2026-12-10"}
+  # 동의 없는 복제·배포 금지
+  - {name: AI타임스, url: "https://www.aitimes.com/rss/allArticle.xml", category: news, lang: ko, publish: false, terms: "https://www.aitimes.com/com/copyright.html", checked: "2026-12-10"}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if drafts %}<meta name="robots" content="noindex">{% endif %}
+<meta name="description" content="{{ site.tagline }}">
+<title>{{ site.name }}</title>
+<style>
+:root { --bg:#f6f5f1; --card:#fff; --text:#191a1d; --muted:#6b6d73; --line:#e4e2dc; --accent:#2f5bea; --tag:#eef1fd; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121316; --card:#1b1d21; --text:#ececee; --muted:#9b9ea6; --line:#2c2f35; --accent:#8aa6ff; --tag:#232a40; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
+main, header, footer { max-width:680px; margin:0 auto; padding:0 16px; }
+header { padding-top:32px; }
+h1 { margin:0; font-size:1.7rem; letter-spacing:-.02em; }
+h2 { margin:36px 0 12px; font-size:1.1rem; }
+h3 { margin:0; font-size:1.05rem; line-height:1.45; }
+p { margin:0; }
+a { color:inherit; text-decoration:none; }
+a:hover h3, a:hover .headline { color:var(--accent); }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.muted { color:var(--muted); font-size:.85rem; }
+.pick { display:block; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-bottom:12px; }
+.pick .summary { margin-top:8px; }
+.pick dl { display:grid; grid-template-columns:auto 1fr; gap:2px 12px; margin:12px 0 10px; font-size:.9rem; }
+.pick dt { color:var(--muted); }
+.pick dd { margin:0; }
+.tag { display:inline-block; background:var(--tag); color:var(--accent); border-radius:6px; padding:0 8px; margin:0 4px 8px 0; font-size:.78rem; font-weight:600; }
+.day { margin:20px 0 4px; color:var(--muted); font-size:.85rem; font-weight:600; }
+ul { list-style:none; margin:0; padding:0; }
+li { border-bottom:1px solid var(--line); }
+li a { display:block; padding:12px 0; }
+footer { margin-top:40px; padding-top:20px; padding-bottom:40px; border-top:1px solid var(--line); }
+footer p + p { margin-top:6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>{{ site.name }}</h1>
+  <p class="muted">{{ site.tagline }}</p>
+</header>
+<main>
+  <section aria-labelledby="picks">
+    <h2 id="picks">골라서 정리한 소식</h2>
+    {% for pick in picks %}
+    <a class="pick" href="{{ pick.url }}" rel="noopener">
+      {% if pick.draft %}<span class="tag">초안</span>{% endif %}<span class="tag">{{ pick.price }}</span>{% if pick.tried %}<span class="tag">직접 써봄</span>{% endif %}
+      <h3>{{ pick.title }}</h3>
+      <p class="summary">{{ pick.summary }}</p>
+      {% if pick.use %}
+      <dl><dt>어디에 쓰나</dt><dd>{{ pick.use }}</dd></dl>
+      {% endif %}
+      <p class="muted">{{ pick.source }} · {{ pick.day_label }} · 원문 보기 →</p>
+    </a>
+    {% else %}
+    <p class="muted">아직 정리한 소식이 없어요.</p>
+    {% endfor %}
+  </section>
+
+  <section aria-labelledby="latest">
+    <h2 id="latest">새로 올라온 AI 뉴스</h2>
+    <p class="muted">영문 원제 그대로이며, 누르면 원문으로 이동합니다.</p>
+    {% for day, items in days %}
+    <p class="day">{{ day }}</p>
+    <ul>
+      {% for item in items %}
+      <li><a href="{{ item.url }}" rel="noopener">
+        <p class="headline" lang="{{ item.lang }}">{{ item.title }}</p>
+        <p class="muted">{{ item.source }}</p>
+      </a></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="muted">최근 7일 동안 모인 소식이 없어요.</p>
+    {% endfor %}
+  </section>
+</main>
+<footer class="muted">
+  <p>마지막 수집: {{ collected }} (한국 시간)</p>
+  <p>기사의 저작권은 각 출처에 있습니다. 요약은 원문과 다를 수 있으니 원문을 확인해 주세요.</p>
+  {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
+</footer>
+</body>
+</html>

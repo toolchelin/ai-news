@@ -1,0 +1,61 @@
+# 써먹는 AI 소식
+
+AI 뉴스를 모아 보여주는 정적 사이트. 하루 한 번(한국 시간 07:17) 자동으로 갱신한다.
+
+## 처음 공개하기
+
+1. GitHub에 가입·로그인한다.
+2. https://github.com/new 에서 **Public** 저장소를 만든다. README 등은 추가하지 않는다.
+3. https://github.com/settings/emails 에서 **Keep my email addresses private**를 켜고, 거기 표시되는 `...@users.noreply.github.com` 주소를 복사한다.
+4. 이 폴더에서 PowerShell로 실행한다. 3번을 빼면 개인 메일이 커밋 기록에 공개된다.
+
+```powershell
+git init -b main
+git rev-parse --show-toplevel
+git config user.name "GitHub아이디"
+git config user.email "복사한-noreply-주소"
+git add .
+git status
+git commit -m "first version"
+git log --format="%an <%ae> / %cn <%ce>"
+git remote add origin https://github.com/GitHub아이디/저장소이름.git
+git push -u origin main
+```
+
+- `rev-parse` 결과가 이 폴더(`.../ai-news-site`)가 아니면 멈춘다.
+- `git status`에 올리면 안 되는 파일이 있는지 본다.
+- `git log`에 나온 주소가 모두 noreply가 아니면 push하지 않는다.
+
+5. 저장소의 **Settings → Pages → Source**를 **GitHub Actions**로 바꾼다.
+6. **Actions → update-site → Run workflow**로 한 번 실행한다. (5번 전에 자동 실행된 것은 실패해도 된다.)
+7. 주소: `https://GitHub아이디.github.io/저장소이름/`
+
+## 새 소식 올리기
+
+`picks/example.yaml`을 복사해 채우고 `draft` 줄을 지운다. 미리보기 후 올린다.
+
+```powershell
+D:\venvs\ai-news\Scripts\python.exe collect.py
+```
+
+```powershell
+D:\venvs\ai-news\Scripts\python.exe build.py --drafts
+```
+
+미리보기 파일은 `preview/index.html`.
+
+```powershell
+git add picks/파일이름.yaml
+git commit -m "add pick"
+git push
+```
+
+공개 저장소이므로 `draft: true`인 글도 GitHub에서는 보인다.
+
+## 문제가 생기면
+
+- 첫 실행이 `collect.py`에서 실패: 로그의 출처 오류를 확인하고 `Run workflow`로 다시 실행한다.
+- 갱신이 멈춤: Actions 탭에서 실패 기록을 본다. 60일간 저장소 활동이 없으면 예약 실행이 꺼지니 `Enable workflow`를 누른다.
+- 사이트 하단의 "마지막 수집" 시각으로 갱신 여부를 확인한다.
+- 예약 실행은 늦어지거나 건너뛸 수 있다. 급하면 `Run workflow`.
+- 새 출처를 공개하려면 약관을 확인한 뒤 `feeds.yaml`의 `publish`, `terms`, `checked`를 적는다.

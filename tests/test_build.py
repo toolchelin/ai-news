@@ -1,0 +1,89 @@
+import json
+from datetime import datetime, timezone
+
+import pytest
+
+import build
+
+SOURCES = [{"name": "Open", "publish": True}, {"name": "Closed", "publish": False}]
+
+
+def item(source, url, title="t", published="2026-12-09T15:30:00+00:00"):
+    return {"title": title, "url": url, "source": source, "published": published, "lang": "en"}
+
+
+def site(tmp_path, items, picks=()):
+    (tmp_path / "data").mkdir()
+    (tmp_path / "picks").mkdir()
+    (tmp_path / "data" / "items.json").write_text(
+        json.dumps({"collected_at": "2026-12-09T22:17:00+00:00", "items": items}), encoding="utf-8"
+    )
+    (tmp_path / "feeds.yaml").write_text(json.dumps({"sources": SOURCES}), encoding="utf-8")
+    (tmp_path / "site.yaml").write_text("name: 테스트\ntagline: 소개\ncontact: ''\n", encoding="utf-8")
+    for index, pick in enumerate(picks):
+        (tmp_path / "picks" / f"{index}.yaml").write_text(json.dumps(pick), encoding="utf-8")
+    return tmp_path
+
+
+def pick(**extra):
+    return {
+        "title": "고른 제목",
+        "summary": "요약",
+        "url": "https://a.test/p",
+        "source": "출처",
+        "date": "2026-12-09",
+        "price": "무료",
+        "use": "과제",
+        **extra,
+    }
+
+
+NOW = datetime(2026, 12, 10, tzinfo=timezone.utc)
+
+
+def render(root, **kwargs):
+    kwargs.setdefault("now", NOW)
+    return build.build(root, root / "dist", **kwargs).read_text(encoding="utf-8")
+
+
+def test_only_publishable_sources_are_listed(tmp_path):
+    page = render(site(tmp_path, [item("Closed", "https://x.test/1", "숨김"), item("Open", "https://x.test/1", "보임")]))
+    assert "보임" in page and "숨김" not in page
+
+
+def test_duplicate_urls_are_listed_once(tmp_path):
+    page = render(site(tmp_path, [item("Open", "https://x.test/1"), item("Open", "https://x.test/1")]))
+    assert page.count('href="https://x.test/1"') == 1
+
+
+def test_external_text_is_escaped_and_bad_links_dropped(tmp_path):
+    page = render(site(tmp_path, [item("Open", "https://x.test/1", "<script>x</script>"), item("Open", "javascript:1")]))
+    assert "<script>x" not in page and "javascript:" not in page
+
+
+def test_times_are_shown_in_korea_time(tmp_path):
+    page = render(site(tmp_path, [item("Open", "https://x.test/1")]))
+    assert "12월 10일" in page and "12월 10일 07:17" in page
+
+
+def test_drafts_are_hidden_unless_requested(tmp_path):
+    root = site(tmp_path, [], [pick(draft=True)])
+    assert "고른 제목" not in render(root)
+    assert "고른 제목" in render(root, drafts=True)
+
+
+@pytest.mark.parametrize("broken", [{"url": "javascript:1"}, {"title": ""}, {"price": "공짜"}])
+def test_invalid_pick_stops_the_build(tmp_path, broken):
+    with pytest.raises(ValueError):
+        render(site(tmp_path, [], [pick(**broken)]))
+
+
+def test_items_older_than_a_week_are_not_listed(tmp_path):
+    page = render(site(tmp_path, [item("Open", "https://x.test/1", "지난뉴스", "2026-11-01T00:00:00+00:00")]))
+    assert "지난뉴스" not in page
+
+
+@pytest.mark.parametrize("broken", [{"tried": "false"}, {"draft": "false"}])
+def test_quoted_boolean_stops_the_build(tmp_path, broken):
+    with pytest.raises(ValueError):
+        render(site(tmp_path, [], [pick(**broken)]))
