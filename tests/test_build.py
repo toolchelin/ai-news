@@ -116,3 +116,9 @@ def test_evidence_images_are_shown_and_copied(tmp_path):
 def test_bad_evidence_stops_the_build(tmp_path, entry):
     with pytest.raises(ValueError):
         render(site(tmp_path, [], [pick(tried=True, evidence=[entry])]))
+
+
+def test_brand_icon_is_linked_and_copied(tmp_path):
+    root = site(tmp_path, [])
+    page = render(root)
+    assert 'rel="icon"' in page and "툴슐랭" in page and (root / "dist" / "icon.svg").is_file()

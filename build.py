@@ -145,6 +145,7 @@ def build(root, output, drafts=False, now=None):
         "today": f"{day_label(collected)} {'월화수목금토일'[collected.weekday()]}요일",
     }
     output.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(ROOT / "static" / "icon.svg", output / "icon.svg")
     # 글에 실제로 쓴 캡처만 공개 폴더로 옮긴다
     shutil.rmtree(output / "evidence", ignore_errors=True)
     for name in {entry["image"] for pick in picks for entry in pick["evidence"]}:

@@ -6,6 +6,7 @@
 {% if drafts %}<meta name="robots" content="noindex">{% endif %}
 <meta name="description" content="{{ site.tagline }}">
 <title>{% if month %}{{ month_label }} · {% endif %}{{ site.name }}</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 <style>
 :root { --bg:#fbfaf7; --text:#161616; --muted:#66645f; --line:#dcd9d1; --rule:#161616; --accent:#9a2b1f; }
 @media (prefers-color-scheme: dark) {
@@ -51,6 +52,9 @@ nav a { color:var(--accent); font-size:.9rem; }
 nav a[aria-current] { font-weight:700; text-decoration:underline; }
 footer { margin-top:44px; padding-top:16px; padding-bottom:40px; border-top:3px double var(--rule); }
 footer p + p { margin-top:6px; }
+.brand { display:inline-flex; align-items:center; gap:14px; }
+.brand img { width:clamp(44px, 11vw, 60px); height:auto; }
+.slogan { margin-top:8px; font-weight:700; }
 .proof { margin-top:14px; }
 figure { margin:8px 0 14px; }
 figure img { display:block; max-width:100%; height:auto; max-height:420px; border:1px solid var(--line); }
@@ -67,7 +71,8 @@ ul { grid-template-columns:repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
 </head>
 <body>
 <header>
-  <h1>{{ site.name }}</h1>
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="56" height="56"><h1>툴슐랭</h1></a>
+  <p class="slogan">{{ site.name }}</p>
   <p class="muted tagline">{{ site.tagline }}</p>
   <div class="dateline"><span>{% if month %}{{ month_label }} 모음{% else %}{{ today }}{% endif %}</span><span>하루 세 번 갱신</span></div>
   {% if month %}<a class="back" href="index.html">← 최신 소식</a>{% endif %}
