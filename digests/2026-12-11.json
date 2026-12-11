@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "original": "Gemini in Chrome can now automatically apply saved AI skills",
+  "source": "TechCrunch",
+  "ko_title": "크롬의 제미나이, 저장된 AI 스킬 자동 적용 기능 지원",
+  "summary": "크롬 브라우저에서 제미나이를 통해 저장된 AI 스킬을 자동으로 적용할 수 있게 되었습니다. 또한 제미나이와 채팅하며 스킬을 만들고 지침과 함께 참조 파일을 추가하는 것도 가능해졌습니다.",
+  "use": "웹 기반 업무를 자주 하는 사용자가 맞춤형 AI 스킬을 간편하게 만들고 적용하여 작업 효율을 높이는 데 활용할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+  "original": "Instinct brings its AI agent to Google Messages with RCS support",
+  "source": "TechCrunch",
+  "ko_title": "인스틱트 AI 에이전트, RCS 지원을 통해 구글 메시지에 도입",
+  "summary": "인스틱트 AI 비서가 구글과의 파트너십을 통해 서비스 범위를 넓혔습니다. 사용자는 별도의 앱을 다운로드할 필요 없이 RCS를 통해 해당 AI와 상호작용할 수 있습니다.",
+  "use": "모바일 메시지 환경에서 별도 앱 설치 없이 AI 비서와 소통하고자 하는 사용자가 편리하게 활용할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+  "original": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+  "source": "TechCrunch",
+  "ko_title": "뮤즈, 어도비와 허브스팟 등 주요 비즈니스 플랫폼과 통합",
+  "summary": "다양한 비즈니스 앱과 연동되어 온 뮤즈가 어도비, 허브스팟, 에어테이블, 젠데스크 등 여러 업무 플랫폼과의 연결을 지원합니다. 이를 통해 기업용 소프트웨어 간의 연계성이 더욱 강화되었습니다.",
+  "use": "다양한 비즈니스 도구를 함께 사용하는 업무 담당자가 여러 플랫폼을 넘나들며 작업을 연동하고 효율을 높이는 데 유용합니다."
+ }
+]
