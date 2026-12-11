@@ -19,7 +19,7 @@ import yaml
 
 ROOT = Path(__file__).parent
 WINDOW = timedelta(days=7)
-MAX_PER_SOURCE = 10
+MAX_PER_SOURCE = 30
 TIMEOUT_SECONDS = 15
 MAX_BYTES = 5_000_000
 USER_AGENT = "ai-news-collector/0.1"

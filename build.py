@@ -15,6 +15,7 @@ from collect import ROOT, WINDOW, normalize_url
 
 KST = timezone(timedelta(hours=9))
 PRICES = ("무료", "일부 유료", "유료", "해당 없음")
+FRONT_PICKS = 5
 PICK_FIELDS = ("title", "summary", "url", "source", "date", "price")
 
 
@@ -50,38 +51,70 @@ def load_picks(folder, drafts):
     return sorted(picks, key=lambda pick: pick["day"], reverse=True)
 
 
-def public_items(items, sources, now):
-    """공개 가능한 출처만 남긴 뒤 URL 중복을 제거하고 날짜별로 묶는다."""
+def publishable(items, sources, hidden=()):
+    """공개 가능한 출처의 http/https 항목만, 주소를 정규화해 돌려준다."""
     allowed = {source["name"] for source in sources if source.get("publish") is True}
-    unique = {}
-    for item in sorted(items, key=lambda item: item["published"], reverse=True):
+    blocked = {normalize_url(url) for url in hidden}
+    result = []
+    for item in items:
         url = normalize_url(item["url"])
-        recent = datetime.fromisoformat(item["published"]) >= now - WINDOW
-        if item["source"] in allowed and url and recent:
-            unique.setdefault(url, {**item, "url": url})
+        if item["source"] in allowed and url and url not in blocked:
+            result.append({**item, "url": url})
+    return result
 
+
+def local_time(item):
+    return datetime.fromisoformat(item["published"]).astimezone(KST)
+
+
+def by_day(items):
     days = {}
-    for item in unique.values():
-        local = datetime.fromisoformat(item["published"]).astimezone(KST)
-        days.setdefault(day_label(local), []).append(item)
+    for item in sorted(items, key=lambda item: item["published"], reverse=True):
+        days.setdefault(day_label(local_time(item)), []).append(item)
     return list(days.items())
 
 
 def build(root, output, drafts=False, now=None):
+    from archive import load  # archive가 이 모듈을 가져오므로 여기서 가져온다
+
     now = now or datetime.now(timezone.utc)
     data = json.loads((root / "data" / "items.json").read_text(encoding="utf-8"))
     collected = datetime.fromisoformat(data["collected_at"]).astimezone(KST)
-    environment = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
-    page = environment.get_template("index.html").render(
-        site=load_yaml(root / "site.yaml"),
-        picks=load_picks(root / "picks", drafts),
-        days=public_items(data["items"], load_yaml(root / "feeds.yaml")["sources"], now),
-        collected=f"{day_label(collected)} {collected:%H:%M}",
-        drafts=drafts,
+    sources = load_yaml(root / "feeds.yaml")["sources"]
+    site = load_yaml(root / "site.yaml")
+    # 같은 주소는 뒤에 오는 이번 수집분이 보관분을 덮어쓴다
+    items = list({item["url"]: item for item in publishable(load(root) + data["items"], sources, site.get("hidden") or [])}.values())
+    picks = load_picks(root / "picks", drafts)
+    months = sorted(
+        {local_time(item).strftime("%Y-%m") for item in items} | {pick["day"].strftime("%Y-%m") for pick in picks},
+        reverse=True,
     )
+    labels = {month: f"{int(month[:4])}년 {int(month[5:])}월" for month in months}
+
+    environment = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
+    template = environment.get_template("index.html")
+    shared = {
+        "site": site,
+        "months": list(labels.items()),
+        "collected": f"{day_label(collected)} {collected:%H:%M}",
+        "drafts": drafts,
+    }
     output.mkdir(parents=True, exist_ok=True)
+    for month in months:
+        page = template.render(
+            **shared,
+            month=month,
+            month_label=labels[month],
+            picks=[pick for pick in picks if pick["day"].strftime("%Y-%m") == month],
+            days=by_day([item for item in items if local_time(item).strftime("%Y-%m") == month]),
+        )
+        (output / f"{month}.html").write_text(page, encoding="utf-8")
+
+    recent = [item for item in items if local_time(item) >= now - WINDOW]
     target = output / "index.html"
-    target.write_text(page, encoding="utf-8")
+    target.write_text(
+        template.render(**shared, month=None, picks=picks[:FRONT_PICKS], days=by_day(recent)), encoding="utf-8"
+    )
     return target
 
 

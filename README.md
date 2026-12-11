@@ -1,6 +1,8 @@
 # 써먹는 AI 소식
 
-AI 뉴스를 모아 보여주는 정적 사이트. 하루 한 번(한국 시간 07:17) 자동으로 갱신한다.
+AI 뉴스를 모아 보여주는 정적 사이트. 하루 세 번(한국 시간 07:17, 13:17, 19:17) 자동으로 갱신한다.
+공개 가능한 출처의 제목과 링크는 `archive/`에 월별로 계속 쌓인다.
+기사 삭제 요청이 오면 그 주소를 `site.yaml`의 `hidden`에 넣고 올린다. (과거 커밋 기록에는 남는다.)
 
 ## 처음 공개하기
 
@@ -45,6 +47,7 @@ D:\venvs\ai-news\Scripts\python.exe build.py --drafts
 미리보기 파일은 `preview/index.html`.
 
 ```powershell
+git pull --rebase
 git add picks/파일이름.yaml
 git commit -m "add pick"
 git push

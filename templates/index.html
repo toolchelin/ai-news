@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if drafts %}<meta name="robots" content="noindex">{% endif %}
 <meta name="description" content="{{ site.tagline }}">
-<title>{{ site.name }}</title>
+<title>{% if month %}{{ month_label }} · {% endif %}{{ site.name }}</title>
 <style>
 :root { --bg:#f6f5f1; --card:#fff; --text:#191a1d; --muted:#6b6d73; --line:#e4e2dc; --accent:#2f5bea; --tag:#eef1fd; }
 @media (prefers-color-scheme: dark) {
@@ -35,16 +35,21 @@ li { border-bottom:1px solid var(--line); }
 li a { display:block; padding:12px 0; }
 footer { margin-top:40px; padding-top:20px; padding-bottom:40px; border-top:1px solid var(--line); }
 footer p + p { margin-top:6px; }
+nav { display:flex; flex-wrap:wrap; gap:8px; }
+nav a, .back { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:.9rem; }
+nav a[aria-current] { border-color:var(--accent); color:var(--accent); }
+.back { margin-top:16px; }
 </style>
 </head>
 <body>
 <header>
   <h1>{{ site.name }}</h1>
   <p class="muted">{{ site.tagline }}</p>
+  {% if month %}<a class="back" href="index.html">← 최신 소식</a>{% endif %}
 </header>
 <main>
   <section aria-labelledby="picks">
-    <h2 id="picks">골라서 정리한 소식</h2>
+    <h2 id="picks">{% if month %}{{ month_label }} {% endif %}골라서 정리한 소식</h2>
     {% for pick in picks %}
     <a class="pick" href="{{ pick.url }}" rel="noopener">
       {% if pick.draft %}<span class="tag">초안</span>{% endif %}<span class="tag">{{ pick.price }}</span>{% if pick.tried %}<span class="tag">직접 써봄</span>{% endif %}
@@ -61,7 +66,7 @@ footer p + p { margin-top:6px; }
   </section>
 
   <section aria-labelledby="latest">
-    <h2 id="latest">새로 올라온 AI 뉴스</h2>
+    <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}새로 올라온 AI 뉴스{% endif %}</h2>
     <p class="muted">영문 원제 그대로이며, 누르면 원문으로 이동합니다.</p>
     {% for day, items in days %}
     <p class="day">{{ day }}</p>
@@ -74,9 +79,18 @@ footer p + p { margin-top:6px; }
       {% endfor %}
     </ul>
     {% else %}
-    <p class="muted">최근 7일 동안 모인 소식이 없어요.</p>
+    <p class="muted">{% if month %}이 달에 모인 뉴스가 없어요.{% else %}최근 7일 동안 모인 소식이 없어요.{% endif %}</p>
     {% endfor %}
   </section>
+
+  {% if months %}
+  <section aria-labelledby="archive">
+    <h2 id="archive">지난 소식 모아보기</h2>
+    <nav>
+      {% for key, label in months %}<a href="{{ key }}.html"{% if key == month %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+    </nav>
+  </section>
+  {% endif %}
 </main>
 <footer class="muted">
   <p>마지막 수집: {{ collected }} (한국 시간)</p>

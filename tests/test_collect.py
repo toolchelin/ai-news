@@ -62,10 +62,10 @@ def test_parse_keeps_only_listed_fields_and_strips_markup():
 
 
 def test_parse_drops_old_and_future_items_and_limits_to_newest_ten():
-    entries = [(f"t{i}", f"https://a.test/{i}", NOW - timedelta(hours=i)) for i in range(12)]
+    entries = [(f"t{i}", f"https://a.test/{i}", NOW - timedelta(hours=i)) for i in range(32)]
     entries += [("old", "https://a.test/old", ago(8)), ("future", "https://a.test/f", ago(-3))]
     titles = [item["title"] for item in collect.parse_feed(rss(*entries), source(), NOW)]
-    assert titles == [f"t{i}" for i in range(10)]
+    assert titles == [f"t{i}" for i in range(30)]
 
 
 def test_parse_filters_general_feed_by_ai_keyword():
@@ -134,7 +134,7 @@ def test_parse_rejects_truncated_feed():
 
 
 def test_parse_deduplicates_before_applying_limit():
-    entries = [("same", "https://a.test/same", NOW - timedelta(hours=i)) for i in range(10)]
+    entries = [("same", "https://a.test/same", NOW - timedelta(hours=i)) for i in range(30)]
     entries.append(("other", "https://a.test/other", ago(2)))
     assert [item["title"] for item in collect.parse_feed(rss(*entries), source(), NOW)] == ["same", "other"]
 

@@ -2,13 +2,13 @@ name: update-site
 
 on:
   schedule:
-    - cron: "17 22 * * *" # UTC. 한국 시간 07:17
+    - cron: "17 22,4,10 * * *" # UTC. 한국 시간 07:17, 13:17, 19:17
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -25,23 +25,26 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
-      # 실패한 출처의 이전 항목을 유지하려고 지난 수집 결과를 가져온다
-      - uses: actions/cache/restore@v6
-        with:
-          path: data/items.json
-          key: items-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: items-
       - run: python collect.py
-      - uses: actions/cache/save@v6
-        with:
-          path: data/items.json
-          key: items-${{ github.run_id }}-${{ github.run_attempt }}
+      - run: python archive.py
+      - name: Save archive
+        run: |
+          git add -A archive
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "archive news"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - run: python build.py
       - uses: actions/upload-pages-artifact@v5
         with:
