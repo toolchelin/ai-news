@@ -79,6 +79,7 @@ def parse_feed(data, source, now, base_url=None):
                 "category": source["category"],
                 "lang": source["lang"],
                 "published": published.isoformat(),
+                "excerpt": clean_title(entry.get("summary", ""))[:600],  # 요약용. 보관·공개하지 않는다
             }
         )
     items.sort(key=lambda item: item["published"], reverse=True)

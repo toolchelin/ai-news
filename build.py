@@ -67,7 +67,7 @@ def local_time(item):
     return datetime.fromisoformat(item["published"]).astimezone(KST)
 
 
-def by_day(items):
+def by_day(items, digests=None):
     """최신 날짜부터 (id, 버튼 글자, 요일, 제목, 항목들)로 묶는다."""
     days = {}
     for item in sorted(items, key=lambda item: item["published"], reverse=True):
@@ -78,6 +78,8 @@ def by_day(items):
             "short": f"{day.month}/{day.day}",
             "weekday": "월화수목금토일"[day.weekday()],
             "label": day_label(day),
+            # 지금도 공개할 수 있는 기사의 요약만 싣는다
+            "digest": [row for row in (digests or {}).get(day.isoformat(), []) if (row["url"], row["original"]) in {(item["url"], item["title"]) for item in entries}],
             "items": [{**item, "time": f"{local_time(item):%H:%M}"} for item in entries],
         }
         for day, entries in days.items()
@@ -86,6 +88,7 @@ def by_day(items):
 
 def build(root, output, drafts=False, now=None):
     from archive import load  # archive가 이 모듈을 가져오므로 여기서 가져온다
+    from digest import load_digests
 
     now = now or datetime.now(timezone.utc)
     data = json.loads((root / "data" / "items.json").read_text(encoding="utf-8"))
@@ -104,6 +107,7 @@ def build(root, output, drafts=False, now=None):
         for item in items
     ]
     picks = load_picks(root / "picks", drafts)
+    digests = load_digests(root)
     months = sorted(
         {local_time(item).strftime("%Y-%m") for item in items} | {pick["day"].strftime("%Y-%m") for pick in picks},
         reverse=True,
@@ -126,14 +130,14 @@ def build(root, output, drafts=False, now=None):
             month=month,
             month_label=labels[month],
             picks=[pick for pick in picks if pick["day"].strftime("%Y-%m") == month],
-            days=by_day([item for item in items if local_time(item).strftime("%Y-%m") == month]),
+            days=by_day([item for item in items if local_time(item).strftime("%Y-%m") == month], digests),
         )
         (output / f"{month}.html").write_text(page, encoding="utf-8")
 
     recent = [item for item in items if local_time(item) >= now - WINDOW]
     target = output / "index.html"
     target.write_text(
-        template.render(**shared, month=None, picks=picks[:FRONT_PICKS], days=by_day(recent)), encoding="utf-8"
+        template.render(**shared, month=None, picks=picks[:FRONT_PICKS], days=by_day(recent, digests)), encoding="utf-8"
     )
     return target
 

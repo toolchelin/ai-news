@@ -57,6 +57,7 @@ def test_parse_keeps_only_listed_fields_and_strips_markup():
             "category": "news",
             "lang": "en",
             "published": ago(1).isoformat(),
+            "excerpt": "",
         }
     ]
 

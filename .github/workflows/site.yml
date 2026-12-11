@@ -38,9 +38,14 @@ jobs:
       - run: python translate.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: python digest.py
+        timeout-minutes: 3
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Save archive
         run: |
-          git add -A archive translations/ko.json
+          git add -A archive translations/ko.json digests
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

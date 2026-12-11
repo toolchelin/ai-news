@@ -70,3 +70,12 @@ git push
 - 키 발급: Google AI Studio. 결제 수단을 연결하지 않으면 무료 등급이다. 무료 등급에 보낸 내용은 Google이 제품 개선에 쓰고 사람이 검토할 수 있다.
 - 등록: 저장소 **Settings → Secrets and variables → Actions → New repository secret**, 이름 `GEMINI_API_KEY`. 키는 파일이나 채팅에 적지 않는다.
 - 끄기: 그 비밀값을 지우면 새 번역이 멈춘다. 이미 번역한 것까지 숨기려면 `translations/ko.json`을 `{}`로 바꾼다.
+
+## AI 도구·개발 자동 요약
+
+`digest.py`가 하루에 최대 3건을 골라 `digests/YYYY-MM-DD.json`에 저장한다. RSS의 제목과 소개글만 Gemini(무료 등급)에 보낸다.
+
+- 화면에는 "자동 요약, 직접 써보지 않음"으로 표시한다. 직접 쓴 글(`picks`)과 구분한다.
+- 틀린 요약은 해당 날짜 파일에서 고치거나, `site.yaml`의 `hidden`에 주소를 넣어 내린다.
+- TechCrunch RSS 약관에 AI 요약을 허용한다는 문구는 없다. 문제 제기가 오면 워크플로에서 `digest.py` 단계를 빼고 `digests`를 지운다.
+

@@ -39,15 +39,19 @@ SCHEMA = {
 }
 
 
-def parse_response(response, count):
-    """응답에서 번역을 꺼내 요청 순서대로 돌려준다. 하나라도 이상하면 전부 버린다."""
-    text = "".join(
+def output_text(response):
+    return "".join(
         part.get("text", "")
         for step in response.get("steps", [])
         if step.get("type") == "model_output"
         for part in step.get("content", [])
         if part.get("type") == "text"
     )
+
+
+def parse_response(response, count):
+    """응답에서 번역을 꺼내 요청 순서대로 돌려준다. 하나라도 이상하면 전부 버린다."""
+    text = output_text(response)
     try:
         translations = json.loads(text)["translations"]
         rows = {row["id"]: " ".join(row["ko"].split()) for row in translations}
@@ -61,21 +65,23 @@ def parse_response(response, count):
     return result
 
 
-def gemini(titles, key):
+def ask(instruction, data, schema, key):
     body = {
         "model": MODEL,
-        "system_instruction": INSTRUCTION,
-        "input": json.dumps([{"id": index, "title": title} for index, title in enumerate(titles)]),
-        "response_format": {"type": "text", "mime_type": "application/json", "schema": SCHEMA},
+        "system_instruction": instruction,
+        "input": json.dumps(data),
+        "response_format": {"type": "text", "mime_type": "application/json", "schema": schema},
         "store": False,
     }
-    request = urllib.request.Request(
-        ENDPOINT,
-        data=json.dumps(body).encode(),
-        headers={"Content-Type": "application/json", "x-goog-api-key": key},
-    )
+    request = urllib.request.Request(ENDPOINT, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    request.add_unredirected_header("x-goog-api-key", key)  # 다른 주소로 넘어가면 키를 보내지 않는다
     with urllib.request.urlopen(request, timeout=60) as response:
-        return parse_response(json.load(response), len(titles))
+        return json.load(response)
+
+
+def gemini(titles, key):
+    rows = [{"id": index, "title": title} for index, title in enumerate(titles)]
+    return parse_response(ask(INSTRUCTION, rows, SCHEMA, key), len(titles))
 
 
 def update(root, translator):

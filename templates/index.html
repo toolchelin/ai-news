@@ -62,29 +62,10 @@ footer p + p { margin-top:6px; }
   <p class="muted tagline">{{ site.tagline }}</p>
   <div class="dateline"><span>{% if month %}{{ month_label }} 모음{% else %}{{ today }}{% endif %}</span><span>하루 세 번 갱신</span></div>
   {% if month %}<a class="back" href="index.html">← 최신 소식</a>{% endif %}
-  <a class="back" href="#latest">최신 뉴스 바로가기 ↓</a>
 </header>
 <main>
-  <section aria-labelledby="picks">
-    <h2 id="picks">{% if month %}{{ month_label }} {% endif %}골라서 정리한 소식</h2>
-    {% for pick in picks %}
-    <article class="pick{% if loop.first %} lead{% endif %}">
-      <p class="kicker">{% if pick.draft %}초안 · {% endif %}{% if pick.tried %}직접 써봤어요 · {% endif %}{{ pick.price }}</p>
-      <a href="{{ pick.url }}" rel="noopener"><h3>{{ pick.title }}</h3></a>
-      {% set parts = (pick.summary|string|trim).split('. ', 1) %}
-      <p class="summary">{{ parts[0] }}{% if parts|length > 1 %}.{% endif %}</p>
-      {% if parts|length > 1 %}<details><summary>요약 더 보기</summary><p>{{ parts[1] }}</p></details>{% endif %}
-      {% if pick.use %}<p class="use"><b>어디에 쓰나</b> {{ pick.use }}</p>{% endif %}
-      <p class="muted">{{ pick.source }} · {{ pick.day_label }}</p>
-      <a class="source-link" href="{{ pick.url }}" rel="noopener">원문 보기 →</a>
-    </article>
-    {% else %}
-    <p class="muted note">아직 정리한 소식이 없어요.</p>
-    {% endfor %}
-  </section>
-
   <section aria-labelledby="latest">
-    <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}새로 올라온 AI 뉴스{% endif %}</h2>
+    <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}날짜별 AI 뉴스{% endif %}</h2>
     <p class="muted note">누르면 영문 원문으로 이동합니다. 한국어 제목은 기계 번역이라 틀릴 수 있어 원제를 함께 보여드려요.</p>
     {% if days %}
     <div class="dates" role="group" aria-label="날짜 선택">
@@ -94,6 +75,20 @@ footer p + p { margin-top:6px; }
     {% for day in days %}
     <div class="day-group" id="{{ day.id }}">
     <h3 class="day">{{ day.label }} ({{ day.weekday }}) · {{ day['items']|length }}건</h3>
+    {% if day.digest %}
+    <p class="muted note">AI 도구·개발 소식 자동 요약이에요. 직접 써보지 않았어요. 틀릴 수 있으니 원문을 확인해 주세요.</p>
+    {% for row in day.digest %}
+    <article class="pick{% if loop.first %} lead{% endif %}">
+      <p class="kicker">자동 요약</p>
+      <a href="{{ row.url }}" rel="noopener"><h3>{{ row.ko_title }}</h3></a>
+      <p class="summary">{{ row.summary }}</p>
+      <p class="use"><b>어디에 쓰나</b> {{ row.use }}</p>
+      <p class="muted" lang="en">{{ row.original }}</p>
+      <a class="source-link" href="{{ row.url }}" rel="noopener">{{ row.source }} 원문 보기 →</a>
+    </article>
+    {% endfor %}
+    <h3 class="day">전체 목록</h3>
+    {% endif %}
     <ul>
       {% for item in day['items'] %}
       <li><a href="{{ item.url }}" rel="noopener">
@@ -114,6 +109,24 @@ footer p + p { margin-top:6px; }
     </div>
     {% else %}
     <p class="muted">{% if month %}이 달에 모인 뉴스가 없어요.{% else %}최근 7일 동안 모인 소식이 없어요.{% endif %}</p>
+    {% endfor %}
+  </section>
+
+  <section aria-labelledby="picks">
+    <h2 id="picks">{% if month %}{{ month_label }} {% endif %}직접 써보고 정리한 글</h2>
+    {% for pick in picks %}
+    <article class="pick">
+      <p class="kicker">{% if pick.draft %}초안 · {% endif %}{% if pick.tried %}직접 써봤어요 · {% endif %}{{ pick.price }}</p>
+      <a href="{{ pick.url }}" rel="noopener"><h3>{{ pick.title }}</h3></a>
+      {% set parts = (pick.summary|string|trim).split('. ', 1) %}
+      <p class="summary">{{ parts[0] }}{% if parts|length > 1 %}.{% endif %}</p>
+      {% if parts|length > 1 %}<details><summary>요약 더 보기</summary><p>{{ parts[1] }}</p></details>{% endif %}
+      {% if pick.use %}<p class="use"><b>어디에 쓰나</b> {{ pick.use }}</p>{% endif %}
+      <p class="muted">{{ pick.source }} · {{ pick.day_label }}</p>
+      <a class="source-link" href="{{ pick.url }}" rel="noopener">원문 보기 →</a>
+    </article>
+    {% else %}
+    <p class="muted note">아직 정리한 소식이 없어요.</p>
     {% endfor %}
   </section>
 
