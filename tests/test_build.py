@@ -69,7 +69,8 @@ def test_times_are_shown_in_korea_time(tmp_path):
 def test_drafts_are_hidden_unless_requested(tmp_path):
     root = site(tmp_path, [], [pick(draft=True)])
     assert "고른 제목" not in render(root)
-    assert "고른 제목" in render(root, drafts=True)
+    render(root, drafts=True)
+    assert "고른 제목" in (root / "dist" / "picks.html").read_text(encoding="utf-8")
 
 
 @pytest.mark.parametrize("broken", [{"url": "javascript:1"}, {"title": ""}, {"price": "공짜"}])
@@ -104,7 +105,8 @@ def test_evidence_images_are_shown_and_copied(tmp_path):
     (root / "picks" / "img").mkdir()
     (root / "picks" / "img" / "shot.png").write_bytes(b"png")
     (root / "picks" / "img" / "unused.png").write_bytes(b"png")
-    page = render(root)
+    render(root)
+    page = (root / "dist" / "picks.html").read_text(encoding="utf-8")
     assert 'src="evidence/shot.png"' in page and "내가 해본 화면" in page
     assert [path.name for path in (root / "dist" / "evidence").iterdir()] == ["shot.png"]
 
@@ -154,3 +156,10 @@ def test_board_page_is_built_with_public_key(tmp_path):
 def test_secret_key_or_foreign_url_stops_the_build(tmp_path, url, key):
     with pytest.raises(ValueError):
         render(with_board(site(tmp_path, []), url, key))
+
+
+def test_picks_have_their_own_page_and_news_page_only_links_to_it(tmp_path):
+    root = site(tmp_path, [item("Open", "https://x.test/1")], [pick()])
+    page = render(root)
+    assert 'href="picks.html"' in page and "고른 제목" not in page
+    assert "고른 제목" in (root / "dist" / "picks.html").read_text(encoding="utf-8")

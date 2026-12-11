@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if drafts %}<meta name="robots" content="noindex">{% endif %}
+<title>직접 써본 글 · {{ site.name }}</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+{% include "_style.html" %}
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="56" height="56"><h1>툴슐랭</h1></a>
+  <p class="slogan">직접 써본 글</p>
+</header>
+{% set page = "picks" %}{% include "_menu.html" %}
+<main>
+  <section aria-labelledby="picks">
+    <h2 id="picks">직접 써보고 정리한 글</h2>
+    {% for pick in picks %}
+    <article class="pick">
+      <p class="kicker">{% if pick.draft %}초안 · {% endif %}{% if pick.tried %}직접 써봤어요 · {% endif %}{{ pick.price }}</p>
+      <a href="{{ pick.url }}" rel="noopener"><h3>{{ pick.title }}</h3></a>
+      {% set parts = (pick.summary|string|trim).split('. ', 1) %}
+      <p class="summary">{{ parts[0] }}{% if parts|length > 1 %}.{% endif %}</p>
+      {% if parts|length > 1 %}<details><summary>요약 더 보기</summary><p>{{ parts[1] }}</p></details>{% endif %}
+      {% if pick.use %}<p class="use"><b>어디에 쓰나</b> {{ pick.use }}</p>{% endif %}
+      {% if pick.evidence %}
+      <p class="kicker proof">직접 해본 화면</p>
+      <div class="shots">
+      {% for entry in pick.evidence %}
+      <figure><a href="evidence/{{ entry.image|urlencode }}"><img src="evidence/{{ entry.image|urlencode }}" alt="{{ entry.caption }}" loading="lazy"></a><figcaption class="muted">{{ entry.caption }}</figcaption></figure>
+      {% endfor %}
+      </div>
+      {% endif %}
+      <p class="muted">{{ pick.source }} · {{ pick.day_label }}</p>
+      <a class="source-link" href="{{ pick.url }}" rel="noopener">원문 보기 →</a>
+    </article>
+    {% else %}
+    <p class="muted note">아직 정리한 소식이 없어요.</p>
+    {% endfor %}
+  </section>
+</main>
+<footer class="muted">
+  <p>기사의 저작권은 각 출처에 있습니다.</p>
+  {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
+</footer>
+</body>
+</html>

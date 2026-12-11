@@ -17,7 +17,6 @@ from collect import ROOT, WINDOW, normalize_url
 
 KST = timezone(timedelta(hours=9))
 PRICES = ("무료", "일부 유료", "유료", "해당 없음")
-FRONT_PICKS = 5
 IMAGE_TYPES = (".png", ".jpg", ".jpeg", ".webp")
 PICK_FIELDS = ("title", "summary", "url", "source", "date", "price")
 
@@ -178,7 +177,7 @@ def build(root, output, drafts=False, now=None):
             **shared,
             month=month,
             month_label=labels[month],
-            picks=[pick for pick in picks if pick["day"].strftime("%Y-%m") == month],
+            picks=picks,
             days=by_day([item for item in items if local_time(item).strftime("%Y-%m") == month], digests),
         )
         (output / f"{month}.html").write_text(page, encoding="utf-8")
@@ -193,9 +192,13 @@ def build(root, output, drafts=False, now=None):
         (output / "videos.html").write_text(page, encoding="utf-8")
     else:
         (output / "videos.html").unlink(missing_ok=True)
+    if picks:
+        (output / "picks.html").write_text(environment.get_template("picks.html").render(**shared, picks=picks), encoding="utf-8")
+    else:
+        (output / "picks.html").unlink(missing_ok=True)
     target = output / "index.html"
     target.write_text(
-        template.render(**shared, month=None, picks=picks[:FRONT_PICKS], days=by_day(recent, digests)), encoding="utf-8"
+        template.render(**shared, month=None, picks=picks, days=by_day(recent, digests)), encoding="utf-8"
     )
     return target
 

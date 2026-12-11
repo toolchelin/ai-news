@@ -36,11 +36,19 @@ html { scroll-padding-top:84px; }
 .menu .home { display:none; flex:0 0 auto; align-items:center; gap:6px; margin-right:4px; padding:0; border:0; color:var(--text); background:none; font-family:"Nanum Myeongjo", "AppleMyungjo", Batang, Georgia, serif; font-size:1.15rem; white-space:nowrap; }
 .menu.stuck .home { display:flex; }
 @media (max-width:480px) { .menu.stuck a { font-size:.8rem; padding-top:10px; padding-bottom:10px; white-space:nowrap; } .menu.stuck .home { font-size:.95rem; gap:4px; margin-right:0; padding:0; } .menu.stuck .home img { width:24px; height:24px; } }
-@media (max-width:480px) { .menu a { font-size:.85rem; white-space:nowrap; } }
+@media (max-width:480px) { .menu a, .menu .drop button { font-size:.85rem; white-space:nowrap; } .menu.stuck .drop button { padding-top:10px; padding-bottom:10px; } }
 @media (max-width:429px) { .menu.stuck .home { font-size:0; } .menu.stuck .home img { width:36px; height:36px; } }
 .menu a { flex:1; padding:14px 4px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-size:1.05rem; font-weight:700; }
 .menu a[aria-current] { background:var(--accent); color:var(--bg); }
 .menu a:hover { text-decoration:underline; }
+.menu .drop { position:relative; flex:1; display:flex; }
+.menu .drop button { width:100%; padding:14px 4px; border:2px solid var(--accent); border-radius:8px; background:var(--bg); color:var(--accent); font:inherit; font-size:1.05rem; font-weight:700; cursor:pointer; white-space:nowrap; }
+.menu .drop button.current { background:var(--accent); color:var(--bg); }
+.menu .sub { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; background:var(--bg); border:2px solid var(--accent); border-radius:8px; overflow:hidden; }
+.menu .sub a { flex:none; border:0; border-radius:0; padding:12px 4px; }
+.menu .drop.open .sub { display:flex; }
+@media (hover:hover) { .menu .drop:hover .sub { display:flex; } }
+.menu .drop.closed .sub { display:none; }
 .day-group { scroll-margin-top:12px; }
 .day { margin:16px 0 0; font-family:inherit; font-size:.8rem; color:var(--muted); }
 ul { list-style:none; margin:0; padding:0; }

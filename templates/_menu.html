@@ -1,8 +1,18 @@
 <nav class="menu" aria-label="메뉴">
   <a class="home" href="index.html" aria-label="툴슐랭 홈"><img src="icon.svg" alt="" width="30" height="30">툴슐랭</a>
+  {% set in_news = page in ("news", "month", "videos") %}
+  {% if videos %}
+  <div class="drop">
+    <button type="button" aria-expanded="false"{% if in_news %} class="current"{% endif %}>AI 뉴스 ▾</button>
+    <div class="sub">
+      <a href="index.html"{% if page == "news" %} aria-current="page"{% endif %}>기사</a>
+      <a href="videos.html"{% if page == "videos" %} aria-current="page"{% endif %}>영상</a>
+    </div>
+  </div>
+  {% else %}
   <a href="index.html"{% if page == "news" %} aria-current="page"{% endif %}>AI 뉴스</a>
-  {% if picks %}<a href="{% if page in ("board", "videos") %}index.html{% endif %}#picks">직접 써본 글</a>{% endif %}
-  {% if videos %}<a href="videos.html"{% if page == "videos" %} aria-current="page"{% endif %}>영상</a>{% endif %}
+  {% endif %}
+  {% if picks %}<a href="picks.html"{% if page == "picks" %} aria-current="page"{% endif %}>직접 써본 글</a>{% endif %}
   {% if board %}<a href="board.html"{% if page == "board" %} aria-current="page"{% endif %}>게시판</a>{% endif %}
 </nav>
 <script>
@@ -10,25 +20,18 @@
 if ("IntersectionObserver" in window) new IntersectionObserver(([head]) => {
   document.querySelector(".menu").classList.toggle("stuck", !head.isIntersecting);
 }).observe(document.querySelector("header .brand"));
-// 지금 보고 있는 구역의 메뉴를 칠한다
+
+// 마우스는 올리기만 해도 열리고(CSS), 손가락과 키보드는 눌러서 연다
 (() => {
-  const mine = document.querySelector('.menu a[href="#picks"]');
-  const news = document.querySelector('.menu a[href="index.html"]:not(.home)');
-  if (!mine) return;
-  const mark = () => {
-    const section = document.getElementById("picks");  // 이 스크립트보다 아래에 있다
-    if (!section) return;
-    // 화면 위쪽 40% 안에 올라왔거나, 더 내릴 수 없는 바닥에서 보이면 그 구역이다
-    const top = section.getBoundingClientRect().top;
-    const bottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
-    const inside = top <= innerHeight * 0.4 || (bottom && top < innerHeight);
-    (inside ? mine : news).setAttribute("aria-current", inside ? "true" : {{ ("page" if page == "news" else "true")|tojson }});
-    (inside ? news : mine).removeAttribute("aria-current");
-  };
-  addEventListener("scroll", mark, { passive: true });
-  addEventListener("resize", mark);
-  addEventListener("click", () => setTimeout(mark));  // 날짜를 바꾸면 구역 위치가 달라진다
-  addEventListener("DOMContentLoaded", mark);
-  addEventListener("load", mark);
+  const drop = document.querySelector(".menu .drop");
+  if (!drop) return;
+  const button = drop.querySelector("button");
+  // closed는 마우스가 올라가 있어도 닫아 두는 표시다
+  const set = (open, hold) => { drop.classList.toggle("open", open); drop.classList.toggle("closed", !!hold); button.setAttribute("aria-expanded", String(open)); };
+  drop.addEventListener("mouseleave", () => drop.classList.remove("closed"));
+  button.addEventListener("click", () => { const open = drop.classList.contains("open"); set(!open, open); });
+  document.addEventListener("click", (event) => { if (!drop.contains(event.target)) set(false); });
+  document.addEventListener("keydown", (event) => { if (event.key !== "Escape") return; if (drop.contains(document.activeElement)) button.focus(); set(false, true); });
+  drop.addEventListener("focusout", (event) => { if (event.relatedTarget && !drop.contains(event.relatedTarget)) set(false); });
 })();
 </script>

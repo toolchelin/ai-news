@@ -40,7 +40,7 @@ def test_month_page_keeps_old_news_and_picks(tmp_path):
     front = build.build(root, root / "dist", now=NOW).read_text(encoding="utf-8")
     month = (root / "dist" / "2026-12.html").read_text(encoding="utf-8")
     assert "옛뉴스" not in front and 'href="2026-12.html"' in front
-    assert "옛뉴스" in month and "고른 제목" in month and 'href="index.html"' in month
+    assert "옛뉴스" in month and "고른 제목" not in month and 'href="index.html"' in month
 
 
 def test_source_turned_private_disappears_from_archive_pages(tmp_path):
