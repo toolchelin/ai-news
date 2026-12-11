@@ -79,3 +79,15 @@ git push
 - 틀린 요약은 해당 날짜 파일에서 고치거나, `site.yaml`의 `hidden`에 주소를 넣어 내린다.
 - TechCrunch RSS 약관에 AI 요약을 허용한다는 문구는 없다. 문제 제기가 오면 워크플로에서 `digest.py` 단계를 빼고 `digests`를 지운다.
 
+## 게시판
+
+글·댓글은 Supabase(무료 등급)에 저장하고 `board.html`이 직접 읽고 쓴다.
+
+1. supabase.com에서 프로젝트를 만든다.
+2. SQL Editor에 `board/schema.sql` 전체를 붙여넣고 Run.
+3. `site.yaml`의 `board.url`, `board.key`(sb_publishable_ 키만)를 채우고 올린다.
+
+- 글 지우기: Table Editor → posts에서 행 삭제(댓글도 함께 삭제). 잠시 숨기려면 `hidden` 체크.
+- 도배 방지: 1분 3개, 하루 40개(한 접속 주소), 1시간 200개(전체). 링크는 거절. 신고 5번이면 숨김(한 접속 주소는 하루 5번까지 신고).
+- 끄기: `board.url`과 `board.key`를 비우고 올린다. 데이터까지 막으려면 Supabase에서 프로젝트를 일시정지한다.
+

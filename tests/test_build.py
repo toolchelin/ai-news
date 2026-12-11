@@ -122,3 +122,35 @@ def test_brand_icon_is_linked_and_copied(tmp_path):
     root = site(tmp_path, [])
     page = render(root)
     assert 'rel="icon"' in page and "툴슐랭" in page and (root / "dist" / "icon.svg").is_file()
+
+
+def with_board(root, url, key):
+    (root / "site.yaml").write_text(
+        json.dumps({"name": "n", "tagline": "t", "board": {"url": url, "key": key}}), encoding="utf-8"
+    )
+    return root
+
+
+def test_board_is_off_until_configured(tmp_path):
+    root = site(tmp_path, [])
+    assert "board.html" not in render(root) and not (root / "dist" / "board.html").exists()
+
+
+def test_board_page_is_built_with_public_key(tmp_path):
+    root = with_board(site(tmp_path, []), "https://abc.supabase.co", "sb_publishable_x1")
+    assert 'href="board.html"' in render(root)
+    board = (root / "dist" / "board.html").read_text(encoding="utf-8")
+    assert "sb_publishable_x1" in board and "connect-src https://abc.supabase.co;" in board and "innerHTML" not in board
+
+
+@pytest.mark.parametrize(
+    "url, key",
+    [
+        ("https://abc.supabase.co", "sb_secret_x1"),
+        ("https://abc.supabase.co", "eyJhbGciOi.legacy"),
+        ("https://evil.test", "sb_publishable_x1"),
+    ],
+)
+def test_secret_key_or_foreign_url_stops_the_build(tmp_path, url, key):
+    with pytest.raises(ValueError):
+        render(with_board(site(tmp_path, []), url, key))

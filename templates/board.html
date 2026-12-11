@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src {{ board.url }}; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>게시판 · {{ site.name }}</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+{% include "_style.html" %}
+<style>
+.box { max-width:720px; margin:0 auto; }
+form { display:grid; gap:8px; margin-top:12px; }
+input, textarea, select, button { font:inherit; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; min-width:0; }
+textarea { min-height:90px; resize:vertical; }
+button { cursor:pointer; }
+button.primary { background:var(--accent); border-color:var(--accent); color:var(--bg); font-weight:700; }
+.row { display:flex; gap:8px; flex-wrap:wrap; }
+.row input { flex:1 1 140px; }
+.post { padding:16px 0; border-bottom:1px solid var(--line); }
+.text { white-space:pre-wrap; margin:6px 0; }
+.link { border:0; padding:4px 8px 4px 0; color:var(--muted); font-size:.85rem; background:none; }
+.replies { margin-left:16px; padding-left:12px; border-left:2px solid var(--line); }
+.reply { padding:8px 0; }
+.status { color:var(--accent); font-size:.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="56" height="56"><h1>툴슐랭</h1></a>
+  <p class="slogan">게시판</p>
+  <a class="back" href="index.html">← 뉴스로</a>
+</header>
+<main class="box">
+  <h2>AI 써본 이야기</h2>
+  <p class="muted note">로그인 없이 쓸 수 있어요. 이름·연락처 같은 개인정보는 적지 마세요. 비방·광고 글은 지워지고, 신고가 5번 쌓이면 자동으로 숨겨져요. 도배를 막으려고 접속 주소를 알아볼 수 없게 바꾼 값을 저장해요.</p>
+  <form id="write">
+    <div class="row">
+      <select id="category" aria-label="종류"><option>후기</option><option>문제점</option><option>생각</option></select>
+      <input id="nickname" placeholder="별명" aria-label="별명" maxlength="20" required>
+    </div>
+    <textarea id="body" placeholder="써본 AI, 불편했던 점, 내 생각을 적어 주세요" aria-label="내용" maxlength="2000" required></textarea>
+    <button class="primary">올리기</button>
+  </form>
+  <p class="status" id="status" role="status"></p>
+  <div id="list"><p class="muted">불러오는 중…</p></div>
+</main>
+<footer class="muted">{% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}</footer>
+<script>
+(() => {
+  const URL_BASE = {{ board.url|tojson }} + "/rest/v1/";
+  const KEY = {{ board.key|tojson }};
+  const list = document.getElementById("list");
+  const status = document.getElementById("status");
+  const form = document.getElementById("write");
+  let newest = "";
+
+  const call = async (path, options = {}) => {
+    const response = await fetch(URL_BASE + path, { ...options, headers: { apikey: KEY, "Content-Type": "application/json" } });
+    if (!response.ok) {
+      const error = await response.json().catch(() => ({}));
+      // 데이터베이스가 직접 알려 주는 안내(P0001)만 그대로 보여준다
+      throw new Error(error.code === "P0001" ? error.message : "처리하지 못했어요. 잠시 뒤에 다시 해 주세요");
+    }
+    return response.status === 200 ? response.json() : null;
+  };
+
+  // 방문자가 쓴 글은 textContent로만 넣는다 (HTML로 해석하지 않는다)
+  const make = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  const when = (value) => new Date(value).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+
+  const send = async (row) => {
+    await call("posts", { method: "POST", body: JSON.stringify(row) });
+    await load(true);
+  };
+
+  const entry = (post, className) => {
+    const node = make("div", className);
+    node.append(make("p", "muted", `${post.nickname} · ${when(post.created_at)}`), make("p", "text", post.body));
+    const report = make("button", "link", "신고");
+    report.type = "button";
+    report.onclick = async () => {
+      if (!confirm("이 글을 신고할까요?")) return;
+      try {
+        await call("rpc/report_post", { method: "POST", body: JSON.stringify({ target: post.id }) });
+        status.textContent = "신고했어요";
+        await load(true);
+      } catch (error) { status.textContent = error.message; }
+    };
+    node.append(report);
+    return node;
+  };
+
+  const thread = (post, replies) => {
+    const node = entry(post, "post");
+    node.prepend(make("p", "kicker", post.category));
+    const reply = make("button", "link", `댓글 ${replies.length} · 쓰기`);
+    reply.type = "button";
+    const box = make("div", "replies");
+    replies.forEach((item) => box.append(entry(item, "reply")));
+    reply.onclick = () => {
+      if (box.querySelector("form")) return;
+      const answer = make("form");
+      const name = make("input");
+      name.placeholder = "별명"; name.maxLength = 20; name.required = true; name.setAttribute("aria-label", "별명");
+      name.value = document.getElementById("nickname").value;
+      const text = make("textarea");
+      text.placeholder = "댓글"; text.maxLength = 2000; text.required = true; text.setAttribute("aria-label", "댓글");
+      answer.append(name, text, make("button", "primary", "댓글 올리기"));
+      answer.onsubmit = async (event) => {
+        event.preventDefault();
+        const button = answer.querySelector("button");
+        button.disabled = true;
+        try {
+          await send({ parent_id: post.id, category: post.category, nickname: name.value, body: text.value });
+          status.textContent = "";
+        } catch (error) { status.textContent = error.message; button.disabled = false; alert(error.message); }
+      };
+      box.append(answer);
+      text.focus();
+    };
+    node.append(reply, box);
+    return node;
+  };
+
+  const load = async (force) => {
+    try {
+      const columns = "id,created_at,parent_id,category,nickname,body";
+      const posts = await call(`posts?select=${columns}&parent_id=is.null&order=id.desc&limit=50`);
+      const replies = posts.length
+        ? await call(`posts?select=${columns}&parent_id=in.(${posts.map((p) => p.id).join(",")})&order=id.asc&limit=500`)
+        : [];
+      const stamp = JSON.stringify([posts, replies]);
+      // 댓글을 쓰는 중에는 화면을 갈아끼우지 않는다
+      const typing = [...list.querySelectorAll("textarea")].some((node) => node.value);
+      if (stamp === newest || (!force && typing)) return;
+      newest = stamp;
+      list.replaceChildren(...(posts.length
+        ? posts.map((post) => thread(post, replies.filter((item) => item.parent_id === post.id)))
+        : [make("p", "muted", "아직 글이 없어요. 첫 글을 남겨 주세요.")]));
+    } catch (error) {
+      if (!newest) list.replaceChildren(make("p", "muted", "게시판을 불러오지 못했어요."));
+    }
+  };
+
+  form.onsubmit = async (event) => {
+    event.preventDefault();
+    const button = form.querySelector("button");
+    button.disabled = true;
+    status.textContent = "올리는 중…";
+    try {
+      const body = document.getElementById("body");
+      await send({ category: document.getElementById("category").value, nickname: document.getElementById("nickname").value, body: body.value });
+      body.value = "";
+      status.textContent = "올렸어요";
+    } catch (error) { status.textContent = error.message; }
+    button.disabled = false;
+  };
+
+  load();
+  setInterval(() => { if (!document.hidden) load(false); }, 30000);
+})();
+</script>
+</body>
+</html>

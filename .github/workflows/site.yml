@@ -53,6 +53,9 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      # Supabase 무료 프로젝트는 1주일 동안 요청이 없으면 멈추므로 한 번씩 읽어 둔다
+      - run: python keepalive.py
+        continue-on-error: true
       - run: python build.py
       - uses: actions/upload-pages-artifact@v5
         with:

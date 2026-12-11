@@ -4,6 +4,7 @@
 """
 
 import json
+import re
 import shutil
 import sys
 from datetime import date, datetime, timedelta, timezone
@@ -46,6 +47,20 @@ def check_evidence(path, pick):
         if not str(entry.get("caption") or "").strip():
             raise ValueError(f"{path.name}: {name}의 caption이 비어 있음")
     return evidence
+
+
+def board_settings(site):
+    """게시판 주소와 공개용 키. 비어 있으면 게시판을 만들지 않는다."""
+    board = site.get("board") or {}
+    url, key = str(board.get("url") or "").strip().rstrip("/"), str(board.get("key") or "").strip()
+    if not url and not key:
+        return None
+    if not re.fullmatch(r"https://[a-z0-9]+\.supabase\.co", url):
+        raise ValueError("board.url은 https://프로젝트.supabase.co 형식")
+    # 비밀 키가 공개 페이지에 실리면 누구나 모든 글을 지울 수 있다
+    if not re.fullmatch(r"sb_publishable_[A-Za-z0-9_-]+", key):
+        raise ValueError("board.key는 sb_publishable_ 로 시작하는 공개용 키만")
+    return {"url": url, "key": key}
 
 
 def load_picks(folder, drafts):
@@ -139,6 +154,7 @@ def build(root, output, drafts=False, now=None):
     template = environment.get_template("index.html")
     shared = {
         "site": site,
+        "board": board_settings(site),
         "months": list(labels.items()),
         "collected": f"{day_label(collected)} {collected:%H:%M}",
         "drafts": drafts,
@@ -162,6 +178,10 @@ def build(root, output, drafts=False, now=None):
         (output / f"{month}.html").write_text(page, encoding="utf-8")
 
     recent = [item for item in items if local_time(item) >= now - WINDOW]
+    if shared["board"]:
+        (output / "board.html").write_text(environment.get_template("board.html").render(**shared), encoding="utf-8")
+    else:
+        (output / "board.html").unlink(missing_ok=True)
     target = output / "index.html"
     target.write_text(
         template.render(**shared, month=None, picks=picks[:FRONT_PICKS], days=by_day(recent, digests)), encoding="utf-8"
