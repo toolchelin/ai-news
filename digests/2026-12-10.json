@@ -14,5 +14,13 @@
   "ko_title": "메타, 메신저에 AI 어시스턴트 '뮤즈' 도입",
   "summary": "메타가 별도의 애플리케이션 다운로드 없이 친숙한 메신저 앱을 통해 AI 어시스턴트 뮤즈를 이용할 수 있도록 확장한다. 이는 구글의 AI 에이전트 미니 출시와 함께 진행된다.",
   "use": "별도 앱 설치 없이 메신저 환경에서 AI 어시스턴트를 바로 활용하고 싶은 일반 사용자에게 적합하다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+  "original": "Former product chief at X launches trust infrastructure startup called Foil",
+  "source": "TechCrunch",
+  "ko_title": "전 X 제품 책임자, AI 에이전트 구분을 위한 보안 스타트업 'Foil' 설립",
+  "summary": "디지털 환경에 AI 에이전트가 통합됨에 따라 기업들이 좋은 봇과 나쁜 봇을 구분할 수 있도록 돕는 새로운 스타트업이 출범했다. 에이전트 환경에서 신뢰할 수 있는 인프라를 제공하는 것을 목표로 한다.",
+  "use": "보안 담당자와 개발자는 디지털 흐름에 유입되는 다양한 AI 봇을 식별하고 관리하는 데 활용할 수 있다."
  }
 ]
