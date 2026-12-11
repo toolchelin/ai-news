@@ -1,0 +1,5 @@
+<nav class="menu" aria-label="메뉴">
+  <a href="index.html"{% if page == "news" %} aria-current="page"{% endif %}>AI 뉴스</a>
+  {% if picks %}<a href="{% if page == "board" %}index.html{% endif %}#picks">직접 써본 글</a>{% endif %}
+  {% if board %}<a href="board.html"{% if page == "board" %} aria-current="page"{% endif %}>게시판</a>{% endif %}
+</nav>

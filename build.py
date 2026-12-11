@@ -179,7 +179,7 @@ def build(root, output, drafts=False, now=None):
 
     recent = [item for item in items if local_time(item) >= now - WINDOW]
     if shared["board"]:
-        (output / "board.html").write_text(environment.get_template("board.html").render(**shared), encoding="utf-8")
+        (output / "board.html").write_text(environment.get_template("board.html").render(**shared, picks=picks), encoding="utf-8")
     else:
         (output / "board.html").unlink(missing_ok=True)
     target = output / "index.html"

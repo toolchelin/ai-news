@@ -15,10 +15,8 @@
   <p class="slogan">{{ site.name }}</p>
   <p class="muted tagline">{{ site.tagline }}</p>
   <div class="dateline"><span>{% if month %}{{ month_label }} 모음{% else %}{{ today }}{% endif %}</span><span>하루 세 번 갱신</span></div>
-  {% if month %}<a class="back" href="index.html">← 최신 소식</a>{% endif %}
-  {% if picks %}<a class="back" href="#picks">직접 써본 글 보기 ↓</a>{% endif %}
-  {% if board %}<a class="back" href="board.html">게시판 →</a>{% endif %}
 </header>
+{% set page = "month" if month else "news" %}{% include "_menu.html" %}
 <main>
   <section aria-labelledby="latest">
     <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}날짜별 AI 뉴스{% endif %}</h2>

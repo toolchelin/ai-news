@@ -23,20 +23,30 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
 .replies { margin-left:16px; padding-left:12px; border-left:2px solid var(--line); }
 .reply { padding:8px 0; }
 .status { color:var(--accent); font-size:.9rem; }
+.kinds { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; width:100%; margin:0; padding:0; border:0; }
+.kinds legend { margin-bottom:6px; font-weight:700; }
+.kinds input { position:absolute; opacity:0; }
+.kinds span { display:block; padding:12px 4px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-weight:700; cursor:pointer; }
+.kinds input:checked + span { background:var(--accent); color:var(--bg); }
+@media (forced-colors:active) { .kinds input:checked + span { border-style:double; border-width:6px; padding:8px 0; } }
+.kinds input:focus-visible + span { outline:3px solid var(--text); outline-offset:2px; }
 </style>
 </head>
 <body>
 <header>
   <a class="brand" href="index.html"><img src="icon.svg" alt="" width="56" height="56"><h1>툴슐랭</h1></a>
   <p class="slogan">게시판</p>
-  <a class="back" href="index.html">← 뉴스로</a>
 </header>
+{% set page = "board" %}{% include "_menu.html" %}
 <main class="box">
   <h2>AI 써본 이야기</h2>
   <p class="muted note">로그인 없이 쓸 수 있어요. 이름·연락처 같은 개인정보는 적지 마세요. 비방·광고 글은 지워지고, 신고가 5번 쌓이면 자동으로 숨겨져요. 도배를 막으려고 접속 주소를 알아볼 수 없게 바꾼 값을 저장해요.</p>
   <form id="write">
     <div class="row">
-      <select id="category" aria-label="종류"><option>후기</option><option>문제점</option><option>생각</option></select>
+      <fieldset class="kinds">
+        <legend>어떤 글인가요? 하나를 눌러 주세요</legend>
+        {% for name in ["후기", "문제점", "생각"] %}<label><input type="radio" name="category" value="{{ name }}"{% if loop.first %} checked{% endif %}><span>{{ name }}</span></label>{% endfor %}
+      </fieldset>
       <input id="nickname" placeholder="별명" aria-label="별명" maxlength="20" required>
     </div>
     <textarea id="body" placeholder="써본 AI, 불편했던 점, 내 생각을 적어 주세요" aria-label="내용" maxlength="2000" required></textarea>
@@ -155,7 +165,7 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
     status.textContent = "올리는 중…";
     try {
       const body = document.getElementById("body");
-      await send({ category: document.getElementById("category").value, nickname: document.getElementById("nickname").value, body: body.value });
+      await send({ category: form.elements.category.value, nickname: document.getElementById("nickname").value, body: body.value });
       body.value = "";
       status.textContent = "올렸어요";
     } catch (error) { status.textContent = error.message; }

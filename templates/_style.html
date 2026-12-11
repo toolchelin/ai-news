@@ -27,9 +27,13 @@ h3 { margin-top:4px; font-size:1.15rem; line-height:1.4; }
 details { margin-top:4px; }
 summary { cursor:pointer; color:var(--muted); font-size:.85rem; }
 .use { margin:10px 0; padding-left:12px; border-left:3px solid var(--accent); font-size:.92rem; }
-.dates { display:flex; overflow-x:auto; border-bottom:1px solid var(--line); }
-.date-chip { flex:0 0 auto; padding:10px 14px 8px; border-bottom:3px solid transparent; color:var(--muted); font-size:.9rem; }
-.date-chip[aria-current] { border-bottom-color:var(--accent); color:var(--text); font-weight:700; }
+.dates { display:flex; gap:8px; overflow-x:auto; padding:10px 2px; }
+.date-chip { flex:0 0 auto; min-width:76px; padding:10px 16px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-weight:700; }
+.date-chip[aria-current] { background:var(--accent); color:var(--bg); }
+.menu { display:flex; max-width:1120px; margin:14px auto 0; padding:0 clamp(16px, 3vw, 32px); gap:6px; }
+.menu a { flex:1; padding:14px 4px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-size:1.05rem; font-weight:700; }
+.menu a[aria-current] { background:var(--accent); color:var(--bg); }
+.menu a:hover { text-decoration:underline; }
 .day-group { scroll-margin-top:12px; }
 .day { margin:16px 0 0; font-family:inherit; font-size:.8rem; color:var(--muted); }
 ul { list-style:none; margin:0; padding:0; }
