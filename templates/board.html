@@ -23,13 +23,17 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
 .replies { margin-left:16px; padding-left:12px; border-left:2px solid var(--line); }
 .reply { padding:8px 0; }
 .status { color:var(--accent); font-size:.9rem; }
-.kinds { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; width:100%; margin:0; padding:0; border:0; }
+.kinds { display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; width:100%; margin:0; padding:0; border:0; }
 .kinds legend { margin-bottom:6px; font-weight:700; }
 .kinds input { position:absolute; opacity:0; }
-.kinds span { display:block; padding:12px 4px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-weight:700; cursor:pointer; }
+.kinds span { display:flex; align-items:center; justify-content:center; height:100%; padding:12px 4px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-weight:700; cursor:pointer; }
 .kinds input:checked + span { background:var(--accent); color:var(--bg); }
 @media (forced-colors:active) { .kinds input:checked + span { border-style:double; border-width:6px; padding:8px 0; } }
 .kinds input:focus-visible + span { outline:3px solid var(--text); outline-offset:2px; }
+@media (max-width:560px) { .kinds { grid-template-columns:repeat(2, 1fr); } }
+.filters { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 4px; }
+.filters button { border:2px solid var(--accent); color:var(--accent); font-weight:700; }
+.filters button[aria-pressed="true"] { background:var(--accent); color:var(--bg); text-decoration:underline; }
 </style>
 </head>
 <body>
@@ -38,6 +42,7 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
   <p class="slogan">게시판</p>
 </header>
 {% set page = "board" %}{% include "_menu.html" %}
+{% set kinds = ["후기", "문제점", "생각", "직접 사용해본 툴"] %}
 <main class="box">
   <h2>AI 써본 이야기</h2>
   <p class="muted note">로그인 없이 쓸 수 있어요. 이름·연락처 같은 개인정보는 적지 마세요. 비방·광고 글은 지워지고, 신고가 5번 쌓이면 자동으로 숨겨져요. 도배를 막으려고 접속 주소를 알아볼 수 없게 바꾼 값을 저장해요.</p>
@@ -45,7 +50,7 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
     <div class="row">
       <fieldset class="kinds">
         <legend>어떤 글인가요? 하나를 눌러 주세요</legend>
-        {% for name in ["후기", "문제점", "생각"] %}<label><input type="radio" name="category" value="{{ name }}"{% if loop.first %} checked{% endif %}><span>{{ name }}</span></label>{% endfor %}
+        {% for name in kinds %}<label><input type="radio" name="category" value="{{ name }}"{% if loop.first %} checked{% endif %}><span>{{ name }}</span></label>{% endfor %}
       </fieldset>
       <input id="nickname" placeholder="별명" aria-label="별명" maxlength="20" required>
     </div>
@@ -53,6 +58,9 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
     <button class="primary">올리기</button>
   </form>
   <p class="status" id="status" role="status"></p>
+  <div class="filters" role="group" aria-label="분류별로 보기">
+    {% for name in ["전체"] + kinds %}<button type="button" data-kind="{{ "" if loop.first else name }}" aria-pressed="{{ "true" if loop.first else "false" }}">{{ name }}</button>{% endfor %}
+  </div>
   <div id="list"><p class="muted">불러오는 중…</p></div>
 </main>
 <footer class="muted">{% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}</footer>
@@ -64,6 +72,9 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
   const status = document.getElementById("status");
   const form = document.getElementById("write");
   let newest = "";
+  let kind = "";   // 골라 보는 분류. 비어 있으면 전체
+  let asked = 0;   // 늦게 도착한 이전 분류의 답은 버린다
+  const filters = [...document.querySelectorAll(".filters button")];
 
   const call = async (path, options = {}) => {
     const response = await fetch(URL_BASE + path, { ...options, headers: { apikey: KEY, "Content-Type": "application/json" } });
@@ -86,7 +97,9 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
 
   const send = async (row) => {
     await call("posts", { method: "POST", body: JSON.stringify(row) });
-    await load(true);
+    // 방금 쓴 글이 보이는 분류로 옮긴다
+    if (kind && kind !== row.category) await choose(row.category);
+    else await load(true);
   };
 
   const entry = (post, className) => {
@@ -139,12 +152,14 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
   };
 
   const load = async (force) => {
+    const turn = ++asked;
     try {
       const columns = "id,created_at,parent_id,category,nickname,body";
-      const posts = await call(`posts?select=${columns}&parent_id=is.null&order=id.desc&limit=50`);
+      const posts = await call(`posts?select=${columns}&parent_id=is.null${kind ? `&category=eq.${encodeURIComponent(kind)}` : ""}&order=id.desc&limit=50`);
       const replies = posts.length
         ? await call(`posts?select=${columns}&parent_id=in.(${posts.map((p) => p.id).join(",")})&order=id.asc&limit=500`)
         : [];
+      if (turn !== asked) return;
       const stamp = JSON.stringify([posts, replies]);
       // 댓글을 쓰는 중에는 화면을 갈아끼우지 않는다
       const typing = [...list.querySelectorAll("textarea")].some((node) => node.value);
@@ -152,11 +167,23 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
       newest = stamp;
       list.replaceChildren(...(posts.length
         ? posts.map((post) => thread(post, replies.filter((item) => item.parent_id === post.id)))
-        : [make("p", "muted", "아직 글이 없어요. 첫 글을 남겨 주세요.")]));
+        : [make("p", "muted", kind ? "이 분류에는 아직 글이 없어요." : "아직 글이 없어요. 첫 글을 남겨 주세요.")]));
     } catch (error) {
-      if (!newest) list.replaceChildren(make("p", "muted", "게시판을 불러오지 못했어요."));
+      if (turn === asked && !newest) list.replaceChildren(make("p", "muted", "게시판을 불러오지 못했어요."));
     }
   };
+
+  const choose = (name) => {
+    if (name === kind) return load(true);  // 같은 분류를 다시 누르면 쓰던 댓글을 지우지 않고 새로 읽기만 한다
+    kind = name;
+    newest = "";
+    filters.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.kind === name)));
+    // 고른 분류가 있으면 글쓰기 분류도 맞춰 준다
+    if (name) form.elements.category.value = name;
+    list.replaceChildren(make("p", "muted", "불러오는 중…"));
+    return load(true);
+  };
+  filters.forEach((button) => button.addEventListener("click", () => choose(button.dataset.kind)));
 
   form.onsubmit = async (event) => {
     event.preventDefault();

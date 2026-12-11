@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if drafts %}<meta name="robots" content="noindex">{% endif %}
-<title>직접 써본 글 · {{ site.name }}</title>
+<title>직접 사용해본 툴 · {{ site.name }}</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 {% include "_style.html" %}
 </head>
 <body>
 <header>
   <a class="brand" href="index.html"><img src="icon.svg" alt="" width="56" height="56"><h1>툴슐랭</h1></a>
-  <p class="slogan">직접 써본 글</p>
+  <p class="slogan">직접 사용해본 툴</p>
 </header>
 {% set page = "picks" %}{% include "_menu.html" %}
 <main>
   <section aria-labelledby="picks">
-    <h2 id="picks">직접 써보고 정리한 글</h2>
+    <h2 id="picks">직접 사용해본 툴</h2>
     {% for pick in picks %}
     <article class="pick">
       <p class="kicker">{% if pick.draft %}초안 · {% endif %}{% if pick.tried %}직접 써봤어요 · {% endif %}{{ pick.price }}</p>

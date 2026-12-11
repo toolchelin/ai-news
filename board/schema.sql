@@ -5,7 +5,7 @@ create table public.posts (
   id bigint generated always as identity primary key,
   created_at timestamptz not null default now(),
   parent_id bigint references public.posts(id) on delete cascade,  -- 있으면 댓글
-  category text not null check (category in ('후기', '문제점', '생각')),
+  category text not null check (category in ('후기', '문제점', '생각', '직접 사용해본 툴')),
   nickname text not null check (char_length(btrim(nickname)) between 1 and 20),
   body text not null check (char_length(btrim(body)) between 2 and 2000),
   hidden boolean not null default false
