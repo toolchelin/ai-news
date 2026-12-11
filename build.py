@@ -68,10 +68,20 @@ def local_time(item):
 
 
 def by_day(items):
+    """최신 날짜부터 (id, 버튼 글자, 요일, 제목, 항목들)로 묶는다."""
     days = {}
     for item in sorted(items, key=lambda item: item["published"], reverse=True):
-        days.setdefault(day_label(local_time(item)), []).append(item)
-    return list(days.items())
+        days.setdefault(local_time(item).date(), []).append(item)
+    return [
+        {
+            "id": f"d-{day.isoformat()}",
+            "short": f"{day.month}/{day.day}",
+            "weekday": "월화수목금토일"[day.weekday()],
+            "label": day_label(day),
+            "items": entries,
+        }
+        for day, entries in days.items()
+    ]
 
 
 def build(root, output, drafts=False, now=None):

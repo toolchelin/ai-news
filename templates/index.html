@@ -39,6 +39,14 @@ nav { display:flex; flex-wrap:wrap; gap:8px; }
 nav a, .back { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:.9rem; }
 nav a[aria-current] { border-color:var(--accent); color:var(--accent); }
 .back { margin-top:16px; }
+.dates { display:flex; gap:8px; overflow-x:auto; padding:12px 2px 8px; }
+.date-chip { flex:0 0 auto; min-width:58px; text-align:center; border:1px solid var(--line); border-radius:12px; background:var(--card); padding:6px 10px; line-height:1.3; }
+.date-chip b, .date-chip span { display:block; }
+.date-chip span { color:var(--muted); font-size:.75rem; }
+.date-chip[aria-current] { border-color:var(--accent); background:var(--accent); color:var(--bg); }
+.date-chip[aria-current] span { color:var(--bg); }
+.day-group { scroll-margin-top:12px; }
+.headline { font-size:.95rem; line-height:1.5; }
 </style>
 </head>
 <body>
@@ -68,16 +76,23 @@ nav a[aria-current] { border-color:var(--accent); color:var(--accent); }
   <section aria-labelledby="latest">
     <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}새로 올라온 AI 뉴스{% endif %}</h2>
     <p class="muted">영문 원제 그대로이며, 누르면 원문으로 이동합니다.</p>
-    {% for day, items in days %}
-    <p class="day">{{ day }}</p>
+    {% if days %}
+    <div class="dates" role="group" aria-label="날짜 선택">
+      {% for day in days %}<a class="date-chip" href="#{{ day.id }}"><b>{{ day.short }}</b><span>{{ day.weekday }}</span></a>{% endfor %}
+    </div>
+    {% endif %}
+    {% for day in days %}
+    <div class="day-group" id="{{ day.id }}">
+    <h3 class="day">{{ day.label }} ({{ day.weekday }}) · {{ day['items']|length }}건</h3>
     <ul>
-      {% for item in items %}
+      {% for item in day['items'] %}
       <li><a href="{{ item.url }}" rel="noopener">
         <p class="headline" lang="{{ item.lang }}">{{ item.title }}</p>
         <p class="muted">{{ item.source }}</p>
       </a></li>
       {% endfor %}
     </ul>
+    </div>
     {% else %}
     <p class="muted">{% if month %}이 달에 모인 뉴스가 없어요.{% else %}최근 7일 동안 모인 소식이 없어요.{% endif %}</p>
     {% endfor %}
@@ -97,5 +112,27 @@ nav a[aria-current] { border-color:var(--accent); color:var(--accent); }
   <p>기사의 저작권은 각 출처에 있습니다. 요약은 원문과 다를 수 있으니 원문을 확인해 주세요.</p>
   {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
 </footer>
+<script>
+(() => {
+  const groups = [...document.querySelectorAll(".day-group")];
+  const chips = [...document.querySelectorAll(".date-chip")];
+  if (!groups.length) return;
+  const show = (id) => {
+    const chosen = groups.some((group) => group.id === id) ? id : groups[0].id;
+    groups.forEach((group) => { group.hidden = group.id !== chosen; });
+    chips.forEach((chip) => {
+      if (chip.hash === "#" + chosen) chip.setAttribute("aria-current", "true");
+      else chip.removeAttribute("aria-current");
+    });
+  };
+  chips.forEach((chip) => chip.addEventListener("click", (event) => {
+    event.preventDefault();
+    history.replaceState(null, "", chip.hash);
+    show(chip.hash.slice(1));
+  }));
+  addEventListener("hashchange", () => show(location.hash.slice(1)));
+  show(location.hash.slice(1));
+})();
+</script>
 </body>
 </html>

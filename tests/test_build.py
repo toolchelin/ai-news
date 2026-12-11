@@ -87,3 +87,13 @@ def test_items_older_than_a_week_are_not_listed(tmp_path):
 def test_quoted_boolean_stops_the_build(tmp_path, broken):
     with pytest.raises(ValueError):
         render(site(tmp_path, [], [pick(**broken)]))
+
+
+def test_news_has_one_selectable_group_per_korean_date(tmp_path):
+    items = [
+        item("Open", "https://x.test/1", published="2026-12-09T15:30:00+00:00"),
+        item("Open", "https://x.test/2", published="2026-12-09T14:00:00+00:00"),
+    ]
+    page = render(site(tmp_path, items))
+    for day in ("d-2026-12-10", "d-2026-12-09"):
+        assert f'href="#{day}"' in page and f'id="{day}"' in page
