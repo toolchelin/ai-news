@@ -96,3 +96,7 @@ git push
 `videos.py`가 `videos.yaml`의 공식 유튜브 채널에서 새 영상 목록을 받아 `videos/latest.json`에 저장하고, `videos.html`이 유튜브 재생기로 보여준다. 채널을 빼려면 `videos.yaml`에서 지우고 `videos/latest.json`을 삭제한다.
 
 게시판 분류를 늘릴 때는 `templates/board.html`의 목록과 데이터베이스의 `posts_category_check`를 함께 바꾼다(예: `board/add-tool-category.sql`).
+
+## 분야와 검색
+
+`classify.py`의 단어 규칙이 기사·영상 제목에 분야와 회사를 붙이고, `templates/_filter.html`이 버튼과 검색창을 만든다. 잘못 분류되면 단어 목록을 고친다.

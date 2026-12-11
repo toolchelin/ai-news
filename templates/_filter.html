@@ -1,0 +1,72 @@
+<form class="finder" role="search" hidden>
+  <input type="search" class="query" placeholder="검색: 반도체, 구글, 코딩 …" aria-label="분야, 회사, 제목 검색">
+  <div class="facet" data-facet="field"><b>분야</b></div>
+  <div class="facet" data-facet="company"><b>회사</b></div>
+  <p class="found muted" role="status"></p>
+  <button type="button" class="reset" hidden>처음으로</button>
+</form>
+<p class="nothing muted" hidden>맞는 결과가 없어요. 다른 말로 검색해 보세요.</p>
+<script>
+// 아래에 있는 목록이 다 만들어진 뒤에 분야·회사 버튼을 만든다
+document.addEventListener("DOMContentLoaded", () => {
+  const items = [...document.querySelectorAll("[data-item]")];
+  const form = document.querySelector(".finder");
+  if (!items.length) return;
+  const query = form.querySelector(".query");
+  const found = form.querySelector(".found");
+  const reset = form.querySelector(".reset");
+  const nothing = document.querySelector(".nothing");
+  const chosen = { field: "", company: "" };
+  const values = {
+    field: (item) => [item.dataset.field],
+    company: (item) => item.dataset.companies ? item.dataset.companies.split("|") : [],
+  };
+  const orders = { field: {{ fields|tojson }}, company: {{ companies|tojson }} };
+  const buttons = [];
+
+  const apply = () => {
+    const terms = query.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const active = terms.length > 0 || Boolean(chosen.field || chosen.company);
+    let count = 0;
+    items.forEach((item) => {
+      const match = terms.every((term) => item.dataset.search.includes(term))
+        && Object.keys(chosen).every((key) => !chosen[key] || values[key](item).includes(chosen[key]));
+      item.hidden = !match;
+      if (match) count += 1;
+    });
+    buttons.forEach(([button, key, name]) => button.setAttribute("aria-pressed", String(chosen[key] === name)));
+    document.body.classList.toggle("filtering", active);
+    document.querySelectorAll("[data-group]").forEach((group) => {
+      if (active) group.hidden = !group.querySelector("[data-item]:not([hidden])");
+      else if (!group.classList.contains("day-group")) group.hidden = false;
+    });
+    found.textContent = active ? `${count}건` : "";
+    reset.hidden = !active;
+    nothing.hidden = !active || count > 0;
+    if (!active) document.dispatchEvent(new Event("filter-clear"));
+    else document.dispatchEvent(new Event("filter-on"));
+  };
+  const clear = () => { query.value = ""; chosen.field = ""; chosen.company = ""; };
+
+  Object.keys(chosen).forEach((key) => {
+    const row = form.querySelector(`[data-facet="${key}"]`);
+    orders[key].forEach((name) => {
+      const count = items.filter((item) => values[key](item).includes(name)).length;
+      if (!count) return;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = `${name} ${count}`;
+      button.setAttribute("aria-pressed", "false");
+      button.addEventListener("click", () => { chosen[key] = chosen[key] === name ? "" : name; apply(); });
+      row.append(button);
+      buttons.push([button, key, name]);
+    });
+  });
+  query.addEventListener("input", apply);
+  form.addEventListener("submit", (event) => { event.preventDefault(); query.blur(); });
+  reset.addEventListener("click", () => { clear(); apply(); });
+  // 날짜 버튼을 누르면 검색을 풀고 그 날짜를 보여준다
+  document.querySelectorAll(".date-chip").forEach((chip) => chip.addEventListener("click", () => { clear(); apply(); }));
+  form.hidden = false;
+});
+</script>

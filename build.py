@@ -13,6 +13,7 @@ from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader
 
+from classify import COMPANIES, FIELDS, classify
 from collect import ROOT, WINDOW, normalize_url
 
 KST = timezone(timedelta(hours=9))
@@ -142,10 +143,15 @@ def build(root, output, drafts=False, now=None):
         else {**item, "ko": ""}
         for item in items
     ]
+    items = [{**item, **classify(item["title"], item["ko"], item["source"])} for item in items]
     picks = load_picks(root / "picks", drafts)
     digests = load_digests(root)
     videos = [
-        {**video, "day": day_label(datetime.fromisoformat(video["published"]).astimezone(KST))}
+        {
+            **video,
+            **classify(video["title"], video.get("ko"), video["channel"]),
+            "day": day_label(datetime.fromisoformat(video["published"]).astimezone(KST)),
+        }
         for video in load_videos(root)
     ]
     months = sorted(
@@ -163,6 +169,9 @@ def build(root, output, drafts=False, now=None):
         "collected": f"{day_label(collected)} {collected:%H:%M}",
         "drafts": drafts,
         "videos": videos,
+        "video_groups": [(field, rows) for field in FIELDS if (rows := [v for v in videos if v["field"] == field])],
+        "fields": FIELDS,
+        "companies": COMPANIES,
         "today": f"{day_label(collected)} {'월화수목금토일'[collected.weekday()]}요일",
     }
     output.mkdir(parents=True, exist_ok=True)

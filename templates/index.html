@@ -22,14 +22,16 @@
     <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}날짜별 AI 뉴스{% endif %}</h2>
     <p class="muted note">누르면 영문 원문으로 이동합니다. 한국어 제목은 기계 번역이라 틀릴 수 있어 원제를 함께 보여드려요.</p>
     {% if days %}
+    {% include "_filter.html" %}
     <div class="dates" role="group" aria-label="날짜 선택">
       {% for day in days %}<a class="date-chip" href="#{{ day.id }}"><b>{{ day.short }}</b><span>{{ day.weekday }}</span></a>{% endfor %}
     </div>
     {% endif %}
     {% for day in days %}
-    <div class="day-group" id="{{ day.id }}">
+    <div class="day-group" id="{{ day.id }}" data-group>
     <h3 class="day">{{ day.label }} ({{ day.weekday }}) · {{ day['items']|length }}건</h3>
     {% if day.digest %}
+    <div class="digest-block">
     <p class="muted note">AI 도구·개발 소식 자동 요약이에요. 직접 써보지 않았어요. 틀릴 수 있으니 원문을 확인해 주세요.</p>
     <div class="cards">
     {% for row in day.digest %}
@@ -44,19 +46,20 @@
     {% endfor %}
     </div>
     <h3 class="day">전체 목록</h3>
+    </div>
     {% endif %}
     <ul>
       {% for item in day['items'] %}
-      <li><a href="{{ item.url }}" rel="noopener">
+      <li data-item data-field="{{ item.field }}" data-companies="{{ item.companies|join('|') }}" data-search="{{ item.search }}"><a href="{{ item.url }}" rel="noopener">
         <time datetime="{{ item.published }}">{{ item.time }}</time>
         <div>
         {% if item.ko %}
         <p class="headline">{{ item.ko }}</p>
         <p class="muted original" lang="{{ item.lang }}">{{ item.title }}</p>
-        <p class="muted">{{ item.source }} · 자동 번역</p>
+        <p class="muted">{{ item.source }} · 자동 번역 · <span class="tag">{{ ([item.field] + item.companies)|join(" · ") }}</span></p>
         {% else %}
         <p class="headline" lang="{{ item.lang }}">{{ item.title }}</p>
-        <p class="muted">{{ item.source }}</p>
+        <p class="muted">{{ item.source }} · <span class="tag">{{ ([item.field] + item.companies)|join(" · ") }}</span></p>
         {% endif %}
         </div>
       </a></li>
@@ -88,8 +91,11 @@
   const groups = [...document.querySelectorAll(".day-group")];
   const chips = [...document.querySelectorAll(".date-chip")];
   if (!groups.length) return;
+  let current = "";
   const show = (id) => {
     const chosen = groups.some((group) => group.id === id) ? id : groups[0].id;
+    current = chosen;
+    if (document.body.classList.contains("filtering")) return;  // 검색 중에는 모든 날짜를 둔다
     groups.forEach((group) => { group.hidden = group.id !== chosen; });
     chips.forEach((chip) => {
       if (chip.hash === "#" + chosen) chip.setAttribute("aria-current", "true");
@@ -103,6 +109,9 @@
   }));
   // 날짜가 아닌 이동(#picks 등)에는 선택한 날짜를 그대로 둔다
   addEventListener("hashchange", () => { if (!location.hash || location.hash.startsWith("#d-")) show(location.hash.slice(1)); });
+  // 검색 중에는 모든 날짜에서 찾고, 검색을 풀면 보던 날짜로 돌아온다
+  document.addEventListener("filter-on", () => chips.forEach((chip) => chip.removeAttribute("aria-current")));
+  document.addEventListener("filter-clear", () => show(current));
   show(location.hash.slice(1));
 })();
 </script>
