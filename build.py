@@ -78,7 +78,7 @@ def by_day(items):
             "short": f"{day.month}/{day.day}",
             "weekday": "월화수목금토일"[day.weekday()],
             "label": day_label(day),
-            "items": entries,
+            "items": [{**item, "time": f"{local_time(item):%H:%M}"} for item in entries],
         }
         for day, entries in days.items()
     ]
@@ -117,6 +117,7 @@ def build(root, output, drafts=False, now=None):
         "months": list(labels.items()),
         "collected": f"{day_label(collected)} {collected:%H:%M}",
         "drafts": drafts,
+        "today": f"{day_label(collected)} {'월화수목금토일'[collected.weekday()]}요일",
     }
     output.mkdir(parents=True, exist_ok=True)
     for month in months:
