@@ -62,3 +62,11 @@ git push
 - 사이트 하단의 "마지막 수집" 시각으로 갱신 여부를 확인한다.
 - 예약 실행은 늦어지거나 건너뛸 수 있다. 급하면 `Run workflow`.
 - 새 출처를 공개하려면 약관을 확인한 뒤 `feeds.yaml`의 `publish`, `terms`, `checked`를 적는다.
+
+## 제목 번역
+
+영어 원제는 그대로 두고 기계 번역을 함께 보여준다. 번역은 `translations/ko.json`에 쌓인다.
+
+- 키 발급: Google AI Studio. 결제 수단을 연결하지 않으면 무료 등급이다. 무료 등급에 보낸 내용은 Google이 제품 개선에 쓰고 사람이 검토할 수 있다.
+- 등록: 저장소 **Settings → Secrets and variables → Actions → New repository secret**, 이름 `GEMINI_API_KEY`. 키는 파일이나 채팅에 적지 않는다.
+- 끄기: 그 비밀값을 지우면 새 번역이 멈춘다. 이미 번역한 것까지 숨기려면 `translations/ko.json`을 `{}`로 바꾼다.

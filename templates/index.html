@@ -75,7 +75,7 @@ nav a[aria-current] { border-color:var(--accent); color:var(--accent); }
 
   <section aria-labelledby="latest">
     <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}새로 올라온 AI 뉴스{% endif %}</h2>
-    <p class="muted">영문 원제 그대로이며, 누르면 원문으로 이동합니다.</p>
+    <p class="muted">누르면 영문 원문으로 이동합니다. 한국어 제목은 기계 번역이라 틀릴 수 있어 원제를 함께 보여드려요.</p>
     {% if days %}
     <div class="dates" role="group" aria-label="날짜 선택">
       {% for day in days %}<a class="date-chip" href="#{{ day.id }}"><b>{{ day.short }}</b><span>{{ day.weekday }}</span></a>{% endfor %}
@@ -87,8 +87,14 @@ nav a[aria-current] { border-color:var(--accent); color:var(--accent); }
     <ul>
       {% for item in day['items'] %}
       <li><a href="{{ item.url }}" rel="noopener">
+        {% if item.ko %}
+        <p class="headline">{{ item.ko }}</p>
+        <p class="muted" lang="{{ item.lang }}">{{ item.title }}</p>
+        <p class="muted">{{ item.source }} · 자동 번역</p>
+        {% else %}
         <p class="headline" lang="{{ item.lang }}">{{ item.title }}</p>
         <p class="muted">{{ item.source }}</p>
+        {% endif %}
       </a></li>
       {% endfor %}
     </ul>

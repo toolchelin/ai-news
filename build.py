@@ -94,6 +94,15 @@ def build(root, output, drafts=False, now=None):
     site = load_yaml(root / "site.yaml")
     # 같은 주소는 뒤에 오는 이번 수집분이 보관분을 덮어쓴다
     items = list({item["url"]: item for item in publishable(load(root) + data["items"], sources, site.get("hidden") or [])}.values())
+    translations_path = root / "translations" / "ko.json"
+    translations = json.loads(translations_path.read_text(encoding="utf-8")) if translations_path.exists() else {}
+    # 원제가 바뀐 항목의 옛 번역은 쓰지 않는다
+    items = [
+        {**item, "ko": translations[item["url"]]["ko"]}
+        if translations.get(item["url"], {}).get("title") == item["title"]
+        else {**item, "ko": ""}
+        for item in items
+    ]
     picks = load_picks(root / "picks", drafts)
     months = sorted(
         {local_time(item).strftime("%Y-%m") for item in items} | {pick["day"].strftime("%Y-%m") for pick in picks},

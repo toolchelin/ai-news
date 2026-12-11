@@ -5,3 +5,4 @@ dist/
 preview/
 codex_review*.md
 /DESIGN.md
+translations/*.tmp
