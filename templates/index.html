@@ -51,6 +51,9 @@ nav a { color:var(--accent); font-size:.9rem; }
 nav a[aria-current] { font-weight:700; text-decoration:underline; }
 footer { margin-top:44px; padding-top:16px; padding-bottom:40px; border-top:3px double var(--rule); }
 footer p + p { margin-top:6px; }
+.proof { margin-top:14px; }
+figure { margin:8px 0 14px; }
+figure img { display:block; max-width:100%; max-height:420px; border:1px solid var(--line); }
 .back { margin-right:14px; }
 .source-link { display:inline-block; padding:8px 0; color:var(--accent); font-size:.9rem; text-decoration:underline; text-underline-offset:3px; }
 @media (max-width:480px) { li a { grid-template-columns:minmax(0,1fr); gap:2px; } time { padding-top:0; } }
@@ -122,6 +125,12 @@ footer p + p { margin-top:6px; }
       <p class="summary">{{ parts[0] }}{% if parts|length > 1 %}.{% endif %}</p>
       {% if parts|length > 1 %}<details><summary>요약 더 보기</summary><p>{{ parts[1] }}</p></details>{% endif %}
       {% if pick.use %}<p class="use"><b>어디에 쓰나</b> {{ pick.use }}</p>{% endif %}
+      {% if pick.evidence %}
+      <p class="kicker proof">직접 해본 화면</p>
+      {% for entry in pick.evidence %}
+      <figure><a href="evidence/{{ entry.image|urlencode }}"><img src="evidence/{{ entry.image|urlencode }}" alt="{{ entry.caption }}" loading="lazy"></a><figcaption class="muted">{{ entry.caption }}</figcaption></figure>
+      {% endfor %}
+      {% endif %}
       <p class="muted">{{ pick.source }} · {{ pick.day_label }}</p>
       <a class="source-link" href="{{ pick.url }}" rel="noopener">원문 보기 →</a>
     </article>

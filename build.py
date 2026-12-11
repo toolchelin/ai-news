@@ -4,6 +4,7 @@
 """
 
 import json
+import shutil
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -16,6 +17,7 @@ from collect import ROOT, WINDOW, normalize_url
 KST = timezone(timedelta(hours=9))
 PRICES = ("무료", "일부 유료", "유료", "해당 없음")
 FRONT_PICKS = 5
+IMAGE_TYPES = (".png", ".jpg", ".jpeg", ".webp")
 PICK_FIELDS = ("title", "summary", "url", "source", "date", "price")
 
 
@@ -25,6 +27,25 @@ def load_yaml(path):
 
 def day_label(day):
     return f"{day.month}월 {day.day}일"
+
+
+def check_evidence(path, pick):
+    """직접 써본 화면 캡처 목록. picks/img 안의 그림 파일과 설명이 모두 있어야 한다."""
+    evidence = pick.get("evidence") or []
+    if not isinstance(evidence, list):
+        raise ValueError(f"{path.name}: evidence는 목록이어야 함")
+    if evidence and not pick.get("tried"):
+        raise ValueError(f"{path.name}: evidence는 직접 써본 글(tried: true)에만")
+    for entry in evidence:
+        name = str(entry.get("image") or "") if isinstance(entry, dict) else ""
+        if Path(name).name != name or Path(name).suffix.lower() not in IMAGE_TYPES:
+            raise ValueError(f"{path.name}: image는 {IMAGE_TYPES} 파일 이름만")
+        image = path.parent / "img" / name
+        if image.is_symlink() or not image.is_file():  # 링크로 바깥 파일이 공개되지 않게
+            raise ValueError(f"{path.name}: picks/img/{name} 파일이 없음")
+        if not str(entry.get("caption") or "").strip():
+            raise ValueError(f"{path.name}: {name}의 caption이 비어 있음")
+    return evidence
 
 
 def load_picks(folder, drafts):
@@ -47,7 +68,7 @@ def load_picks(folder, drafts):
         if not url:
             raise ValueError(f"{path.name}: url은 http/https 주소여야 함")
         day = date.fromisoformat(str(pick["date"]))
-        picks.append({**pick, "url": url, "day": day, "day_label": day_label(day)})
+        picks.append({**pick, "evidence": check_evidence(path, pick), "url": url, "day": day, "day_label": day_label(day)})
     return sorted(picks, key=lambda pick: pick["day"], reverse=True)
 
 
@@ -124,6 +145,11 @@ def build(root, output, drafts=False, now=None):
         "today": f"{day_label(collected)} {'월화수목금토일'[collected.weekday()]}요일",
     }
     output.mkdir(parents=True, exist_ok=True)
+    # 글에 실제로 쓴 캡처만 공개 폴더로 옮긴다
+    shutil.rmtree(output / "evidence", ignore_errors=True)
+    for name in {entry["image"] for pick in picks for entry in pick["evidence"]}:
+        (output / "evidence").mkdir(exist_ok=True)
+        shutil.copyfile(root / "picks" / "img" / name, output / "evidence" / name)
     for month in months:
         page = template.render(
             **shared,

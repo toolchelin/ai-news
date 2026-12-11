@@ -97,3 +97,22 @@ def test_news_has_one_selectable_group_per_korean_date(tmp_path):
     page = render(site(tmp_path, items))
     for day in ("d-2026-12-10", "d-2026-12-09"):
         assert f'href="#{day}"' in page and f'id="{day}"' in page
+
+
+def test_evidence_images_are_shown_and_copied(tmp_path):
+    root = site(tmp_path, [], [pick(tried=True, evidence=[{"image": "shot.png", "caption": "내가 해본 화면"}])])
+    (root / "picks" / "img").mkdir()
+    (root / "picks" / "img" / "shot.png").write_bytes(b"png")
+    (root / "picks" / "img" / "unused.png").write_bytes(b"png")
+    page = render(root)
+    assert 'src="evidence/shot.png"' in page and "내가 해본 화면" in page
+    assert [path.name for path in (root / "dist" / "evidence").iterdir()] == ["shot.png"]
+
+
+@pytest.mark.parametrize(
+    "entry",
+    [{"image": "none.png", "caption": "c"}, {"image": "../site.yaml", "caption": "c"}, {"image": "a.svg", "caption": "c"}, "a.png"],
+)
+def test_bad_evidence_stops_the_build(tmp_path, entry):
+    with pytest.raises(ValueError):
+        render(site(tmp_path, [], [pick(tried=True, evidence=[entry])]))
