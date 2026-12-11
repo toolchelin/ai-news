@@ -30,7 +30,13 @@ summary { cursor:pointer; color:var(--muted); font-size:.85rem; }
 .dates { display:flex; gap:8px; overflow-x:auto; padding:10px 2px; }
 .date-chip { flex:0 0 auto; min-width:76px; padding:10px 16px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-weight:700; }
 .date-chip[aria-current] { background:var(--accent); color:var(--bg); }
-.menu { display:flex; max-width:1120px; margin:14px auto 0; padding:0 clamp(16px, 3vw, 32px); gap:6px; }
+html { scroll-padding-top:84px; }
+.menu { position:sticky; top:0; z-index:10; display:flex; flex-wrap:nowrap; margin:6px 0 0; padding:8px max(clamp(12px, 3vw, 32px), calc((100% - 1056px) / 2)); gap:6px; background:var(--bg); }
+.menu.stuck { border-bottom:1px solid var(--line); }
+.menu .home { display:none; flex:0 0 auto; align-items:center; gap:6px; margin-right:4px; padding:0; border:0; color:var(--text); background:none; font-family:"Nanum Myeongjo", "AppleMyungjo", Batang, Georgia, serif; font-size:1.15rem; white-space:nowrap; }
+.menu.stuck .home { display:flex; }
+@media (max-width:480px) { .menu.stuck a { font-size:.8rem; padding-top:10px; padding-bottom:10px; white-space:nowrap; } .menu.stuck .home { font-size:.95rem; gap:4px; margin-right:0; padding:0; } .menu.stuck .home img { width:24px; height:24px; } }
+@media (max-width:359px) { .menu.stuck .home { font-size:0; } .menu.stuck .home img { width:36px; height:36px; } }
 .menu a { flex:1; padding:14px 4px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-size:1.05rem; font-weight:700; }
 .menu a[aria-current] { background:var(--accent); color:var(--bg); }
 .menu a:hover { text-decoration:underline; }

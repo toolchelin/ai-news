@@ -1,5 +1,12 @@
 <nav class="menu" aria-label="메뉴">
+  <a class="home" href="index.html" aria-label="툴슐랭 홈"><img src="icon.svg" alt="" width="30" height="30">툴슐랭</a>
   <a href="index.html"{% if page == "news" %} aria-current="page"{% endif %}>AI 뉴스</a>
   {% if picks %}<a href="{% if page == "board" %}index.html{% endif %}#picks">직접 써본 글</a>{% endif %}
   {% if board %}<a href="board.html"{% if page == "board" %} aria-current="page"{% endif %}>게시판</a>{% endif %}
 </nav>
+<script>
+// 큰 제호가 화면에서 사라지면 위에 붙은 메뉴에 작은 제호를 보여준다
+if ("IntersectionObserver" in window) new IntersectionObserver(([head]) => {
+  document.querySelector(".menu").classList.toggle("stuck", !head.isIntersecting);
+}).observe(document.querySelector("header .brand"));
+</script>
