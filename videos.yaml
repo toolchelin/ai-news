@@ -1,0 +1,7 @@
+# '영상' 메뉴에 모으는 공식 유튜브 채널. 영상은 유튜브 재생기로만 보여준다(파일을 복사하지 않음).
+channels:
+  - {name: OpenAI, id: UCXZCJLdBC09xxGZ6gcdrc6A}
+  - {name: Google Gemini, id: UCNW6J6bFBIAmvbrnE0rCPnA}
+  - {name: Google DeepMind, id: UCP7jMXSY2xbc3KCAE0MHQ-A}
+  - {name: Anthropic, id: UCrDwWp7EBBv4NwvScIpBDOA}
+  - {name: Google for Developers, id: UC_x5XG1OV2P6uZZ5FSM9Ttw}

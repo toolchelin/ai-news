@@ -91,3 +91,7 @@ git push
 - 도배 방지: 1분 3개, 하루 40개(한 접속 주소), 1시간 200개(전체). 링크는 거절. 신고 5번이면 숨김(한 접속 주소는 하루 5번까지 신고).
 - 끄기: `board.url`과 `board.key`를 비우고 올린다. 데이터까지 막으려면 Supabase에서 프로젝트를 일시정지한다.
 
+## 영상
+
+`videos.py`가 `videos.yaml`의 공식 유튜브 채널에서 새 영상 목록을 받아 `videos/latest.json`에 저장하고, `videos.html`이 유튜브 재생기로 보여준다. 채널을 빼려면 `videos.yaml`에서 지우고 `videos/latest.json`을 삭제한다.
+

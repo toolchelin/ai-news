@@ -125,6 +125,7 @@ def by_day(items, digests=None):
 def build(root, output, drafts=False, now=None):
     from archive import load  # archive가 이 모듈을 가져오므로 여기서 가져온다
     from digest import load_digests
+    from videos import load_videos
 
     now = now or datetime.now(timezone.utc)
     data = json.loads((root / "data" / "items.json").read_text(encoding="utf-8"))
@@ -144,6 +145,10 @@ def build(root, output, drafts=False, now=None):
     ]
     picks = load_picks(root / "picks", drafts)
     digests = load_digests(root)
+    videos = [
+        {**video, "day": day_label(datetime.fromisoformat(video["published"]).astimezone(KST))}
+        for video in load_videos(root)
+    ]
     months = sorted(
         {local_time(item).strftime("%Y-%m") for item in items} | {pick["day"].strftime("%Y-%m") for pick in picks},
         reverse=True,
@@ -158,6 +163,7 @@ def build(root, output, drafts=False, now=None):
         "months": list(labels.items()),
         "collected": f"{day_label(collected)} {collected:%H:%M}",
         "drafts": drafts,
+        "videos": videos,
         "today": f"{day_label(collected)} {'월화수목금토일'[collected.weekday()]}요일",
     }
     output.mkdir(parents=True, exist_ok=True)
@@ -182,6 +188,11 @@ def build(root, output, drafts=False, now=None):
         (output / "board.html").write_text(environment.get_template("board.html").render(**shared, picks=picks), encoding="utf-8")
     else:
         (output / "board.html").unlink(missing_ok=True)
+    if videos:
+        page = environment.get_template("videos.html").render(**shared, picks=picks)
+        (output / "videos.html").write_text(page, encoding="utf-8")
+    else:
+        (output / "videos.html").unlink(missing_ok=True)
     target = output / "index.html"
     target.write_text(
         template.render(**shared, month=None, picks=picks[:FRONT_PICKS], days=by_day(recent, digests)), encoding="utf-8"
