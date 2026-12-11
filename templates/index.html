@@ -65,6 +65,7 @@ figure img { display:block; max-width:100%; max-height:420px; border:1px solid v
   <p class="muted tagline">{{ site.tagline }}</p>
   <div class="dateline"><span>{% if month %}{{ month_label }} 모음{% else %}{{ today }}{% endif %}</span><span>하루 세 번 갱신</span></div>
   {% if month %}<a class="back" href="index.html">← 최신 소식</a>{% endif %}
+  {% if picks %}<a class="back" href="#picks">직접 써본 글 보기 ↓</a>{% endif %}
 </header>
 <main>
   <section aria-labelledby="latest">
@@ -171,7 +172,8 @@ figure img { display:block; max-width:100%; max-height:420px; border:1px solid v
     history.replaceState(null, "", chip.hash);
     show(chip.hash.slice(1));
   }));
-  addEventListener("hashchange", () => show(location.hash.slice(1)));
+  // 날짜가 아닌 이동(#picks 등)에는 선택한 날짜를 그대로 둔다
+  addEventListener("hashchange", () => { if (!location.hash || location.hash.startsWith("#d-")) show(location.hash.slice(1)); });
   show(location.hash.slice(1));
 })();
 </script>
