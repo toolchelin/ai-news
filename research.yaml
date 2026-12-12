@@ -1,0 +1,11 @@
+# 연구 탭. 위에서부터 탭 순서. arXiv 제목 정보는 CC0(https://info.arxiv.org/help/api/tou.html),
+# MIT News는 배포용 RSS를 제공하며 제목과 원문 링크만 싣는다(https://news.mit.edu/terms-of-use). 2026-12-12 확인. 법률 자문 아님.
+days: 14        # 이보다 오래된 글은 지운다
+per_group: 12   # 분야마다 남기는 최신 글 수
+groups:
+  - {id: lang, name: "언어·대화 AI", arxiv: cs.CL}
+  - {id: vision, name: "이미지·영상 AI", arxiv: cs.CV}
+  - {id: agent, name: "추론·에이전트", arxiv: cs.AI}
+  - {id: learn, name: "학습 방법", arxiv: cs.LG}
+  - {id: robot, name: "로봇", arxiv: cs.RO}
+  - {id: campus, name: "대학 연구 소식", feed: "https://news.mit.edu/rss/topic/artificial-intelligence2", source: "MIT News"}

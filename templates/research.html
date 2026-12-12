@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+{% set page = "research" %}{% include "_arrive.html" %}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연구 · {{ site.name }}</title>
+{% include "_share.html" %}
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+{% include "_style.html" %}
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="56" height="56"><h1>툴슐랭</h1></a>
+  <p class="slogan">연구</p>
+</header>
+{% set page = "research" %}{% include "_menu.html" %}
+<main>
+  <h2>AI 연구</h2>
+  <p class="muted note">arXiv에 새로 올라온 논문과 MIT 뉴스의 AI 연구 소식이에요. arXiv 논문은 <b>동료 검토를 거치지 않았을 수 있어요.</b> 제목 번역은 기계 번역이라 틀릴 수 있어요.</p>
+  {% include "_filter.html" %}
+  <div class="dates" role="group" aria-label="분야 선택">
+    {% for group in groups %}<a class="date-chip" href="#d-{{ group.id }}"><b>{{ group.name }}</b></a>{% endfor %}
+  </div>
+  {% for group in groups %}
+  <div class="day-group" id="d-{{ group.id }}" data-group>
+  <h3 class="day">{{ group.name }} · {{ group.rows|length }}건</h3>
+  <ul>
+    {% for row in group.rows %}
+    <li data-item data-field="{{ group.name }}" data-companies="{{ row.companies|join('|') }}" data-search="{{ row.search }}"><a href="{{ row.url }}" rel="noopener">
+      <time datetime="{{ row.published }}">{{ row.short }}</time>
+      <div>
+      <p class="headline"{% if not row.ko %} lang="en"{% endif %}>{{ row.ko or row.title }}</p>
+      {% if row.ko %}<p class="muted original" lang="en">{{ row.title }}</p>{% endif %}
+      <p class="muted">{{ row.source }}{% if row.ko %} · 자동 번역{% endif %}</p>
+      </div>
+    </a></li>
+    {% endfor %}
+  </ul>
+  </div>
+  {% endfor %}
+</main>
+<footer class="muted">
+  <p>Thank you to arXiv for use of its open access interoperability. 논문의 저작권은 각 저자에게 있습니다.</p>
+  {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
+</footer>
+{% include "_dates.html" %}
+{% include "_count.html" %}
+</body>
+</html>

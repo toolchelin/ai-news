@@ -1,0 +1,490 @@
+[
+ {
+  "url": "https://arxiv.org/abs/2612.17319",
+  "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T18:57:36+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17287",
+  "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T18:47:10+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17271",
+  "title": "Intervened partial replay for multi-turn agent trajectory repair",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T18:41:41+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17262",
+  "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T18:34:50+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17256",
+  "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T18:32:30+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17253",
+  "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T18:30:52+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17191",
+  "title": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T17:50:04+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17189",
+  "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T17:47:18+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17185",
+  "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T17:44:33+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17171",
+  "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T17:37:56+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17122",
+  "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T17:09:26+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17121",
+  "title": "When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-10T17:09:08+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17346",
+  "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:58+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17345",
+  "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:56+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17343",
+  "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:54+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17342",
+  "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:54+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17335",
+  "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:32+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17323",
+  "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:58:24+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17316",
+  "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:57:09+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17307",
+  "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-10T18:55:02+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17347",
+  "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:59+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17336",
+  "title": "Agentic Video Motion Editing with Point Tracks",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:33+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17333",
+  "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:30+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17326",
+  "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:58:48+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17324",
+  "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:58:45+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17322",
+  "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:58:23+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17312",
+  "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:56:02+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17306",
+  "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:54:48+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17285",
+  "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:46:30+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17284",
+  "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:46:25+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17277",
+  "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-10T18:44:12+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17344",
+  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:55+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17340",
+  "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:51+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17321",
+  "title": "A reliable AI-powered Kaplan-Meier estimator",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:58:07+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17314",
+  "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:56:30+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17303",
+  "title": "Random Splits Overstate Knowledge Tracing",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:53:47+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17263",
+  "title": "Learning Acoustic Scene Decomposition",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:35:09+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17260",
+  "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:34:15+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17252",
+  "title": "Which SDE Does Bridge Matching Learn from Time Series?",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-10T18:30:45+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17334",
+  "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:32+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17331",
+  "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T18:59:12+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17317",
+  "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T18:57:20+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17272",
+  "title": "FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T18:41:47+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17206",
+  "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T17:59:09+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17195",
+  "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T17:51:43+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17172",
+  "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T17:37:58+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17166",
+  "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T17:32:30+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17163",
+  "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T17:31:21+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.17132",
+  "title": "Real-Time VLAs with World Model Foresight",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-10T17:13:33+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+  "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-10T05:00:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+  "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-09T22:15:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+  "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-09T19:20:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+  "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-09T16:25:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+  "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-09T11:30:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+  "title": "A better way to identify unknown molecules",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-09T10:00:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+  "title": "Designing deep-learning models that require less memory and power when deployed",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-09T05:00:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+  "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-08T21:50:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+  "title": "What does it mean to be a scientist in a world with AI?",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-07T14:00:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+  "title": "Could AI be used to predict pregnancy complications?",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-03T22:00:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+  "title": "Seeing the future with enterprise AI",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-03T21:35:00+00:00",
+  "ko": ""
+ },
+ {
+  "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+  "title": "Children, AI, and chatbots",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-01T22:00:00+00:00",
+  "ko": ""
+ }
+]

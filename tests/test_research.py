@@ -1,0 +1,46 @@
+from datetime import datetime, timezone
+
+import build
+import research
+
+NOW = datetime(2026, 12, 12, tzinfo=timezone.utc)
+
+
+def atom(*ids, day="2026-12-11"):
+    entries = "".join(f'<entry><title>Paper {i} for language models</title><link href="https://arxiv.org/abs/{i}"/><published>{day}T00:00:00Z</published></entry>' for i in ids)
+    return f'<feed xmlns="http://www.w3.org/2005/Atom">{entries}</feed>'.encode(), ""
+
+
+def setup(root):
+    (root / "research.yaml").write_text(
+        "days: 14\nper_group: 2\ngroups:\n  - {id: a, name: 가, arxiv: cs.CL}\n  - {id: b, name: 나, arxiv: cs.CV}\n", encoding="utf-8"
+    )
+
+
+def run(root, fetcher, translator=None):
+    research.update(root, fetcher, translator, now=NOW, pause=lambda seconds: None)
+    return research.load_research(root)
+
+
+def test_groups_dedupes_limits_and_keeps_translations(tmp_path):
+    setup(tmp_path)
+    rows = run(tmp_path, lambda url: atom(1, 2, 3), lambda titles: [f"번역 {t}" for t in titles])
+    assert [(r["group"], r["url"][-1]) for r in rows] == [("a", "3"), ("a", "2")]
+    assert all(r["ko"] for r in rows)
+
+    def broken(url):
+        raise TimeoutError
+
+    assert run(tmp_path, broken) == rows
+    assert [g["name"] for g in build.research_groups(tmp_path)] == ["가"]
+    assert [r["url"][-1] for r in build.research_groups(tmp_path, [rows[0]["url"]])[0]["rows"]] == ["2"]
+
+
+def test_old_items_are_dropped(tmp_path):
+    setup(tmp_path)
+    assert run(tmp_path, lambda url: atom(1, day="2026-11-01")) == []
+
+
+def test_revisions_of_one_paper_are_merged(tmp_path):
+    setup(tmp_path)
+    assert [r["url"] for r in run(tmp_path, lambda url: atom("7v1", "7v2"))] == ["https://arxiv.org/abs/7"]

@@ -125,6 +125,28 @@ def by_day(items, digests=None):
     ]
 
 
+def research_groups(root, hidden=()):
+    """분야(research.yaml 순서)별 연구 글. 글이 없는 분야는 뺀다."""
+    from research import load_research
+
+    rows = load_research(root)
+    if not rows:
+        return []
+    blocked = {normalize_url(url) for url in hidden}
+    groups = []
+    for group in load_yaml(root / "research.yaml")["groups"]:
+        mine = []
+        for row in rows:
+            if row["group"] != group["id"] or normalize_url(row["url"]) != row["url"] or row["url"] in blocked:
+                continue
+            day = datetime.fromisoformat(row["published"]).astimezone(KST)
+            found = classify(row["title"], row.get("ko"))
+            mine.append({**row, "short": f"{day.month}/{day.day}", "companies": found["companies"], "search": f"{found['search']} {group['name']}".lower()})
+        if mine:
+            groups.append({"id": group["id"], "name": group["name"], "rows": mine})
+    return groups
+
+
 def video_periods(videos, now):
     """이번 달 영상은 주(월~일)로, 지난 영상은 달로 묶는다. 묶음 안은 분야별."""
     today = now.astimezone(KST).date()
@@ -204,6 +226,7 @@ def build(root, output, drafts=False, now=None):
         # 삭제 요청받은 영상은 site.yaml의 hidden에 시청 주소를 적는다
         if f"https://www.youtube.com/watch?v={video['id']}" not in (site.get("hidden") or [])
     ]
+    research = research_groups(root, site.get("hidden") or [])
     months = sorted(
         {local_time(item).strftime("%Y-%m") for item in items} | {pick["day"].strftime("%Y-%m") for pick in picks},
         reverse=True,
@@ -220,6 +243,7 @@ def build(root, output, drafts=False, now=None):
         "collected": f"{day_label(collected)} {collected:%H:%M}",
         "drafts": drafts,
         "videos": videos,
+        "research": research,
         "periods": video_periods(videos, now),
         "fields": FIELDS,
         "companies": COMPANIES,
@@ -257,6 +281,12 @@ def build(root, output, drafts=False, now=None):
         (output / "picks.html").write_text(environment.get_template("picks.html").render(**shared, picks=picks), encoding="utf-8")
     else:
         (output / "picks.html").unlink(missing_ok=True)
+    if research:
+        names = [group["name"] for group in research]
+        page = environment.get_template("research.html").render(**{**shared, "fields": names}, picks=picks, groups=research)
+        (output / "research.html").write_text(page, encoding="utf-8")
+    else:
+        (output / "research.html").unlink(missing_ok=True)
     target = output / "index.html"
     target.write_text(
         template.render(**shared, month=None, picks=picks, days=by_day(recent, digests)), encoding="utf-8"
