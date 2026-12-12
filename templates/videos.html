@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://i.ytimg.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src https://www.youtube-nocookie.com; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://i.ytimg.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; frame-src https://www.youtube-nocookie.com; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>영상 · {{ site.name }}</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
@@ -12,10 +12,10 @@
 .videos { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap:24px; margin-top:16px; }
 .screen { position:relative; display:block; aspect-ratio:16 / 9; background:#000; }
 .screen img, .screen iframe { position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover; }
-.play { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); padding:10px 18px; border-radius:8px; background:var(--accent); color:var(--bg); font-weight:700; }
+.play { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); padding:10px 18px; border-radius:8px; background:var(--pop); color:var(--bg); font-weight:700; }
 .date-chip span { margin-left:6px; }
 .day-group > h3.day { font-size:1.15rem; font-weight:700; }
-h4.field { margin:24px 0 0; padding-left:10px; border-left:4px solid var(--accent); font-size:1.02rem; }
+h4.field { margin:24px 0 0; padding-left:10px; border-left:4px solid var(--pop); font-size:1.02rem; }
 .videos h5 { margin:8px 0 0; font-size:1.02rem; }
 </style>
 </head>

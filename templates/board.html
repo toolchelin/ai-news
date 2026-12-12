@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src {{ board.url }}; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; connect-src {{ board.url }}; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <title>게시판 · {{ site.name }}</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
@@ -11,29 +11,23 @@
 <style>
 .box { max-width:720px; margin:0 auto; }
 form { display:grid; gap:8px; margin-top:12px; }
-input, textarea, select, button { font:inherit; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; min-width:0; }
+input, textarea, select, button { font:inherit; color:var(--text); background:var(--bg); border:1px solid var(--field); border-radius:8px; padding:8px 10px; min-width:0; }
 textarea { min-height:90px; resize:vertical; }
 button { cursor:pointer; }
-button.primary { background:var(--accent); border-color:var(--accent); color:var(--bg); font-weight:700; }
-.row { display:flex; gap:8px; flex-wrap:wrap; }
-.row input { flex:1 1 140px; }
+button.primary { background:var(--pop); border-color:var(--pop); color:var(--bg); font-weight:700; }
+.intro { margin-top:12px; }
+.open-write { width:100%; margin-top:12px; padding:13px; }
+.kind { display:flex; align-items:center; gap:10px; font-weight:700; }
+.kind select { flex:1; }
 .post { padding:16px 0; border-bottom:1px solid var(--line); }
 .text { white-space:pre-wrap; margin:6px 0; }
 .link { border:0; padding:4px 8px 4px 0; color:var(--muted); font-size:.85rem; background:none; }
 .replies { margin-left:16px; padding-left:12px; border-left:2px solid var(--line); }
 .reply { padding:8px 0; }
 .status { color:var(--accent); font-size:.9rem; }
-.kinds { display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; width:100%; margin:0; padding:0; border:0; }
-.kinds legend { margin-bottom:6px; font-weight:700; }
-.kinds input { position:absolute; opacity:0; }
-.kinds span { display:flex; align-items:center; justify-content:center; height:100%; padding:12px 4px; border:2px solid var(--accent); border-radius:8px; color:var(--accent); text-align:center; font-weight:700; cursor:pointer; }
-.kinds input:checked + span { background:var(--accent); color:var(--bg); }
-@media (forced-colors:active) { .kinds input:checked + span { border-style:double; border-width:6px; padding:8px 0; } }
-.kinds input:focus-visible + span { outline:3px solid var(--text); outline-offset:2px; }
-@media (max-width:560px) { .kinds { grid-template-columns:repeat(2, 1fr); } }
 .filters { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 4px; }
-.filters button { border:2px solid var(--accent); color:var(--accent); font-weight:700; }
-.filters button[aria-pressed="true"] { background:var(--accent); color:var(--bg); text-decoration:underline; }
+.filters button { border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:.86rem; }
+.filters button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:var(--bg); font-weight:700; text-decoration:underline; }
 </style>
 </head>
 <body>
@@ -45,17 +39,16 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
 {% set kinds = ["후기", "문제점", "생각", "직접 사용해본 툴"] %}
 <main class="box">
   <h2>AI 써본 이야기</h2>
-  <p class="muted note">로그인 없이 쓸 수 있어요. 이름·연락처 같은 개인정보는 적지 마세요. 비방·광고 글은 지워지고, 신고가 5번 쌓이면 자동으로 숨겨져요. 도배를 막으려고 접속 주소를 알아볼 수 없게 바꾼 값을 저장해요.</p>
-  <form id="write">
-    <div class="row">
-      <fieldset class="kinds">
-        <legend>어떤 글인가요? 하나를 눌러 주세요</legend>
-        {% for name in kinds %}<label><input type="radio" name="category" value="{{ name }}"{% if loop.first %} checked{% endif %}><span>{{ name }}</span></label>{% endfor %}
-      </fieldset>
-      <input id="nickname" placeholder="별명" aria-label="별명" maxlength="20" required>
-    </div>
+  <p class="intro">써본 AI 툴 이야기를 읽고, 내 이야기도 남겨 보세요. 로그인은 필요 없어요.</p>
+  <button type="button" class="primary open-write" id="open-write" aria-expanded="false" aria-controls="write">✏️ 글쓰기</button>
+  <form id="write" hidden>
+    <label class="kind">글 종류
+      <select name="category">{% for name in kinds %}<option>{{ name }}</option>{% endfor %}</select>
+    </label>
+    <input id="nickname" placeholder="별명" aria-label="별명" maxlength="20" required>
     <textarea id="body" placeholder="써본 AI, 불편했던 점, 내 생각을 적어 주세요" aria-label="내용" maxlength="2000" required></textarea>
     <button class="primary">올리기</button>
+    <p class="muted">이름·연락처 같은 개인정보는 적지 마세요. 비방·광고 글은 지워지고, 신고가 5번 쌓이면 자동으로 숨겨져요. 도배를 막으려고 접속 주소를 알아볼 수 없게 바꾼 값을 저장해요.</p>
   </form>
   <p class="status" id="status" role="status"></p>
   <div class="filters" role="group" aria-label="분류별로 보기">
@@ -75,6 +68,19 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
   let kind = "";   // 골라 보는 분류. 비어 있으면 전체
   let asked = 0;   // 늦게 도착한 이전 분류의 답은 버린다
   const filters = [...document.querySelectorAll(".filters button")];
+  const opener = document.getElementById("open-write");
+  // 글쓰기 칸은 버튼을 눌렀을 때만 보인다. 닫아도 쓰던 글은 남는다
+  const showForm = (open) => {
+    form.hidden = !open;
+    opener.setAttribute("aria-expanded", String(open));
+    opener.textContent = open ? "닫기" : "✏️ 글쓰기";
+    opener.classList.toggle("primary", !open);  // 열려 있을 때 빨간 버튼은 올리기 하나만
+  };
+  opener.addEventListener("click", () => {
+    showForm(form.hidden);
+    status.textContent = "";
+    if (!form.hidden) document.getElementById("nickname").focus();
+  });
 
   const call = async (path, options = {}) => {
     const response = await fetch(URL_BASE + path, { ...options, headers: { apikey: KEY, "Content-Type": "application/json" } });
@@ -194,6 +200,8 @@ button.primary { background:var(--accent); border-color:var(--accent); color:var
       const body = document.getElementById("body");
       await send({ category: form.elements.category.value, nickname: document.getElementById("nickname").value, body: body.value });
       body.value = "";
+      showForm(false);
+      opener.focus();  // 키보드 사용자가 이어서 쓸 수 있게
       status.textContent = "올렸어요";
     } catch (error) { status.textContent = error.message; }
     button.disabled = false;

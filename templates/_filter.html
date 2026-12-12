@@ -1,7 +1,10 @@
 <form class="finder" role="search" hidden>
   <input type="search" class="query" placeholder="검색: 반도체, 구글, 코딩 …" aria-label="분야, 회사, 제목 검색">
-  <div class="facet" data-facet="field"><b>분야</b></div>
-  <div class="facet" data-facet="company"><b>회사</b></div>
+  <button type="button" class="more" aria-expanded="false" aria-controls="facets">분야·회사 ▾</button>
+  <div class="facets" id="facets" hidden>
+    <div class="facet" data-facet="field"><b>분야</b></div>
+    <div class="facet" data-facet="company"><b>회사</b></div>
+  </div>
   <p class="found muted" role="status"></p>
   <button type="button" class="reset" hidden>처음으로</button>
 </form>
@@ -16,6 +19,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const found = form.querySelector(".found");
   const reset = form.querySelector(".reset");
   const nothing = document.querySelector(".nothing");
+  const more = form.querySelector(".more");
+  const facets = form.querySelector(".facets");
+  more.addEventListener("click", () => {
+    facets.hidden = !facets.hidden;
+    more.setAttribute("aria-expanded", String(!facets.hidden));
+  });
   const chosen = { field: "", company: "" };
   const values = {
     field: (item) => [item.dataset.field],
@@ -36,6 +45,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     buttons.forEach(([button, key, name]) => button.setAttribute("aria-pressed", String(chosen[key] === name)));
     document.body.classList.toggle("filtering", active);
+    // 접어 두어도 무엇을 골랐는지 버튼에 보인다
+    const picked = Object.values(chosen).filter(Boolean);
+    more.textContent = `${picked.join(" · ") || "분야·회사"} ▾`;
+    more.classList.toggle("picked", picked.length > 0);
     document.querySelectorAll("[data-group]").forEach((group) => {
       if (active) group.hidden = !group.querySelector("[data-item]:not([hidden])");
       else if (!group.classList.contains("day-group")) group.hidden = false;
