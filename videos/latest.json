@@ -5,7 +5,8 @@
   "channel": "60 Minutes",
   "published": "2026-12-11T23:49:20+00:00",
   "ko": "다리오 아모데이는 제어 불능 상태가 되지 않도록 하는 차세대 AI를 구축할 수 없다면 \"구축하지 말아야 한다\"고 말한다",
-  "speaker": "다리오 아모데이"
+  "speaker": "다리오 아모데이",
+  "musk": false
  },
  {
   "id": "CIJSsrLGnwI",
@@ -13,7 +14,8 @@
   "channel": "60 Minutes",
   "published": "2026-12-11T23:08:29+00:00",
   "ko": "다리오 아모데이: 차세대 AI 모델이 위협을 가한다면 \"구축하지 말아야 한다\"",
-  "speaker": "다리오 아모데이"
+  "speaker": "다리오 아모데이",
+  "musk": false
  },
  {
   "id": "jgPRijtENYI",
@@ -21,7 +23,8 @@
   "channel": "OpenAI",
   "published": "2026-12-11T22:21:53+00:00",
   "ko": "업무 중인 GPT-6.3 Astra",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "w8gtRpm40QA",
@@ -29,7 +32,8 @@
   "channel": "OpenAI",
   "published": "2026-12-11T21:26:27+00:00",
   "ko": "GPT-6.3 Astra: 램프(Ramp)의 안톤 비류코프와의 첫인상",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "DGDYHz6j2-8",
@@ -37,7 +41,8 @@
   "channel": "OpenAI",
   "published": "2026-12-11T21:07:55+00:00",
   "ko": "GPT-6.3 Astra의 오디오 및 비디오 이해 능력",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "E02Hngge0zI",
@@ -45,7 +50,8 @@
   "channel": "Google for Developers",
   "published": "2026-12-11T20:00:05+00:00",
   "ko": "Gemini Decisions API로 빠른 멀티모달 결정 내리기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "i-dwTuumiPA",
@@ -53,7 +59,8 @@
   "channel": "OpenAI",
   "published": "2026-12-11T19:26:15+00:00",
   "ko": "이 전체 영상을 제작한 GPT-6.3 Astra",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "0WppbTW8nb4",
@@ -61,7 +68,8 @@
   "channel": "OpenAI",
   "published": "2026-12-11T19:22:27+00:00",
   "ko": "GPT-6.3 Astra는 움직임과 소리를 직접 인식할 수 있습니다.",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "DqJv5m-Tr6s",
@@ -69,7 +77,8 @@
   "channel": "OpenAI",
   "published": "2026-12-11T18:59:32+00:00",
   "ko": "GPT-6.3 Astra 소개",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "U-h2B8L5haQ",
@@ -77,7 +86,8 @@
   "channel": "Google for Developers",
   "published": "2026-12-11T17:06:18+00:00",
   "ko": "Nano Banana 3 소개: 이미지 생성의 새로운 기능",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "bh7FcWQdr7A",
@@ -85,7 +95,8 @@
   "channel": "OpenAI",
   "published": "2026-12-11T15:14:45+00:00",
   "ko": "ChatGPT로 세계 기록 경신하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "eog15BLdmh4",
@@ -93,7 +104,8 @@
   "channel": "Anthropic",
   "published": "2026-12-11T14:44:44+00:00",
   "ko": "AI는 우리가 무엇을 발견하도록 도울 수 있을까요?",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "RgXOg5SzkWM",
@@ -101,7 +113,8 @@
   "channel": "Anthropic",
   "published": "2026-12-11T14:43:36+00:00",
   "ko": "앤스로픽에 오신 것을 환영합니다",
-  "speaker": "잭 클라크"
+  "speaker": "잭 클라크",
+  "musk": false
  },
  {
   "id": "qLA1x2ytak8",
@@ -109,7 +122,8 @@
   "channel": "Anthropic",
   "published": "2026-12-11T14:41:51+00:00",
   "ko": "앤스로픽 내부: 새로운 팟캐스트",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "660frlJUsBM",
@@ -117,7 +131,8 @@
   "channel": "Google DeepMind",
   "published": "2026-12-11T12:24:09+00:00",
   "ko": "어지러운 테이블이 로봇에게 공중제주보다 더 어려운 이유",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "V91ZRr9XsZ4",
@@ -125,7 +140,8 @@
   "channel": "60 Minutes",
   "published": "2026-12-11T01:11:44+00:00",
   "ko": "앤스로픽의 다리오 아모데이는 AI가 다른 기술에 비해 \"예측 불가능하다\"고 말한다",
-  "speaker": "다리오 아모데이"
+  "speaker": "다리오 아모데이",
+  "musk": false
  },
  {
   "id": "FGd_XePbvM8",
@@ -133,7 +149,8 @@
   "channel": "Google for Developers",
   "published": "2026-12-11T00:00:04+00:00",
   "ko": "나노 바나나 3로 만들 수 있는 멋진 5가지",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "yMjaeaVdmm8",
@@ -141,7 +158,17 @@
   "channel": "OpenAI",
   "published": "2026-12-10T19:07:27+00:00",
   "ko": "You & Dot",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "ReU-yZ01OZo",
+  "title": "Cybercab has launched in Miami",
+  "channel": "Tesla",
+  "published": "2026-12-10T18:48:33+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": true
  },
  {
   "id": "2JThQ9PPw7s",
@@ -149,7 +176,8 @@
   "channel": "OpenAI",
   "published": "2026-12-10T17:00:02+00:00",
   "ko": "ChatGPT Space 시작하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "8Goad9DKtM0",
@@ -157,7 +185,8 @@
   "channel": "OpenAI",
   "published": "2026-12-09T21:33:10+00:00",
   "ko": "Decisions API로 의사결정 워크플로우 구축하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "Inf8K0wTALQ",
@@ -165,7 +194,8 @@
   "channel": "OpenAI",
   "published": "2026-12-09T18:14:05+00:00",
   "ko": "누가 웹을 만들 수 있는가? 넷리파이의 맷 빌만, 코덱스에 대해 말하다",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "q3b7xJ_6svY",
@@ -173,7 +203,17 @@
   "channel": "OpenAI",
   "published": "2026-12-09T18:10:59+00:00",
   "ko": "Codex와 같은 코딩 에이전트가 넷리파이의 사용자층을 넓히는 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "Hctv7c0tqoc",
+  "title": "What the SpaceX Playbook Could Unlock for American Manufacturing",
+  "channel": "a16z",
+  "published": "2026-12-09T16:00:48+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": true
  },
  {
   "id": "wr_RP850CIY",
@@ -181,7 +221,8 @@
   "channel": "Google for Developers",
   "published": "2026-12-09T00:00:37+00:00",
   "ko": "구글러들이 제미나이 4 네온으로 만든 것들",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "5dsbNngehvs",
@@ -189,7 +230,8 @@
   "channel": "OpenAI",
   "published": "2026-12-08T23:25:27+00:00",
   "ko": "지금 이용 가능: 부동산용 ChatGPT",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "xs5EmF0Wg_g",
@@ -197,7 +239,8 @@
   "channel": "OpenAI",
   "published": "2026-12-08T18:38:59+00:00",
   "ko": "시에라가 Codex를 사용하여 100개 이상의 풀 리퀘스트를 테스트한 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "jMTZpXBFiaw",
@@ -205,7 +248,8 @@
   "channel": "OpenAI",
   "published": "2026-12-08T18:37:36+00:00",
   "ko": "시에라가 Codex로 2일 만에 역할 기반 접근 제어를 구축한 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "Yi4oCQBBYg4",
@@ -213,7 +257,8 @@
   "channel": "Google Gemini",
   "published": "2026-12-08T17:39:58+00:00",
   "ko": "나노 바나나 3 및 제미나이의 새로운 이미지 경험 소개",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "Np09kWcQXzU",
@@ -221,7 +266,8 @@
   "channel": "Google DeepMind",
   "published": "2026-12-08T16:56:53+00:00",
   "ko": "나노 바나나 3: 창작 작업을 위해 제작됨",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "L3HA-SeP1wo",
@@ -229,7 +275,8 @@
   "channel": "a16z",
   "published": "2026-12-07T20:03:14+00:00",
   "ko": "샘 올트먼.",
-  "speaker": "샘 올트먼"
+  "speaker": "샘 올트먼",
+  "musk": false
  },
  {
   "id": "LeBX4kbMHa4",
@@ -237,7 +284,8 @@
   "channel": "Google Gemini",
   "published": "2026-12-07T16:00:57+00:00",
   "ko": "뉴욕에서 열린 돈 톨리버의 Nitrous 론칭 및 리스닝 파티 현장",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "My0x4AyITVk",
@@ -245,7 +293,8 @@
   "channel": "a16z",
   "published": "2026-12-07T15:20:06+00:00",
   "ko": "AI가 암호화의 미래를 바꾸고 있다",
-  "speaker": "샘 올트먼"
+  "speaker": "샘 올트먼",
+  "musk": false
  },
  {
   "id": "oXqDllZfe5g",
@@ -253,7 +302,8 @@
   "channel": "a16z",
   "published": "2026-12-06T16:13:59+00:00",
   "ko": "AI가 우리를 어디로 이끌 것인가에 대한 OpenAI CEO의 생각",
-  "speaker": "샘 올트먼"
+  "speaker": "샘 올트먼",
+  "musk": false
  },
  {
   "id": "a9SMIpOKCH4",
@@ -261,7 +311,8 @@
   "channel": "Google Gemini",
   "published": "2026-12-04T21:14:52+00:00",
   "ko": "이제 제미나이가 사용자를 대신해 기업에 전화를 겁니다. 이 기술이 어떻게 진화하여 이 작업과 다양한 업무를 수행하게 되었는지 확인해 보세요.",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "3fdXzARBH3s",
@@ -269,7 +320,8 @@
   "channel": "Google DeepMind",
   "published": "2026-12-04T14:51:39+00:00",
   "ko": "사진 한 장으로 로봇에게 새로운 작업을 가르치는 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "orklg4EsipQ",
@@ -277,7 +329,17 @@
   "channel": "Google Gemini",
   "published": "2026-12-03T22:55:02+00:00",
   "ko": "제미나이와 함께 빈티지 TV를 작동하는 수족관으로 바꾸기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "HuN0vGI3xok",
+  "title": "2026 Annual Shareholder Meeting | Tesla",
+  "channel": "Tesla",
+  "published": "2026-12-03T22:39:27+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": true
  },
  {
   "id": "GaPpzKrdoLk",
@@ -285,7 +347,8 @@
   "channel": "Google for Developers",
   "published": "2026-12-03T20:00:32+00:00",
   "ko": "의사와 개발자들이 MedGemma를 사용하는 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "XIuZWuY_MB0",
@@ -293,7 +356,8 @@
   "channel": "Google DeepMind",
   "published": "2026-12-03T18:09:58+00:00",
   "ko": "AI, 일자리 그리고 경제의 미래",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "aZBP6Ay8YX4",
@@ -301,7 +365,8 @@
   "channel": "Google for Developers",
   "published": "2026-12-03T17:13:55+00:00",
   "ko": "MedGemma 2 소개",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "YkGVEZq-p3g",
@@ -309,7 +374,8 @@
   "channel": "Google Gemini",
   "published": "2026-12-02T20:34:21+00:00",
   "ko": "오스카 피아스트리의 맞춤형 라스베거스 헬멧, 팝 아트 숨기기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "CSuKCvzs40U",
@@ -317,7 +383,17 @@
   "channel": "Google Gemini",
   "published": "2026-12-02T19:00:38+00:00",
   "ko": "작업(Tasks) 기능이 190개국에서 무료로 확대되어 시간과 비용을 절약할 수 있도록 돕습니다.",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "78uR65ljtUU",
+  "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+  "channel": "Y Combinator",
+  "published": "2026-12-02T17:45:54+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": true
  },
  {
   "id": "OMJP67YRNXc",
@@ -325,7 +401,8 @@
   "channel": "Google DeepMind",
   "published": "2026-12-01T17:05:42+00:00",
   "ko": "CellGemma: 세포가 약물에 반응하는 방식 시뮬레이션",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "JYdlW0S8fkI",
@@ -333,7 +410,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-28T18:07:46+00:00",
   "ko": "랜드 노리스와 오스카 피아스트리가 제미나이와 함께 트랙을 떠나 수전사(hydro-dipping)에 도전합니다",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "WN5O4vWCa54",
@@ -341,7 +419,8 @@
   "channel": "Google for Developers",
   "published": "2026-11-25T20:00:15+00:00",
   "ko": "Gemini 4 활용을 위한 5가지 개발자 팁",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "MHjvpK8aEAg",
@@ -349,7 +428,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-25T17:48:37+00:00",
   "ko": "50개의 이메일 스레드를 직접 해독할 필요가 없을 때 추수감사절 준비는 완전히 다릅니다. 😌",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "L-WlXxTk1YQ",
@@ -357,7 +437,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-25T15:36:17+00:00",
   "ko": "베보(Bevo)와 함께하는 게임 데이 | 텍사스 롱혼스 미식축구",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "K8rdrWQRd20",
@@ -365,7 +446,8 @@
   "channel": "Google DeepMind",
   "published": "2026-11-24T17:51:08+00:00",
   "ko": "AI가 인간의 뇌의 숨겨진 규칙을 찾아내는 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "fpQcDQJQLhg",
@@ -373,7 +455,8 @@
   "channel": "Google for Developers",
   "published": "2026-11-23T20:00:28+00:00",
   "ko": "Google Antigravity 실제 적용: 오프라인 야생동물 야외 가이드 제작하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "vcIE9JEAm-g",
@@ -381,7 +464,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-23T19:26:05+00:00",
   "ko": "할머니의 목소리를 다시 듣다 | Gemini 실제 이야기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "wWJoWYzK_Fg",
@@ -389,7 +473,17 @@
   "channel": "Hard Fork",
   "published": "2026-11-22T20:00:35+00:00",
   "ko": "젠슨 황의 엔비디아 복귀 가능성에 대한 샘 올트먼의 생각",
-  "speaker": "샘 올트먼"
+  "speaker": "샘 올트먼",
+  "musk": false
+ },
+ {
+  "id": "eNBqkc7V1nU",
+  "title": "Introducing Tesla Self-Driving V15",
+  "channel": "Tesla",
+  "published": "2026-11-22T00:17:39+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": true
  },
  {
   "id": "GvEpdWa039k",
@@ -397,7 +491,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-21T20:10:30+00:00",
   "ko": "LSU의 한 테일게이터가 수백 명의 팬을 위해 잠발라야를 요리하는 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "K4g8jzMnOnw",
@@ -405,7 +500,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-20T21:58:20+00:00",
   "ko": "결혼식 후의 번아웃을 건너뛰고 Gemini의 Tasks가 신혼여행 물류를 처리하도록 하세요.",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "WN-JK-hMAyg",
@@ -413,7 +509,8 @@
   "channel": "Google for Developers",
   "published": "2026-11-20T20:00:04+00:00",
   "ko": "Google Antigravity와 Gemini 4: 인터랙티브 MIDI 매핑 3D 월드 만들기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "RaRibN2_AP0",
@@ -421,7 +518,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-20T16:18:13+00:00",
   "ko": "Gemini로 자신을 GIF로 만드는 방법",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "3powDAhcWLw",
@@ -429,7 +527,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-19T22:00:17+00:00",
   "ko": "Gemini의 Tasks로 40명 규모의 보트 테일게이트 계획하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "sof3vW4mHTs",
@@ -437,7 +536,8 @@
   "channel": "Anthropic",
   "published": "2026-11-19T21:03:23+00:00",
   "ko": "앤스로픽의 탄생 비화",
-  "speaker": "다리오 아모데이"
+  "speaker": "다리오 아모데이",
+  "musk": false
  },
  {
   "id": "FORdPIWOH5k",
@@ -445,7 +545,8 @@
   "channel": "Google DeepMind",
   "published": "2026-11-19T19:58:06+00:00",
   "ko": "Gemini는 AGI로 가는 우리의 길인가요?",
-  "speaker": "코라이 카북추오글루"
+  "speaker": "코라이 카북추오글루",
+  "musk": false
  },
  {
   "id": "dp9x8EMAE9I",
@@ -453,7 +554,8 @@
   "channel": "Google Gemini",
   "published": "2026-11-19T18:19:58+00:00",
   "ko": "Mac용 Gemini 앱의 Computer Use로 스케치를 리깅된 3D 모델로 변환하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "JDsFHmq9hlA",
@@ -461,7 +563,8 @@
   "channel": "Anthropic",
   "published": "2026-11-19T15:02:49+00:00",
   "ko": "우리가 이 순간을 어떻게 만드느냐가 이 순간을 결정합니다.",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "f2bpv9mFUeE",
@@ -469,7 +572,8 @@
   "channel": "Google for Developers",
   "published": "2026-11-18T20:00:24+00:00",
   "ko": "Google Antigravity와 Gemini 4: 40달러짜리 매크로 패드에서 커스텀 그루브박스 제작하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "pVc6KkjeCfU",
@@ -477,7 +581,8 @@
   "channel": "Google DeepMind",
   "published": "2026-11-18T18:12:24+00:00",
   "ko": "Genie 4 비하인드 스토리",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "EDp4IoAUsXY",
@@ -485,7 +590,8 @@
   "channel": "Google DeepMind",
   "published": "2026-11-18T18:12:21+00:00",
   "ko": "Genie 4로 구동되는 새로운 Project Genie 소개",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "aRIFzzr_Mi0",
@@ -493,7 +599,8 @@
   "channel": "Google for Developers",
   "published": "2026-11-17T17:00:29+00:00",
   "ko": "EmbeddingGemma 2: 네이티브 멀티모달 임베딩의 작동 방식",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "vLAegkGGWrM",
@@ -501,7 +608,8 @@
   "channel": "Google for Developers",
   "published": "2026-11-12T17:00:11+00:00",
   "ko": "Google Antigravity에서 Gemini로 빌드하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "uND6iY2qp_c",
@@ -509,7 +617,17 @@
   "channel": "Google DeepMind",
   "published": "2026-11-11T18:00:31+00:00",
   "ko": "AlphaGenome 2: AI에게 전체 인간 유전체를 읽는 법 가르치기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "8ySMdUIF3cY",
+  "title": "Starship - Go For Orbit",
+  "channel": "SpaceX",
+  "published": "2026-11-07T15:00:36+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": true
  },
  {
   "id": "rsOiZE19RVo",
@@ -517,7 +635,8 @@
   "channel": "Google for Developers",
   "published": "2026-10-29T20:00:20+00:00",
   "ko": "Google Antigravity로 출시를 가속화하여 확장하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "cv8tEbKtEvk",
@@ -525,7 +644,8 @@
   "channel": "Google for Developers",
   "published": "2026-10-29T01:00:36+00:00",
   "ko": "Gemini Live을 활용한 자율 주행 식물 로봇 만들기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "ID6vEy94j7c",
@@ -533,7 +653,8 @@
   "channel": "Google for Developers",
   "published": "2026-10-28T21:00:32+00:00",
   "ko": "Gemini Live로 실시간 비전 및 엣지 내비게이션 구축하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "sFfPkUJd_Jk",
@@ -541,7 +662,8 @@
   "channel": "Google DeepMind",
   "published": "2026-10-27T16:00:41+00:00",
   "ko": "Genie 4: 차세대 월드 시뮬레이션",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "LVEfFyijQ2c",
@@ -549,7 +671,8 @@
   "channel": "Google DeepMind",
   "published": "2026-10-13T16:38:17+00:00",
   "ko": "Chromium의 대규모 코드베이스 유지보수에 Gemini 4 적용하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "ftkic7Tdpcg",
@@ -557,7 +680,8 @@
   "channel": "Google DeepMind",
   "published": "2026-10-13T16:38:14+00:00",
   "ko": "Gemini 4 Argon을 이용한 사이버 공격자 방어",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "9PICEmtfpWU",
@@ -565,7 +689,8 @@
   "channel": "Google DeepMind",
   "published": "2026-10-13T15:58:20+00:00",
   "ko": "Gemini 4 Argon으로 휴머노이드 로봇에게 콘홀 게임 가르치기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  },
  {
   "id": "9jQA7IgPhBE",
@@ -573,6 +698,7 @@
   "channel": "Google DeepMind",
   "published": "2026-10-13T15:58:17+00:00",
   "ko": "Gemini 4로 500페이지 분량의 화학 특허 분석하기",
-  "speaker": ""
+  "speaker": "",
+  "musk": false
  }
 ]
