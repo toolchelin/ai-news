@@ -93,7 +93,7 @@ git push
 
 ## 영상
 
-`videos.py`가 `videos.yaml`의 공식 유튜브 채널에서 새 영상 목록을 받아 `videos/latest.json`에 저장하고, `videos.html`이 유튜브 재생기로 보여준다. 채널을 빼려면 `videos.yaml`에서 지우고 `videos/latest.json`을 삭제한다.
+`videos.py`가 `videos.yaml`의 공식 유튜브 채널에서 새 영상 목록을 받아 `videos/latest.json`에 저장하고, `videos.html`이 유튜브 재생기로 보여준다. 영상은 지우지 않고 쌓으며(`since` 이후), 화면에서는 이번 달은 주별, 지난 영상은 월별로 묶는다. 채널을 빼려면 `videos.yaml`에서 지운다. 영상 하나를 내리려면 `site.yaml`의 `hidden`에 시청 주소를 넣는다.
 
 게시판 분류를 늘릴 때는 `templates/board.html`의 목록과 데이터베이스의 `posts_category_check`를 함께 바꾼다(예: `board/add-tool-category.sql`).
 

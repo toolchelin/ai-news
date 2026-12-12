@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timezone
 
 import build
 import videos
@@ -38,3 +39,26 @@ def test_video_page_and_menu_appear_only_with_videos(tmp_path):
     page = build.build(root, root / "dist", now=NOW).read_text(encoding="utf-8")
     shown = (root / "dist" / "videos.html").read_text(encoding="utf-8")
     assert 'href="videos.html"' in page and 'data-id="abcdefghijk"' in shown and "<b>tool" not in shown
+
+
+def test_old_videos_stay_after_they_leave_the_feed_and_since_cuts_the_rest(tmp_path):
+    root = prepare(tmp_path)
+    (root / "videos.yaml").write_text('since: "2026-11-01"\nchannels:\n  - {name: A, id: UC1}\n', encoding="utf-8")
+    videos.update(root, lambda url: (FEED.encode(), url))
+    newer = FEED.replace("abcdefghijk", "zzzzzzzzzzz").replace("2026-12-09", "2026-12-10")
+    videos.update(root, lambda url: (newer.encode(), url))
+    assert [v["id"] for v in videos.load_videos(root)] == ["zzzzzzzzzzz", "abcdefghijk"]
+    videos.update(root, lambda url: (FEED.replace("abcdefghijk", "ooooooooooo").replace("2026-12-09", "2026-10-09").encode(), url))
+    assert "ooooooooooo" not in [v["id"] for v in videos.load_videos(root)]
+
+
+def test_this_month_is_split_by_week_and_older_months_are_whole():
+    def row(day, field="기타"):
+        return {"published": f"{day}T03:00:00+00:00", "field": field}
+
+    rows = [row("2026-12-11"), row("2026-12-08", "모델·연구"), row("2026-12-02"), row("2026-12-01"), row("2026-11-30"), row("2026-11-03")]
+    periods = build.video_periods(rows, datetime(2026, 12, 11, tzinfo=timezone.utc))
+    assert [(p["label"], p["count"]) for p in periods] == [("이번 주", 2), ("지난 주", 2), ("11월", 2)]
+    assert periods[1]["title"] == "지난 주 (12/1~12/6)"
+    assert [field for field, _ in periods[0]["groups"]] == ["모델·연구", "기타"]
+

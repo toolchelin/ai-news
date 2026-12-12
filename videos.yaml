@@ -1,4 +1,6 @@
 # '영상' 메뉴에 모으는 공식 유튜브 채널. 영상은 유튜브 재생기로만 보여준다(파일을 복사하지 않음).
+# since: 이 날짜 이전 영상은 담지 않는다
+since: "2026-10-01"
 channels:
   - {name: OpenAI, id: UCXZCJLdBC09xxGZ6gcdrc6A}
   - {name: Google Gemini, id: UCNW6J6bFBIAmvbrnE0rCPnA}

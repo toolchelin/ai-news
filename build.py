@@ -122,6 +122,32 @@ def by_day(items, digests=None):
     ]
 
 
+def video_periods(videos, now):
+    """이번 달 영상은 주(월~일)로, 지난 영상은 달로 묶는다. 묶음 안은 분야별."""
+    today = now.astimezone(KST).date()
+    monday = today - timedelta(days=today.weekday())
+    periods = {}
+    for video in videos:  # 이미 최신 순
+        day = local_time(video).date()
+        if (day.year, day.month) >= (today.year, today.month):
+            start = day - timedelta(days=day.weekday())
+            first = max(start, today.replace(day=1))
+            last = start + timedelta(days=6)
+            span = f"{first.month}/{first.day}~{last.month}/{last.day}"
+            weeks_ago = (monday - start).days // 7
+            label = {0: "이번 주", 1: "지난 주"}.get(weeks_ago, span)
+            key, title = f"d-w{start.isoformat()}", f"{label} ({span})" if label != span else span
+        else:
+            label = f"{day.month}월" if day.year == today.year else f"{day.year}년 {day.month}월"
+            key, title = f"d-m{day.year}-{day.month:02d}", label
+        periods.setdefault(key, {"id": key, "label": label, "title": title, "videos": []})["videos"].append(video)
+    for period in periods.values():
+        rows = period.pop("videos")
+        period["count"] = len(rows)
+        period["groups"] = [(field, found) for field in FIELDS if (found := [v for v in rows if v["field"] == field])]
+    return list(periods.values())
+
+
 def build(root, output, drafts=False, now=None):
     from archive import load  # archive가 이 모듈을 가져오므로 여기서 가져온다
     from digest import load_digests
@@ -153,6 +179,8 @@ def build(root, output, drafts=False, now=None):
             "day": day_label(datetime.fromisoformat(video["published"]).astimezone(KST)),
         }
         for video in load_videos(root)
+        # 삭제 요청받은 영상은 site.yaml의 hidden에 시청 주소를 적는다
+        if f"https://www.youtube.com/watch?v={video['id']}" not in (site.get("hidden") or [])
     ]
     months = sorted(
         {local_time(item).strftime("%Y-%m") for item in items} | {pick["day"].strftime("%Y-%m") for pick in picks},
@@ -169,7 +197,7 @@ def build(root, output, drafts=False, now=None):
         "collected": f"{day_label(collected)} {collected:%H:%M}",
         "drafts": drafts,
         "videos": videos,
-        "video_groups": [(field, rows) for field in FIELDS if (rows := [v for v in videos if v["field"] == field])],
+        "periods": video_periods(videos, now),
         "fields": FIELDS,
         "companies": COMPANIES,
         "today": f"{day_label(collected)} {'월화수목금토일'[collected.weekday()]}요일",

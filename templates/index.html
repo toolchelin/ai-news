@@ -87,33 +87,7 @@
 </footer>
 <script>
 {% if picks %}if (location.hash === "#picks") location.replace("picks.html");  // 예전 주소로 온 사람
-{% endif %}(() => {
-  const groups = [...document.querySelectorAll(".day-group")];
-  const chips = [...document.querySelectorAll(".date-chip")];
-  if (!groups.length) return;
-  let current = "";
-  const show = (id) => {
-    const chosen = groups.some((group) => group.id === id) ? id : groups[0].id;
-    current = chosen;
-    if (document.body.classList.contains("filtering")) return;  // 검색 중에는 모든 날짜를 둔다
-    groups.forEach((group) => { group.hidden = group.id !== chosen; });
-    chips.forEach((chip) => {
-      if (chip.hash === "#" + chosen) chip.setAttribute("aria-current", "true");
-      else chip.removeAttribute("aria-current");
-    });
-  };
-  chips.forEach((chip) => chip.addEventListener("click", (event) => {
-    event.preventDefault();
-    history.replaceState(null, "", chip.hash);
-    show(chip.hash.slice(1));
-  }));
-  // 날짜가 아닌 이동(#picks 등)에는 선택한 날짜를 그대로 둔다
-  addEventListener("hashchange", () => { if (!location.hash || location.hash.startsWith("#d-")) show(location.hash.slice(1)); });
-  // 검색 중에는 모든 날짜에서 찾고, 검색을 풀면 보던 날짜로 돌아온다
-  document.addEventListener("filter-on", () => chips.forEach((chip) => chip.removeAttribute("aria-current")));
-  document.addEventListener("filter-clear", () => show(current));
-  show(location.hash.slice(1));
-})();
-</script>
+{% endif %}</script>
+{% include "_dates.html" %}
 </body>
 </html>

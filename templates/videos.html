@@ -13,8 +13,10 @@
 .screen { position:relative; display:block; aspect-ratio:16 / 9; background:#000; }
 .screen img, .screen iframe { position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover; }
 .play { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); padding:10px 18px; border-radius:8px; background:var(--accent); color:var(--bg); font-weight:700; }
-section > h3.day { font-size:1.15rem; font-weight:700; margin-top:28px; }
-.videos h4 { margin:8px 0 0; font-size:1.02rem; }
+.date-chip span { margin-left:6px; }
+.day-group > h3.day { font-size:1.15rem; font-weight:700; }
+h4.field { margin:24px 0 0; padding-left:10px; border-left:4px solid var(--accent); font-size:1.02rem; }
+.videos h5 { margin:8px 0 0; font-size:1.02rem; }
 </style>
 </head>
 <body>
@@ -27,16 +29,22 @@ section > h3.day { font-size:1.15rem; font-weight:700; margin-top:28px; }
   <h2>AI 새 영상</h2>
   <p class="muted note">AI 회사 공식 유튜브 채널의 새 영상이에요. 영상의 권리는 각 채널에 있고, 직접 써본 후기는 아니에요. 제목 번역은 기계 번역이에요.</p>
   {% include "_filter.html" %}
-  {% for field, rows in video_groups %}
+  <div class="dates" role="group" aria-label="기간 선택">
+    {% for period in periods %}<a class="date-chip" href="#{{ period.id }}"><b>{{ period.label }}</b><span>{{ period.count }}개</span></a>{% endfor %}
+  </div>
+  {% for period in periods %}
+  <div class="day-group" id="{{ period.id }}" data-group>
+  <h3 class="day">{{ period.title }}</h3>
+  {% for field, rows in period.groups %}
   <section data-group>
-  <h3 class="day">{{ field }}</h3>
+  <h4 class="field">{{ field }}</h4>
   <div class="videos">
     {% for video in rows %}
     <article data-item data-field="{{ video.field }}" data-companies="{{ video.companies|join('|') }}" data-search="{{ video.search }}">
       <a class="screen" href="https://www.youtube.com/watch?v={{ video.id }}" rel="noopener" data-id="{{ video.id }}" aria-label="재생: {{ video.ko or video.title }}">
         <img src="https://i.ytimg.com/vi/{{ video.id }}/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶ 재생</span>
       </a>
-      <h4>{{ video.ko or video.title }}</h4>
+      <h5>{{ video.ko or video.title }}</h5>
       {% if video.ko %}<p class="muted" lang="en">{{ video.title }}</p>{% endif %}
       <p class="muted">{{ video.channel }} · {{ video.day }}</p>
     </article>
@@ -44,10 +52,13 @@ section > h3.day { font-size:1.15rem; font-weight:700; margin-top:28px; }
   </div>
   </section>
   {% endfor %}
+  </div>
+  {% endfor %}
 </main>
 <footer class="muted">{% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}</footer>
 <script>
 // 누르기 전에는 유튜브 재생기를 불러오지 않는다
+const playing = [];
 document.querySelectorAll(".screen").forEach((screen) => screen.addEventListener("click", (event) => {
   event.preventDefault();
   const player = document.createElement("iframe");
@@ -59,7 +70,14 @@ document.querySelectorAll(".screen").forEach((screen) => screen.addEventListener
   box.className = "screen";
   box.append(player);
   screen.replaceWith(box);
+  playing.push([box, screen]);
 }));
+// 기간을 바꾸거나 검색해서 가려진 영상은 소리가 남지 않게 끈다
+const stopHidden = () => setTimeout(() => playing.forEach(([box, screen]) => { if (box.isConnected && !box.offsetParent) box.replaceWith(screen); }));
+document.addEventListener("click", stopHidden);
+document.addEventListener("input", stopHidden);
+addEventListener("hashchange", stopHidden);
 </script>
+{% include "_dates.html" %}
 </body>
 </html>
