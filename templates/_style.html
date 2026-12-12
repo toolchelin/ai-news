@@ -82,7 +82,7 @@ ul { grid-template-columns:repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
 .finder { display:flex; flex-wrap:wrap; gap:0 8px; margin:12px 0 4px; }
 .finder .query { flex:1; min-width:0; max-width:420px; height:42px; font:inherit; color:var(--text); background:var(--bg); border:1px solid var(--field); border-radius:8px; padding:8px 12px; }
 .finder .query:focus { border-color:var(--accent); outline:2px solid var(--accent); outline-offset:-1px; }
-.finder .facets { flex-basis:100%; }
+.finder .facets { flex-basis:100%; min-width:0; }
 .facet { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:10px; }
 .facet b { min-width:2.4em; font-size:.9rem; }
 .finder button { font:inherit; font-size:.86rem; padding:6px 10px; border:1px solid var(--line); border-radius:999px; background:var(--bg); color:var(--text); cursor:pointer; white-space:nowrap; }
@@ -95,7 +95,6 @@ ul { grid-template-columns:repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
 /* 남색은 메뉴와 선택, 빨강은 누르는 버튼과 눈길을 끄는 표시 */
 h2::before { content:""; display:inline-block; width:5px; height:1em; margin-right:8px; vertical-align:-.12em; background:var(--pop); }
 .filtering .digest-block { display:none; }
-@media (max-width:560px) { .facet { flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px; } }
 @media (max-width:480px) { .menu a, .menu .drop button { font-size:.85rem; white-space:nowrap; } .menu.stuck .drop button { font-size:.82rem; } }
 @media (max-width:359px) { .menu, .menu.stuck { padding-left:6px; padding-right:6px; } .menu a, .menu .drop button { font-size:.76rem; padding-left:2px; padding-right:2px; letter-spacing:-.02em; } }
 </style>
