@@ -1,0 +1,11 @@
+<script>
+// 밖에서 새로 들어오면(검색, 주소창, 저장해 둔 주소) 항상 첫 화면을 보여준다.
+// 사이트 안에서 옮겨 다닐 때, 새로고침, 뒤로 가기는 보던 그대로 둔다.
+(() => {
+  const entry = performance.getEntriesByType("navigation")[0];
+  if (entry && entry.type !== "navigate") return;
+  if (document.referrer.startsWith(new URL("./", location.href).href)) return;
+{% if page == "news" %}  if (location.hash) history.replaceState(null, "", location.pathname + location.search);  // 예전에 고른 날짜를 지운다
+{% else %}  location.replace("./");
+{% endif %}})();
+</script>

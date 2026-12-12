@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+{% set page = "month" if month else "news" %}{% include "_arrive.html" %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if drafts %}<meta name="robots" content="noindex">{% endif %}
 <meta name="description" content="{{ site.tagline }}">
@@ -84,9 +85,6 @@
   <p>기사의 저작권은 각 출처에 있습니다. 요약은 원문과 다를 수 있으니 원문을 확인해 주세요.</p>
   {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
 </footer>
-<script>
-{% if picks %}if (location.hash === "#picks") location.replace("picks.html");  // 예전 주소로 온 사람
-{% endif %}</script>
 {% include "_dates.html" %}
 </body>
 </html>

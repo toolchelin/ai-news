@@ -2,9 +2,10 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+{% set page = "board" %}{% include "_arrive.html" %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; connect-src {{ board.url }}; form-action 'none'; base-uri 'none'">
-<meta name="referrer" content="no-referrer">
+<meta name="referrer" content="same-origin">
 <title>게시판 · {{ site.name }}</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 {% include "_style.html" %}
