@@ -133,8 +133,13 @@ def video_periods(videos, now):
     talks = [video for video in videos if video.get("speaker")]  # 임원 영상은 기간과 상관없이 한곳에
     if talks:
         periods["d-talks"] = {"id": "d-talks", "label": "🎤 CEO·임원", "title": "CEO·임원 이야기", "videos": list(talks)}
+    from videos import MUSK
+    videos = [{**v, "musk": bool(v.get("musk") or MUSK.search(v.get("title", "")))} for v in videos]  # 예전에 저장한 영상도 제목으로 확인
+    musk = [video for video in videos if video.get("musk") and not video.get("speaker")]
+    if musk:
+        periods["d-musk"] = {"id": "d-musk", "label": "🚀 일론 머스크", "title": "일론 머스크 관련", "videos": list(musk)}
     for video in videos:  # 이미 최신 순
-        if video.get("speaker"):
+        if video.get("speaker") or video.get("musk"):
             continue
         day = local_time(video).date()
         if (day.year, day.month) >= (today.year, today.month):
@@ -152,7 +157,7 @@ def video_periods(videos, now):
     for period in periods.values():
         rows = period.pop("videos")
         period["count"] = len(rows)
-        if period["id"] == "d-talks":  # 임원 영상은 분야로 나누지 않고 최신 순
+        if period["id"] in ("d-talks", "d-musk"):  # 인물 탭은 분야로 나누지 않고 최신 순
             period["groups"] = [("최신 순", rows)]
             continue
         period["groups"] = [(field, found) for field in FIELDS if (found := [v for v in rows if v["field"] == field])]

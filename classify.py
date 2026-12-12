@@ -50,7 +50,7 @@ COMPANY_RULES = [
     ("NVIDIA", words(r"nvidia|jensen huang", r"엔비디아|젠슨 황"), "엔비디아"),
     ("Apple", words(r"apple|iphones?|ios", r"애플|아이폰"), "애플 아이폰"),
     ("Amazon", words(r"amazon|aws", r"아마존"), "아마존"),
-    ("Tesla·xAI", words(r"tesla|xai|grok|elon musk|spacex", r"테슬라|일론 머스크"), "테슬라 머스크 그록"),
+    ("Tesla·xAI", words(r"tesla|xai|grok|musk|spacex", r"테슬라|일론 머스크"), "테슬라 머스크 그록"),
     ("삼성", words(r"samsung", r"삼성"), "samsung"),
 ]
 COMPANIES = [name for name, _, _ in COMPANY_RULES]

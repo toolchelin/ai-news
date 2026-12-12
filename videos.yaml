@@ -15,6 +15,13 @@ channels:
   - {name: a16z, id: UC9cn0TuPq4dnbTY-CBsm8XA, talks_only: true}
   - {name: Y Combinator, id: UCcefcZRL2oaA_uBNeo5UOWg, talks_only: true}
   - {name: TED, id: UCAuUUnT6oDeKwE6v1NGQxug, talks_only: true}
+  # musk: true인 채널은 '일론 머스크' 탭에 담는다(광고가 섞이지 않게 only의 낱말이 제목에 있는 것만). 다른 채널은 제목에 관련 이름이 있을 때만
+  - {name: Tesla, id: UC5WjFrtBdufl6CZojX3D8dQ, musk: true, only: "optimus|robot|self-driving|fsd|autonomy|robotaxi|cybercab|shareholder|elon|musk|\\bai\\b"}
+  - {name: SpaceX, id: UCtI0Hodo5o5dUb67FeUjDeA, musk: true, only: "starship|starlink|mars|elon|musk|\\bai\\b"}
+  - {name: All-In Podcast, id: UCESLZhusAkFfsNsApnjF_Cg, talks_only: true}
+  - {name: PowerfulJRE, id: UCzQUP1qoWDoEbmsQxvdjxgQ, talks_only: true}
+  - {name: CNBC Television, id: UCrp_UI8XtuYfpiqluWLD7Lw, talks_only: true}
+  - {name: WSJ News, id: UCMliswJ7oukCeW35GSayhRA, talks_only: true}
 # 제목이나 설명 앞부분에 이 이름이 나오면 'CEO·임원 이야기'로 모은다
 people:
   - {name: Sam Altman, ko: 샘 올트먼}

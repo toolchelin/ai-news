@@ -3,6 +3,9 @@
 sources:
   # 출처 표시, 원문 링크, 제목 그대로, 피드에 광고 금지 조건
   - {name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/", category: news, lang: en, publish: true, terms: "https://techcrunch.com/rss-terms-of-use/", checked: "2026-12-10"}
+  # 일론 머스크 관련 기사. 같은 매체·같은 조건이라 이름을 같게 둔다(겹치는 글은 한 번만 남는다)
+  - {name: TechCrunch, url: "https://techcrunch.com/tag/elon-musk/feed/", category: news, lang: en, publish: true, terms: "https://techcrunch.com/rss-terms-of-use/", checked: "2026-12-10"}
+  - {name: TechCrunch, url: "https://techcrunch.com/tag/xai/feed/", category: news, lang: en, publish: true, terms: "https://techcrunch.com/rss-terms-of-use/", checked: "2026-12-10"}
   # RSS 재게시 규정 없음(자동 추출·배포 제한 일반 조항 있음)
   - {name: OpenAI, url: "https://openai.com/news/rss.xml", category: official, lang: en, publish: false, terms: "https://openai.com/policies/terms-of-use/", checked: "2026-12-10"}
   # RSS 전용 규정 없음
