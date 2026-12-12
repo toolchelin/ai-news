@@ -141,6 +141,7 @@ def research_groups(root, hidden=()):
                 continue
             day = datetime.fromisoformat(row["published"]).astimezone(KST)
             found = classify(row["title"], row.get("ko"))
+            found["search"] = f"{found['search']} {row.get('note', '')}"
             mine.append({**row, "short": f"{day.month}/{day.day}", "companies": found["companies"], "search": f"{found['search']} {group['name']}".lower()})
         if mine:
             groups.append({"id": group["id"], "name": group["name"], "rows": mine})

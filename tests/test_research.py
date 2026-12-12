@@ -7,7 +7,7 @@ NOW = datetime(2026, 12, 12, tzinfo=timezone.utc)
 
 
 def atom(*ids, day="2026-12-11"):
-    entries = "".join(f'<entry><title>Paper {i} for language models</title><link href="https://arxiv.org/abs/{i}"/><published>{day}T00:00:00Z</published></entry>' for i in ids)
+    entries = "".join(f'<entry><title>Paper {i} for language models</title><link href="https://arxiv.org/abs/{i}"/><published>{day}T00:00:00Z</published><summary>We study it.</summary></entry>' for i in ids)
     return f'<feed xmlns="http://www.w3.org/2005/Atom">{entries}</feed>'.encode(), ""
 
 
@@ -44,3 +44,18 @@ def test_old_items_are_dropped(tmp_path):
 def test_revisions_of_one_paper_are_merged(tmp_path):
     setup(tmp_path)
     assert [r["url"] for r in run(tmp_path, lambda url: atom("7v1", "7v2"))] == ["https://arxiv.org/abs/7"]
+
+
+def test_notes_are_written_once_and_abstracts_are_not_stored(tmp_path):
+    setup(tmp_path)
+    asked = []
+
+    def explainer(papers):
+        asked.extend(papers)
+        return ["쉬운 요약" for _ in papers]
+
+    for _ in range(2):
+        research.update(tmp_path, lambda url: atom(1), now=NOW, pause=lambda s: None, explainer=explainer)
+    rows = research.load_research(tmp_path)
+    assert rows[0]["note"] == "쉬운 요약" and "abstract" not in rows[0]
+    assert len(asked) == 1
