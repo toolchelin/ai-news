@@ -1,0 +1,13 @@
+# 인스타 2026-12-05 게시물. 측정값: D:/insta/post01_pdf_compress/결과_1차.md
+title: "PDF 용량 줄이기, 시험용 27MB 파일이 0.34MB가 됐어요"
+summary: "같은 파일을 두 곳에 넣었더니 iLovePDF는 0.34MB, PDF24는 0.42MB가 됐어요. 사진 속 작은 글씨 8곳은 150% 확대에서 둘 다 읽혔고, 본문 검색과 목차·외부 링크도 작동했어요. 테스트 파일은 직접 만든 가상 포트폴리오(26.85MB)이고 기본 설정으로 한 번씩 한 결과라, 글꼴이 용량의 절반쯤을 차지한 파일이라 내 파일은 덜 줄 수 있어요."
+url: "https://www.ilovepdf.com/ko/compress_pdf"
+source: "iLovePDF · PDF24"
+date: "2026-12-05"
+price: "일부 유료"
+use: "첨부 용량 제한이 있는 채용 지원, 과제 제출"
+tried: true
+insta: "https://www.instagram.com/p/DglshIoiHRL/"
+evidence:
+  - {image: "pdf-compress-size.png", caption: "같은 파일을 두 곳에서 압축한 용량 비교"}
+  - {image: "pdf-compress-text.png", caption: "원본과 압축한 두 파일의 작은 글씨를 잘라 나란히 놓은 것"}

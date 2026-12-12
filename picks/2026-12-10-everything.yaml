@@ -1,0 +1,13 @@
+# 인스타 2026-12-10 게시물. 1.4.1 포터블, 가짜 파일 5,003개로 시험
+title: "파일 찾기, Everything에 이름 일부만 치면 끝"
+summary: "폴더를 하나씩 열지 않고 파일 이름 일부만 치면 바로 찾아 줘요. 띄어 쓰면 두 말이 모두 든 이름만, 앞에 ext:pdf를 쓰면 PDF만 보여요. 시험용 가짜 파일 5,003개를 폴더 지정 방식으로 확인했어요. 파일 이름 검색이 기본이고, USB(FAT·exFAT)나 네트워크 폴더는 설정에서 추가해야 해요."
+url: "https://www.voidtools.com/"
+source: "voidtools Everything"
+date: "2026-12-10"
+price: "무료"
+use: "저장 위치를 잊은 과제·자료 찾기"
+tried: true
+insta: "https://www.instagram.com/p/Dgw1--Qkypf/"
+evidence:
+  - {image: "everything-search.png", caption: "'경제'를 입력했을 때 나온 시험용 파일"}
+  - {image: "everything-pdf.png", caption: "'ext:pdf 경제'로 PDF만 남긴 결과"}

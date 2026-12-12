@@ -83,6 +83,9 @@ def load_picks(folder, drafts):
         if not url:
             raise ValueError(f"{path.name}: url은 http/https 주소여야 함")
         day = date.fromisoformat(str(pick["date"]))
+        insta = str(pick.get("insta") or "")
+        if insta and not re.fullmatch(r"https://www\.instagram\.com/(p|reel)/[A-Za-z0-9_-]+/", insta):
+            raise ValueError(f"{path.name}: insta는 https://www.instagram.com/p/... 게시물 주소만")
         picks.append({**pick, "evidence": check_evidence(path, pick), "url": url, "day": day, "day_label": day_label(day)})
     return sorted(picks, key=lambda pick: pick["day"], reverse=True)
 

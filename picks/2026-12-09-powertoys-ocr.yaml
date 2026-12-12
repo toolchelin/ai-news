@@ -1,0 +1,10 @@
+# 인스타 2026-12-09 게시물. 시험은 PowerToys 화면이 아니라 Windows 한국어 OCR로 했다
+title: "복사 안 되는 글자, PowerToys로 긁어오기"
+summary: "강의 캡처나 스캔 PDF처럼 선택이 안 되는 글자는 PowerToys 텍스트 추출로 복사할 수 있어요. Win + Shift + T를 누르고 글자 있는 곳을 드래그한 뒤 Ctrl + V로 붙여넣으면 돼요. PowerToys 화면에서 해본 것은 아니고, 같은 방식의 Windows 한국어 OCR만 따로 시험했더니 슬라이드 4줄과 자막 1줄은 정확했고 표는 일부 틀렸어요. 한국어 OCR 구성 요소가 설치돼 있어야 하니 붙여넣은 뒤 한 번 확인하세요."
+url: "https://learn.microsoft.com/ko-kr/windows/powertoys/text-extractor"
+source: "Microsoft PowerToys"
+date: "2026-12-09"
+price: "무료"
+use: "강의 화면·영상 자막 옮겨 적기"
+tried: false
+insta: "https://www.instagram.com/p/DguRzDFk2Q6/"

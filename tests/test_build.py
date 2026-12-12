@@ -163,3 +163,15 @@ def test_picks_have_their_own_page_and_news_page_only_links_to_it(tmp_path):
     page = render(root)
     assert 'href="picks.html"' in page and "고른 제목" not in page
     assert "고른 제목" in (root / "dist" / "picks.html").read_text(encoding="utf-8")
+
+
+def test_instagram_link_is_shown_and_other_addresses_stop_the_build(tmp_path):
+    link = "https://www.instagram.com/p/abc_-1/"
+    root = site(tmp_path, [], [pick(insta=link)])
+    render(root)
+    page = (root / "dist" / "picks.html").read_text(encoding="utf-8")
+    assert link in page and "정보 정리" in page
+    (tmp_path / "bad").mkdir()
+    with pytest.raises(ValueError):
+        render(site(tmp_path / "bad", [], [pick(insta="https://evil.test/p/x/")]))
+

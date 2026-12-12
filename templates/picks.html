@@ -20,7 +20,7 @@
     <h2 id="picks">직접 사용해본 툴</h2>
     {% for pick in picks %}
     <article class="pick">
-      <p class="kicker">{% if pick.draft %}초안 · {% endif %}{% if pick.tried %}직접 써봤어요 · {% endif %}{{ pick.price }}</p>
+      <p class="kicker">{% if pick.draft %}초안 · {% endif %}{% if pick.tried %}직접 써봤어요 · {% else %}정보 정리 · {% endif %}{{ pick.price }}</p>
       <a href="{{ pick.url }}" rel="noopener"><h3>{{ pick.title }}</h3></a>
       {% set parts = (pick.summary|string|trim).split('. ', 1) %}
       <p class="summary">{{ parts[0] }}{% if parts|length > 1 %}.{% endif %}</p>
@@ -35,7 +35,8 @@
       </div>
       {% endif %}
       <p class="muted">{{ pick.source }} · {{ pick.day_label }}</p>
-      <a class="source-link" href="{{ pick.url }}" rel="noopener">원문 보기 →</a>
+      <a class="source-link" href="{{ pick.url }}" rel="noopener">관련 페이지 보기 →</a>
+      {% if pick.insta %}<a class="source-link" href="{{ pick.insta }}" rel="noopener">인스타 게시물 보기 →</a>{% endif %}
     </article>
     {% else %}
     <p class="muted note">아직 정리한 소식이 없어요.</p>
