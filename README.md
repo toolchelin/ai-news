@@ -100,3 +100,5 @@ git push
 ## 분야와 검색
 
 `classify.py`의 단어 규칙이 기사·영상 제목에 분야와 회사를 붙이고, `templates/_filter.html`이 버튼과 검색창을 만든다. 잘못 분류되면 단어 목록을 고친다.
+
+임원 영상은 `videos.yaml`의 `people` 이름이 제목·설명에 나온 것을 모은다. 인물이나 인터뷰 채널(`talks_only: true`)은 그 파일에서 늘리고 줄인다. GitHub 예약 실행은 늦거나 빠질 수 있으니 Actions 탭에서 `schedule` 실행이 있는지 가끔 확인한다.

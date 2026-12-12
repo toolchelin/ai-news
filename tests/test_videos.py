@@ -62,3 +62,14 @@ def test_this_month_is_split_by_week_and_older_months_are_whole():
     assert periods[1]["title"] == "지난 주 (12/1~12/6)"
     assert [field for field, _ in periods[0]["groups"]] == ["모델·연구", "기타"]
 
+
+def test_interview_channels_keep_only_leader_videos(tmp_path):
+    root = prepare(tmp_path)
+    (root / "videos.yaml").write_text(
+        "channels:\n  - {name: Talk, id: UC1, talks_only: true}\npeople:\n  - {name: Sam Altman, ko: 샘 올트먼}\n", encoding="utf-8")
+    entry = "<entry><yt:videoId>{}</yt:videoId><title>{}</title><published>2026-12-09T10:00:00+00:00</published></entry>"
+    feed = FEED.split("<entry>")[0] + entry.format("aaaaaaaaaaa", "A chat with Sam Altman") + entry.format(
+        "bbbbbbbbbbb", "Cooking at home") + entry.format("ccccccccccc", "Sam Altman clip #shorts") + "</feed>"
+    videos.update(root, lambda url: (feed.encode(), url))
+    assert [(v["id"], v["speaker"]) for v in videos.load_videos(root)] == [("aaaaaaaaaaa", "샘 올트먼")]
+

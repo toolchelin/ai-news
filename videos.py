@@ -28,14 +28,24 @@ def is_time(value):
         return False
 
 
-def parse(data, channel):
+def find_speaker(title, summary, people):
+    """제목에서 먼저, 없으면 설명 앞부분에서 이름을 찾는다."""
+    for text in (title, summary[:400]):
+        for person in people:
+            if re.search(rf"\b{re.escape(person['name'])}\b", text, re.IGNORECASE):
+                return person["ko"]
+    return ""
+
+
+def parse(data, channel, people=()):
     videos = []
     for entry in feedparser.parse(data).entries:
         video = str(entry.get("yt_videoid", ""))
         title = clean_title(entry.get("title", ""))
         published = str(entry.get("published", ""))
         if re.fullmatch(r"[A-Za-z0-9_-]{11}", video) and title and is_time(published):
-            videos.append({"id": video, "title": title, "channel": channel, "published": published, "ko": ""})
+            speaker = find_speaker(title, str(entry.get("summary", "")), people)
+            videos.append({"id": video, "title": title, "channel": channel, "published": published, "ko": "", "speaker": speaker})
     if not videos:
         raise ValueError("영상 목록이 비어 있음")
     return videos
@@ -71,7 +81,11 @@ def update(root, fetcher, translator=None):
     for channel in config["channels"]:
         try:
             data, _ = fetcher(FEED + channel["id"])
-            found.update({v["id"]: v for v in parse(data, channel["name"])})
+            for video in parse(data, channel["name"], config.get("people") or []):
+                # 인터뷰 채널은 임원이 나온 영상만, 같은 장면을 자른 짧은 영상은 뺀다
+                if channel.get("talks_only") and (not video["speaker"] or "#shorts" in video["title"].lower()):
+                    continue
+                found[video["id"]] = video
         except Exception as error:  # 한 채널의 실패가 전체를 멈추지 않는다. 지난 영상은 남는다
             print(f"[영상 실패] {channel['name']}: {error}", file=sys.stderr)
     videos = sorted(

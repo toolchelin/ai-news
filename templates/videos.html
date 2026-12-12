@@ -28,7 +28,7 @@ h4.field { margin:24px 0 0; padding-left:10px; border-left:4px solid var(--pop);
 {% set page = "videos" %}{% include "_menu.html" %}
 <main>
   <h2>AI 새 영상</h2>
-  <p class="muted note">AI 회사 공식 유튜브 채널의 새 영상이에요. 영상의 권리는 각 채널에 있고, 직접 써본 후기는 아니에요. 제목 번역은 기계 번역이에요.</p>
+  <p class="muted note">AI 회사 공식 채널과 인터뷰 채널의 유튜브 영상이에요. <b>CEO·임원</b>은 OpenAI, 구글 딥마인드, Anthropic 주요 인물의 이름이 제목이나 설명에 나온 영상이라, 본인이 직접 말하지 않는 영상도 섞일 수 있어요. 영상의 권리는 각 채널에 있고, 제목 번역은 기계 번역이에요.</p>
   {% include "_filter.html" %}
   <div class="dates" role="group" aria-label="기간 선택">
     {% for period in periods %}<a class="date-chip" href="#{{ period.id }}"><b>{{ period.label }}</b><span>{{ period.count }}개</span></a>{% endfor %}
@@ -47,7 +47,7 @@ h4.field { margin:24px 0 0; padding-left:10px; border-left:4px solid var(--pop);
       </a>
       <h5>{{ video.ko or video.title }}</h5>
       {% if video.ko %}<p class="muted" lang="en">{{ video.title }}</p>{% endif %}
-      <p class="muted">{{ video.channel }} · {{ video.day }}</p>
+      <p class="muted">{% if video.speaker %}<span class="tag">{{ video.speaker }}</span> · {% endif %}{{ video.channel }} · {{ video.day }}</p>
     </article>
     {% endfor %}
   </div>

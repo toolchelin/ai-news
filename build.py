@@ -130,7 +130,12 @@ def video_periods(videos, now):
     today = now.astimezone(KST).date()
     monday = today - timedelta(days=today.weekday())
     periods = {}
+    talks = [video for video in videos if video.get("speaker")]  # 임원 영상은 기간과 상관없이 한곳에
+    if talks:
+        periods["d-talks"] = {"id": "d-talks", "label": "🎤 CEO·임원", "title": "CEO·임원 이야기", "videos": list(talks)}
     for video in videos:  # 이미 최신 순
+        if video.get("speaker"):
+            continue
         day = local_time(video).date()
         if (day.year, day.month) >= (today.year, today.month):
             start = day - timedelta(days=day.weekday())
@@ -147,6 +152,9 @@ def video_periods(videos, now):
     for period in periods.values():
         rows = period.pop("videos")
         period["count"] = len(rows)
+        if period["id"] == "d-talks":  # 임원 영상은 분야로 나누지 않고 최신 순
+            period["groups"] = [("최신 순", rows)]
+            continue
         period["groups"] = [(field, found) for field in FIELDS if (found := [v for v in rows if v["field"] == field])]
     return list(periods.values())
 
@@ -178,7 +186,7 @@ def build(root, output, drafts=False, now=None):
     videos = [
         {
             **video,
-            **classify(video["title"], video.get("ko"), video["channel"]),
+            **classify(video["title"], video.get("ko"), video["channel"], video.get("speaker")),
             "day": day_label(datetime.fromisoformat(video["published"]).astimezone(KST)),
         }
         for video in load_videos(root)

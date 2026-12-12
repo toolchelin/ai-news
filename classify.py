@@ -42,9 +42,9 @@ FIELD_ALIASES = {
 }
 
 COMPANY_RULES = [
-    ("OpenAI", words(r"openai|chatgpt|codex|sora|sam altman", r"오픈AI|오픈에이아이|챗GPT"), "오픈AI 챗GPT"),
-    ("Google", words(r"google|googlers|gemini|deepmind|nano banana|\w*gemma|waymo", r"구글|제미나이|딥마인드"), "구글 제미나이"),
-    ("Anthropic", words(r"anthropic|claude", r"앤트로픽|앤스로픽|클로드"), "앤트로픽 앤스로픽 클로드"),
+    ("OpenAI", words(r"openai|chatgpt|codex|sora|sam altman|brockman", r"오픈AI|오픈에이아이|챗GPT|올트먼"), "오픈AI 챗GPT"),
+    ("Google", words(r"google|googlers|gemini|deepmind|nano banana|\w*gemma|waymo|hassabis", r"구글|제미나이|딥마인드|허사비스"), "구글 제미나이"),
+    ("Anthropic", words(r"anthropic|claude|amodei", r"앤트로픽|앤스로픽|클로드|아모데이"), "앤트로픽 앤스로픽 클로드"),
     ("Microsoft", words(r"microsoft|copilot", r"마이크로소프트|코파일럿"), "마이크로소프트 코파일럿"),
     ("Meta", words(r"meta|muse|llama|instagram|whatsapp", r"메타|인스타그램"), "메타"),
     ("NVIDIA", words(r"nvidia|jensen huang", r"엔비디아|젠슨 황"), "엔비디아"),

@@ -7,3 +7,28 @@ channels:
   - {name: Google DeepMind, id: UCP7jMXSY2xbc3KCAE0MHQ-A}
   - {name: Anthropic, id: UCrDwWp7EBBv4NwvScIpBDOA}
   - {name: Google for Developers, id: UC_x5XG1OV2P6uZZ5FSM9Ttw}
+  # 아래는 인터뷰 채널. talks_only: 아래 people의 이름이 나온 영상만 담는다
+  - {name: Lex Fridman, id: UCSHZKyawb77ixDdsGog4iWA, talks_only: true}
+  - {name: Dwarkesh Patel, id: UCXl4i9dYBrFOabk0xGmbkRA, talks_only: true}
+  - {name: 60 Minutes, id: UCsN32BtMd0IoByjJRNF12cw, talks_only: true}
+  - {name: Hard Fork, id: UCZcR2SVWaGWNlMqPxvQS3vw, talks_only: true}
+  - {name: a16z, id: UC9cn0TuPq4dnbTY-CBsm8XA, talks_only: true}
+  - {name: Y Combinator, id: UCcefcZRL2oaA_uBNeo5UOWg, talks_only: true}
+  - {name: TED, id: UCAuUUnT6oDeKwE6v1NGQxug, talks_only: true}
+# 제목이나 설명 앞부분에 이 이름이 나오면 'CEO·임원 이야기'로 모은다
+people:
+  - {name: Sam Altman, ko: 샘 올트먼}
+  - {name: Greg Brockman, ko: 그렉 브록먼}
+  - {name: Jakub Pachocki, ko: 야쿠프 파호츠키}
+  - {name: Mark Chen, ko: 마크 첸}
+  - {name: Demis Hassabis, ko: 데미스 허사비스}
+  - {name: Shane Legg, ko: 셰인 레그}
+  - {name: Koray Kavukcuoglu, ko: 코라이 카북추오글루}
+  - {name: Jeff Dean, ko: 제프 딘}
+  - {name: Dario Amodei, ko: 다리오 아모데이}
+  - {name: Daniela Amodei, ko: 다니엘라 아모데이}
+  - {name: Jared Kaplan, ko: 재러드 캐플런}
+  - {name: Chris Olah, ko: 크리스 올라}
+  - {name: Jack Clark, ko: 잭 클라크}
+  - {name: Mike Krieger, ko: 마이크 크리거}
+  - {name: Boris Cherny, ko: 보리스 체르니}

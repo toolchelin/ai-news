@@ -14,7 +14,7 @@
 <header>
   <a class="brand" href="index.html"><img src="icon.svg" alt="" width="56" height="56"><h1>툴슐랭</h1></a>
   <p class="slogan">{{ site.name }}</p>
-  <div class="dateline"><span>{% if month %}{{ month_label }} 모음{% else %}{{ today }}{% endif %}</span><span>하루 세 번 갱신</span></div>
+  <div class="dateline"><span>{% if month %}{{ month_label }} 모음{% else %}{{ today }}{% endif %}</span><span>하루 여러 번 갱신</span></div>
 </header>
 {% set page = "month" if month else "news" %}{% include "_menu.html" %}
 <main>

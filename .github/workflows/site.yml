@@ -2,7 +2,7 @@ name: update-site
 
 on:
   schedule:
-    - cron: "17 22,4,10 * * *" # UTC. 한국 시간 07:17, 13:17, 19:17
+    - cron: "43 22,1,4,7,10,13 * * *" # UTC. 한국 시간 07:43부터 3시간 간격으로 22:43까지
   push:
     branches: [main]
   workflow_dispatch:
@@ -44,7 +44,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: python videos.py
-        timeout-minutes: 3
+        timeout-minutes: 6
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
