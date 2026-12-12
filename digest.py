@@ -14,12 +14,14 @@ from collect import ROOT
 from translate import ask, output_text
 
 PER_DAY = 3
+# 그날 요약이 아직 하나도 없을 때만 덧붙인다. 일반 소식이 하루에 여러 건 쌓이지 않게 한다.
+FALLBACK = " If no item is about such tools or features, choose exactly one: the AI news most useful to a general reader."
 MAX_CANDIDATES = 30
 LIMITS = {"title": 100, "summary": 400, "use": 200}
 INSTRUCTION = (
     "You edit a Korean digest of AI news for people who use AI tools and build software. "
     "From the items, choose at most `want` that matter most to them: new or changed AI tools, apps, models, APIs "
-    "or developer features. Skip funding, stocks, politics, lawsuits and executive news. Choosing none is fine. "
+    "or developer features. Skip funding, stocks, politics, lawsuits and executive news. "
     "Order them by importance to these readers, the most important first. "
     "For each, write in natural Korean, in your own words: title (short headline), summary (two sentences), "
     "use (one sentence on who could use it and how). Use only facts stated in the given title and excerpt; "
@@ -61,7 +63,8 @@ def validate(picks, count, want):
 
 
 def gemini(rows, want, key):
-    response = ask(INSTRUCTION, {"want": want, "items": rows}, SCHEMA, key)
+    instruction = INSTRUCTION + (FALLBACK if want == PER_DAY else "")
+    response = ask(instruction, {"want": want, "items": rows}, SCHEMA, key)
     try:
         return json.loads(output_text(response))["picks"]
     except (KeyError, TypeError, json.JSONDecodeError) as error:

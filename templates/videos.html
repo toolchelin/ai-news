@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 {% set page = "videos" %}{% include "_arrive.html" %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://i.ytimg.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; frame-src https://www.youtube-nocookie.com; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://i.ytimg.com{% if counter %} https://{{ counter }}.goatcounter.com{% endif %}; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'{% if counter %} https://gc.zgo.at{% endif %}; {% if counter %}connect-src https://{{ counter }}.goatcounter.com; {% endif %}frame-src https://www.youtube-nocookie.com; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>영상 · {{ site.name }}</title>
+{% include "_share.html" %}
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 {% include "_style.html" %}
 <style>
@@ -85,5 +86,6 @@ document.addEventListener("input", stopHidden);
 addEventListener("hashchange", stopHidden);
 </script>
 {% include "_dates.html" %}
+{% include "_count.html" %}
 </body>
 </html>

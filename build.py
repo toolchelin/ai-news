@@ -164,6 +164,12 @@ def video_periods(videos, now):
     return list(periods.values())
 
 
+def counter_code(site):
+    """주소와 보안 정책에 그대로 들어가므로 영문 소문자·숫자·하이픈만 받는다."""
+    code = str(site.get("goatcounter") or "")
+    return code if re.fullmatch(r"[a-z0-9-]+", code) else ""
+
+
 def build(root, output, drafts=False, now=None):
     from archive import load  # archive가 이 모듈을 가져오므로 여기서 가져온다
     from digest import load_digests
@@ -208,6 +214,7 @@ def build(root, output, drafts=False, now=None):
     template = environment.get_template("index.html")
     shared = {
         "site": site,
+        "counter": counter_code(site),
         "board": board_settings(site),
         "months": list(labels.items()),
         "collected": f"{day_label(collected)} {collected:%H:%M}",
@@ -219,7 +226,8 @@ def build(root, output, drafts=False, now=None):
         "today": f"{day_label(collected)} {'월화수목금토일'[collected.weekday()]}요일",
     }
     output.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(ROOT / "static" / "icon.svg", output / "icon.svg")
+    for name in ("icon.svg", "og.png"):
+        shutil.copyfile(ROOT / "static" / name, output / name)
     # 글에 실제로 쓴 캡처만 공개 폴더로 옮긴다
     shutil.rmtree(output / "evidence", ignore_errors=True)
     for name in {entry["image"] for pick in picks for entry in pick["evidence"]}:

@@ -2,7 +2,7 @@ name: update-site
 
 on:
   schedule:
-    - cron: "43 22,1,4,7,10,13 * * *" # UTC. 한국 시간 07:43부터 3시간 간격으로 22:43까지
+    - cron: "17 22,1,4,7,10,13 * * *" # UTC. 한국 시간 07:17부터 3시간 간격으로 22:17까지
   push:
     branches: [main]
   workflow_dispatch:

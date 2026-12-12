@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if drafts %}<meta name="robots" content="noindex">{% endif %}
 <title>직접 사용해본 툴 · {{ site.name }}</title>
+{% include "_share.html" %}
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 {% include "_style.html" %}
 </head>
@@ -47,5 +48,6 @@
   <p>기사의 저작권은 각 출처에 있습니다.</p>
   {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
 </footer>
+{% include "_count.html" %}
 </body>
 </html>

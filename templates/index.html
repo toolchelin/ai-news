@@ -7,6 +7,7 @@
 {% if drafts %}<meta name="robots" content="noindex">{% endif %}
 <meta name="description" content="{{ site.tagline }}">
 <title>{% if month %}{{ month_label }} · {% endif %}{{ site.name }}</title>
+{% include "_share.html" %}
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 {% include "_style.html" %}
 </head>
@@ -31,7 +32,7 @@
     <h3 class="day">{{ day.label }} ({{ day.weekday }}) · {{ day['items']|length }}건</h3>
     {% if day.digest %}
     <div class="digest-block">
-    <p class="muted note">AI 도구·개발 소식 자동 요약이에요. 직접 써보지 않았어요. 틀릴 수 있으니 원문을 확인해 주세요.</p>
+    <p class="muted note">AI 소식 자동 요약이에요. 직접 써보지 않았어요. 틀릴 수 있으니 원문을 확인해 주세요.</p>
     <div class="cards">
     {% for row in day.digest %}
     <article class="pick{% if loop.first %} lead{% endif %}">
@@ -86,5 +87,6 @@
   {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
 </footer>
 {% include "_dates.html" %}
+{% include "_count.html" %}
 </body>
 </html>
