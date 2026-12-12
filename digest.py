@@ -20,6 +20,7 @@ INSTRUCTION = (
     "You edit a Korean digest of AI news for people who use AI tools and build software. "
     "From the items, choose at most `want` that matter most to them: new or changed AI tools, apps, models, APIs "
     "or developer features. Skip funding, stocks, politics, lawsuits and executive news. Choosing none is fine. "
+    "Order them by importance to these readers, the most important first. "
     "For each, write in natural Korean, in your own words: title (short headline), summary (two sentences), "
     "use (one sentence on who could use it and how). Use only facts stated in the given title and excerpt; "
     "never add prices, dates or features, and never claim you tried it. "

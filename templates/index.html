@@ -35,7 +35,7 @@
     <div class="cards">
     {% for row in day.digest %}
     <article class="pick{% if loop.first %} lead{% endif %}">
-      <p class="kicker">자동 요약</p>
+      <p class="kicker">{% if loop.first %}핵심 소식 · {% endif %}자동 요약</p>
       <a href="{{ row.url }}" rel="noopener"><h3>{{ row.ko_title }}</h3></a>
       <p class="summary">{{ row.summary }}</p>
       <p class="use"><b>어디에 쓰나</b> {{ row.use }}</p>

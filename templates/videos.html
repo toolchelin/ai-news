@@ -18,6 +18,9 @@
 .day-group > h3.day { font-size:1.15rem; font-weight:700; }
 h4.field { margin:24px 0 0; padding-left:10px; border-left:4px solid var(--pop); font-size:1.02rem; }
 .videos h5 { margin:8px 0 0; font-size:1.02rem; }
+.videos .lead-video { grid-column:1 / -1; max-width:720px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+.lead-video .kicker { margin-top:10px; }
+.videos .lead-video h5 { margin-top:2px; font-size:clamp(1.35rem, 5vw, 1.8rem); line-height:1.35; }
 </style>
 </head>
 <body>
@@ -41,10 +44,12 @@ h4.field { margin:24px 0 0; padding-left:10px; border-left:4px solid var(--pop);
   <h4 class="field">{{ field }}</h4>
   <div class="videos">
     {% for video in rows %}
-    <article data-item data-field="{{ video.field }}" data-companies="{{ video.companies|join('|') }}" data-search="{{ video.search }}">
+    {% set lead = period.id == "d-talks" and loop.first %}{# 가장 최근 임원 영상은 크게 #}
+    <article{% if lead %} class="lead-video"{% endif %} data-item data-field="{{ video.field }}" data-companies="{{ video.companies|join('|') }}" data-search="{{ video.search }}">
       <a class="screen" href="https://www.youtube.com/watch?v={{ video.id }}" rel="noopener" data-id="{{ video.id }}" aria-label="재생: {{ video.ko or video.title }}">
         <img src="https://i.ytimg.com/vi/{{ video.id }}/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶ 재생</span>
       </a>
+      {% if lead %}<p class="kicker">최신 임원 영상</p>{% endif %}
       <h5>{{ video.ko or video.title }}</h5>
       {% if video.ko %}<p class="muted" lang="en">{{ video.title }}</p>{% endif %}
       <p class="muted">{% if video.speaker %}<span class="tag">{{ video.speaker }}</span> · {% endif %}{{ video.channel }} · {{ video.day }}</p>

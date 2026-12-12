@@ -72,4 +72,6 @@ def test_interview_channels_keep_only_leader_videos(tmp_path):
         "bbbbbbbbbbb", "Cooking at home") + entry.format("ccccccccccc", "Sam Altman clip #shorts") + "</feed>"
     videos.update(root, lambda url: (feed.encode(), url))
     assert [(v["id"], v["speaker"]) for v in videos.load_videos(root)] == [("aaaaaaaaaaa", "샘 올트먼")]
+    build.build(root, root / "dist", now=NOW)
+    assert (root / "dist" / "videos.html").read_text(encoding="utf-8").count('class="lead-video"') == 1
 
