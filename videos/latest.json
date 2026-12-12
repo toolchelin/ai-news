@@ -1,5 +1,89 @@
 [
  {
+  "id": "jgPRijtENYI",
+  "title": "GPT-6.3 Astra at work",
+  "channel": "OpenAI",
+  "published": "2026-12-11T22:21:53+00:00",
+  "ko": "업무 중인 GPT-6.3 Astra"
+ },
+ {
+  "id": "w8gtRpm40QA",
+  "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+  "channel": "OpenAI",
+  "published": "2026-12-11T21:26:27+00:00",
+  "ko": "GPT-6.3 Astra: 램프(Ramp)의 안톤 비류코프와의 첫인상"
+ },
+ {
+  "id": "DGDYHz6j2-8",
+  "title": "Audio and Video Understanding in GPT-6.3 Astra",
+  "channel": "OpenAI",
+  "published": "2026-12-11T21:07:55+00:00",
+  "ko": "GPT-6.3 Astra의 오디오 및 비디오 이해 능력"
+ },
+ {
+  "id": "E02Hngge0zI",
+  "title": "Make fast multimodal decisions with the Gemini Decisions API",
+  "channel": "Google for Developers",
+  "published": "2026-12-11T20:00:05+00:00",
+  "ko": "Gemini Decisions API로 빠른 멀티모달 결정 내리기"
+ },
+ {
+  "id": "i-dwTuumiPA",
+  "title": "GPT-6.3 Astra made this entire video",
+  "channel": "OpenAI",
+  "published": "2026-12-11T19:26:15+00:00",
+  "ko": "이 전체 영상을 제작한 GPT-6.3 Astra"
+ },
+ {
+  "id": "0WppbTW8nb4",
+  "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+  "channel": "OpenAI",
+  "published": "2026-12-11T19:22:27+00:00",
+  "ko": "GPT-6.3 Astra는 움직임과 소리를 직접 인식할 수 있습니다."
+ },
+ {
+  "id": "DqJv5m-Tr6s",
+  "title": "Introducing GPT-6.3 Astra",
+  "channel": "OpenAI",
+  "published": "2026-12-11T18:59:32+00:00",
+  "ko": "GPT-6.3 Astra 소개"
+ },
+ {
+  "id": "U-h2B8L5haQ",
+  "title": "Introducing Nano Banana 3: What’s new in image generation",
+  "channel": "Google for Developers",
+  "published": "2026-12-11T17:06:18+00:00",
+  "ko": "Nano Banana 3 소개: 이미지 생성의 새로운 기능"
+ },
+ {
+  "id": "bh7FcWQdr7A",
+  "title": "Breaking world records with ChatGPT",
+  "channel": "OpenAI",
+  "published": "2026-12-11T15:14:45+00:00",
+  "ko": "ChatGPT로 세계 기록 경신하기"
+ },
+ {
+  "id": "eog15BLdmh4",
+  "title": "What could AI help us discover?",
+  "channel": "Anthropic",
+  "published": "2026-12-11T14:44:44+00:00",
+  "ko": "AI는 우리가 무엇을 발견하도록 도울 수 있을까요?"
+ },
+ {
+  "id": "RgXOg5SzkWM",
+  "title": "Welcome to Anthropic",
+  "channel": "Anthropic",
+  "published": "2026-12-11T14:43:36+00:00",
+  "ko": "앤스로픽에 오신 것을 환영합니다"
+ },
+ {
+  "id": "qLA1x2ytak8",
+  "title": "Inside Anthropic: Our new podcast",
+  "channel": "Anthropic",
+  "published": "2026-12-11T14:41:51+00:00",
+  "ko": "앤스로픽 내부: 새로운 팟캐스트"
+ },
+ {
   "id": "660frlJUsBM",
   "title": "Why a messy table is harder for a robot than a backflip",
   "channel": "Google DeepMind",
@@ -42,11 +126,39 @@
   "ko": "누가 웹을 만들 수 있는가? 넷리파이의 맷 빌만, 코덱스에 대해 말하다"
  },
  {
+  "id": "q3b7xJ_6svY",
+  "title": "How coding agents like Codex are expanding Netlify’s audience",
+  "channel": "OpenAI",
+  "published": "2026-12-09T18:10:59+00:00",
+  "ko": "Codex와 같은 코딩 에이전트가 넷리파이의 사용자층을 넓히는 방법"
+ },
+ {
   "id": "wr_RP850CIY",
   "title": "What Googlers built with Gemini 4 Neon",
   "channel": "Google for Developers",
   "published": "2026-12-09T00:00:37+00:00",
   "ko": "구글러들이 제미나이 4 네온으로 만든 것들"
+ },
+ {
+  "id": "5dsbNngehvs",
+  "title": "Now available: ChatGPT for Real Estate",
+  "channel": "OpenAI",
+  "published": "2026-12-08T23:25:27+00:00",
+  "ko": "지금 이용 가능: 부동산용 ChatGPT"
+ },
+ {
+  "id": "xs5EmF0Wg_g",
+  "title": "How Sierra used Codex to test 100+ pull requests",
+  "channel": "OpenAI",
+  "published": "2026-12-08T18:38:59+00:00",
+  "ko": "시에라가 Codex를 사용하여 100개 이상의 풀 리퀘스트를 테스트한 방법"
+ },
+ {
+  "id": "jMTZpXBFiaw",
+  "title": "How Sierra built role-based access control in 2 days with Codex",
+  "channel": "OpenAI",
+  "published": "2026-12-08T18:37:36+00:00",
+  "ko": "시에라가 Codex로 2일 만에 역할 기반 접근 제어를 구축한 방법"
  },
  {
   "id": "Yi4oCQBBYg4",
@@ -112,11 +224,130 @@
   "ko": "MedGemma 2 소개"
  },
  {
+  "id": "YkGVEZq-p3g",
+  "title": "Oscar Piastri's Custom Las Vegas Helmet Hides Pop Art in Plain Sight",
+  "channel": "Google Gemini",
+  "published": "2026-12-02T20:34:21+00:00",
+  "ko": "오스카 피아스트리의 맞춤형 라스베거스 헬멧, 팝 아트 숨기기"
+ },
+ {
+  "id": "CSuKCvzs40U",
+  "title": "Tasks are expanding free of charge across 190 countries, helping you find ways to save time & money.",
+  "channel": "Google Gemini",
+  "published": "2026-12-02T19:00:38+00:00",
+  "ko": "작업(Tasks) 기능이 190개국에서 무료로 확대되어 시간과 비용을 절약할 수 있도록 돕습니다."
+ },
+ {
+  "id": "OMJP67YRNXc",
+  "title": "CellGemma: Simulating how cells respond to drugs",
+  "channel": "Google DeepMind",
+  "published": "2026-12-01T17:05:42+00:00",
+  "ko": "CellGemma: 세포가 약물에 반응하는 방식 시뮬레이션"
+ },
+ {
+  "id": "JYdlW0S8fkI",
+  "title": "Lando Norris and Oscar Piastri trade the track for hydro-dipping with Gemini",
+  "channel": "Google Gemini",
+  "published": "2026-11-28T18:07:46+00:00",
+  "ko": "랜드 노리스와 오스카 피아스트리가 제미나이와 함께 트랙을 떠나 수전사(hydro-dipping)에 도전합니다"
+ },
+ {
+  "id": "WN5O4vWCa54",
+  "title": "5 developer tips for working with Gemini 4",
+  "channel": "Google for Developers",
+  "published": "2026-11-25T20:00:15+00:00",
+  "ko": "Gemini 4 활용을 위한 5가지 개발자 팁"
+ },
+ {
+  "id": "MHjvpK8aEAg",
+  "title": "Thanksgiving prep hits different when you don't have to decode a 50-email chain yourself. 😌",
+  "channel": "Google Gemini",
+  "published": "2026-11-25T17:48:37+00:00",
+  "ko": "50개의 이메일 스레드를 직접 해독할 필요가 없을 때 추수감사절 준비는 완전히 다릅니다. 😌"
+ },
+ {
+  "id": "L-WlXxTk1YQ",
+  "title": "Game Day With Bevo | Texas Longhorns Football",
+  "channel": "Google Gemini",
+  "published": "2026-11-25T15:36:17+00:00",
+  "ko": "베보(Bevo)와 함께하는 게임 데이 | 텍사스 롱혼스 미식축구"
+ },
+ {
+  "id": "K8rdrWQRd20",
+  "title": "How AI is finding the hidden rules of the human brain",
+  "channel": "Google DeepMind",
+  "published": "2026-11-24T17:51:08+00:00",
+  "ko": "AI가 인간의 뇌의 숨겨진 규칙을 찾아내는 방법"
+ },
+ {
+  "id": "fpQcDQJQLhg",
+  "title": "Google Antigravity in action: Building an offline wildlife field guide",
+  "channel": "Google for Developers",
+  "published": "2026-11-23T20:00:28+00:00",
+  "ko": "Google Antigravity 실제 적용: 오프라인 야생동물 야외 가이드 제작하기"
+ },
+ {
+  "id": "vcIE9JEAm-g",
+  "title": "Hearing Grandma Again | Gemini Real Story",
+  "channel": "Google Gemini",
+  "published": "2026-11-23T19:26:05+00:00",
+  "ko": "할머니의 목소리를 다시 듣다 | Gemini 실제 이야기"
+ },
+ {
+  "id": "GvEpdWa039k",
+  "title": "How One LSU Tailgater Cooks Jambalaya for Hundreds of Fans",
+  "channel": "Google Gemini",
+  "published": "2026-11-21T20:10:30+00:00",
+  "ko": "LSU의 한 테일게이터가 수백 명의 팬을 위해 잠발라야를 요리하는 방법"
+ },
+ {
+  "id": "K4g8jzMnOnw",
+  "title": "Skip post-wedding burnout and let Tasks in Gemini handle the honeymoon logistics for you.",
+  "channel": "Google Gemini",
+  "published": "2026-11-20T21:58:20+00:00",
+  "ko": "결혼식 후의 번아웃을 건너뛰고 Gemini의 Tasks가 신혼여행 물류를 처리하도록 하세요."
+ },
+ {
+  "id": "WN-JK-hMAyg",
+  "title": "Google Antigravity and Gemini 4: Creating an interactive MIDI mapped 3D world",
+  "channel": "Google for Developers",
+  "published": "2026-11-20T20:00:04+00:00",
+  "ko": "Google Antigravity와 Gemini 4: 인터랙티브 MIDI 매핑 3D 월드 만들기"
+ },
+ {
+  "id": "RaRibN2_AP0",
+  "title": "Here’s How to Turn Yourself Into a GIF With Gemini",
+  "channel": "Google Gemini",
+  "published": "2026-11-20T16:18:13+00:00",
+  "ko": "Gemini로 자신을 GIF로 만드는 방법"
+ },
+ {
+  "id": "3powDAhcWLw",
+  "title": "Planning a 40-Person Boat Tailgate With Tasks in Gemini",
+  "channel": "Google Gemini",
+  "published": "2026-11-19T22:00:17+00:00",
+  "ko": "Gemini의 Tasks로 40명 규모의 보트 테일게이트 계획하기"
+ },
+ {
   "id": "sof3vW4mHTs",
   "title": "The making of Anthropic",
   "channel": "Anthropic",
   "published": "2026-11-19T21:03:23+00:00",
   "ko": "앤스로픽의 탄생 비화"
+ },
+ {
+  "id": "FORdPIWOH5k",
+  "title": "Is Gemini our path to AGI?",
+  "channel": "Google DeepMind",
+  "published": "2026-11-19T19:58:06+00:00",
+  "ko": "Gemini는 AGI로 가는 우리의 길인가요?"
+ },
+ {
+  "id": "dp9x8EMAE9I",
+  "title": "Turn a Sketch Into a Rigged 3D Model With Computer Use in the Gemini App for Mac",
+  "channel": "Google Gemini",
+  "published": "2026-11-19T18:19:58+00:00",
+  "ko": "Mac용 Gemini 앱의 Computer Use로 스케치를 리깅된 3D 모델로 변환하기"
  },
  {
   "id": "JDsFHmq9hlA",
@@ -126,17 +357,101 @@
   "ko": "우리가 이 순간을 어떻게 만드느냐가 이 순간을 결정합니다."
  },
  {
-  "id": "DdCEmlAydcw",
-  "title": "Inside Anthropic's molecular biology lab",
-  "channel": "Anthropic",
-  "published": "2026-09-23T18:01:32+00:00",
-  "ko": "앤스로픽의 분자 생물학 연구실 내부"
+  "id": "f2bpv9mFUeE",
+  "title": "Google Antigravity and Gemini 4: Building a custom groovebox on a $40 macro pad",
+  "channel": "Google for Developers",
+  "published": "2026-11-18T20:00:24+00:00",
+  "ko": "Google Antigravity와 Gemini 4: 40달러짜리 매크로 패드에서 커스텀 그루브박스 제작하기"
  },
  {
-  "id": "uVS88gnaxcg",
-  "title": "Meet Claude Fable 5.1",
-  "channel": "Anthropic",
-  "published": "2026-09-01T19:21:24+00:00",
-  "ko": "클로드 페이블 5.1 만나보기"
+  "id": "pVc6KkjeCfU",
+  "title": "Behind the scenes with Genie 4",
+  "channel": "Google DeepMind",
+  "published": "2026-11-18T18:12:24+00:00",
+  "ko": "Genie 4 비하인드 스토리"
+ },
+ {
+  "id": "EDp4IoAUsXY",
+  "title": "Introducing the new Project Genie, powered by Genie 4",
+  "channel": "Google DeepMind",
+  "published": "2026-11-18T18:12:21+00:00",
+  "ko": "Genie 4로 구동되는 새로운 Project Genie 소개"
+ },
+ {
+  "id": "aRIFzzr_Mi0",
+  "title": "EmbeddingGemma 2: How natively multimodal embeddings work",
+  "channel": "Google for Developers",
+  "published": "2026-11-17T17:00:29+00:00",
+  "ko": "EmbeddingGemma 2: 네이티브 멀티모달 임베딩의 작동 방식"
+ },
+ {
+  "id": "vLAegkGGWrM",
+  "title": "Building with Gemini in Google Antigravity",
+  "channel": "Google for Developers",
+  "published": "2026-11-12T17:00:11+00:00",
+  "ko": "Google Antigravity에서 Gemini로 빌드하기"
+ },
+ {
+  "id": "uND6iY2qp_c",
+  "title": "AlphaGenome 2: Teaching AI to read the entire human genome",
+  "channel": "Google DeepMind",
+  "published": "2026-11-11T18:00:31+00:00",
+  "ko": "AlphaGenome 2: AI에게 전체 인간 유전체를 읽는 법 가르치기"
+ },
+ {
+  "id": "rsOiZE19RVo",
+  "title": "Accelerate shipping to scale with Google Antigravity",
+  "channel": "Google for Developers",
+  "published": "2026-10-29T20:00:20+00:00",
+  "ko": "Google Antigravity로 출시를 가속화하여 확장하기"
+ },
+ {
+  "id": "cv8tEbKtEvk",
+  "title": "🪴 Building an autonomous plant rover with Gemini Live",
+  "channel": "Google for Developers",
+  "published": "2026-10-29T01:00:36+00:00",
+  "ko": "Gemini Live을 활용한 자율 주행 식물 로봇 만들기"
+ },
+ {
+  "id": "ID6vEy94j7c",
+  "title": "Building real-time vision & edge navigation with Gemini Live",
+  "channel": "Google for Developers",
+  "published": "2026-10-28T21:00:32+00:00",
+  "ko": "Gemini Live로 실시간 비전 및 엣지 내비게이션 구축하기"
+ },
+ {
+  "id": "sFfPkUJd_Jk",
+  "title": "Genie 4: A new generation of world simulation",
+  "channel": "Google DeepMind",
+  "published": "2026-10-27T16:00:41+00:00",
+  "ko": "Genie 4: 차세대 월드 시뮬레이션"
+ },
+ {
+  "id": "LVEfFyijQ2c",
+  "title": "Applying Gemini 4 for large-scale codebase maintenance in Chromium",
+  "channel": "Google DeepMind",
+  "published": "2026-10-13T16:38:17+00:00",
+  "ko": "Chromium의 대규모 코드베이스 유지보수에 Gemini 4 적용하기"
+ },
+ {
+  "id": "ftkic7Tdpcg",
+  "title": "Using Gemini 4 Argon to protect against Cyber attackers",
+  "channel": "Google DeepMind",
+  "published": "2026-10-13T16:38:14+00:00",
+  "ko": "Gemini 4 Argon을 이용한 사이버 공격자 방어"
+ },
+ {
+  "id": "9PICEmtfpWU",
+  "title": "Teaching a humanoid robot to play cornhole with Gemini 4 Argon",
+  "channel": "Google DeepMind",
+  "published": "2026-10-13T15:58:20+00:00",
+  "ko": "Gemini 4 Argon으로 휴머노이드 로봇에게 콘홀 게임 가르치기"
+ },
+ {
+  "id": "9jQA7IgPhBE",
+  "title": "Untangling 500-page chemistry patents with Gemini 4",
+  "channel": "Google DeepMind",
+  "published": "2026-10-13T15:58:17+00:00",
+  "ko": "Gemini 4로 500페이지 분량의 화학 특허 분석하기"
  }
 ]
