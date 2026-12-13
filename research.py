@@ -129,6 +129,9 @@ def update(root, fetcher, translator=None, now=None, pause=time.sleep, explainer
     for group in config["groups"]:
         mine = [dict(r) for r in found.values() if r["group"] == group["id"] and r["published"] >= since]
         rows += sorted(mine, key=lambda r: (r["published"], r["url"]), reverse=True)[: config["per_group"]]
+        # 릴스에 소개한 글은 오래돼도 남긴다(프로필 링크로 온 사람이 찾을 수 있게)
+        kept = {r["url"] for r in rows}
+        rows += [dict(r) for r in found.values() if r["group"] == group["id"] and r["url"] in (config.get("featured") or []) and r["url"] not in kept]
     for row in rows:
         row["ko"] = done.get((row["url"], row["title"]), "")
         row["note"] = noted.get((row["url"], row["title"]), "")

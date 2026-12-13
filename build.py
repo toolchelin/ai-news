@@ -125,6 +125,12 @@ def by_day(items, digests=None):
     ]
 
 
+def featured_research(root, groups):
+    """research.yaml 의 featured(릴스에 소개한 글)를 적은 순서대로."""
+    rows = {row["url"]: row for group in groups for row in group["rows"]}
+    return [rows[url] for url in load_yaml(root / "research.yaml").get("featured") or [] if url in rows]
+
+
 def research_groups(root, hidden=()):
     """분야(research.yaml 순서)별 연구 글. 글이 없는 분야는 뺀다."""
     from research import load_research
@@ -284,7 +290,7 @@ def build(root, output, drafts=False, now=None):
         (output / "picks.html").unlink(missing_ok=True)
     if research:
         names = [group["name"] for group in research]
-        page = environment.get_template("research.html").render(**{**shared, "fields": names}, picks=picks, groups=research)
+        page = environment.get_template("research.html").render(**{**shared, "fields": names}, picks=picks, groups=research, featured=featured_research(root, research))
         (output / "research.html").write_text(page, encoding="utf-8")
     else:
         (output / "research.html").unlink(missing_ok=True)

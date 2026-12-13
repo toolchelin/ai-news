@@ -59,3 +59,13 @@ def test_notes_are_written_once_and_abstracts_are_not_stored(tmp_path):
     rows = research.load_research(tmp_path)
     assert rows[0]["note"] == "쉬운 요약" and "abstract" not in rows[0]
     assert len(asked) == 1
+
+
+def test_featured_paper_stays_after_it_falls_off_the_list(tmp_path):
+    setup(tmp_path)
+    run(tmp_path, lambda url: atom(1))
+    path = tmp_path / "research.yaml"
+    path.write_text(path.read_text(encoding="utf-8") + "featured: ['https://arxiv.org/abs/1']\n", encoding="utf-8")
+    rows = run(tmp_path, lambda url: atom(2, 3, day="2026-12-12"))
+    assert [r["url"][-1] for r in rows if r["group"] == "a"] == ["3", "2", "1"]
+    assert [r["url"][-1] for r in build.featured_research(tmp_path, build.research_groups(tmp_path))] == ["1"]

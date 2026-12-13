@@ -8,7 +8,7 @@
 {% include "_share.html" %}
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 {% include "_style.html" %}
-<style>.note-text { margin:6px 0; font-size:.92rem; line-height:1.65; } .note-text b { color:var(--pop); }</style>
+<style>.note-text { margin:6px 0; font-size:.92rem; line-height:1.65; } .note-text b { color:var(--pop); } .filtering .pinned { display:none; }</style>
 </head>
 <body>
 <header>
@@ -19,6 +19,23 @@
 <main>
   <h2>AI 연구</h2>
   <p class="muted note">arXiv에 새로 올라온 논문과 MIT 뉴스의 AI 연구 소식이에요. arXiv 논문은 <b>동료 검토를 거치지 않았을 수 있어요.</b> 제목 번역과 <b>AI 요약</b>(논문 초록을 바탕으로 자동 작성)은 틀릴 수 있으니 원문을 확인해 주세요.</p>
+  {% if featured %}
+  <div class="pinned">
+  <h3 class="day">📌 릴스에서 소개한 연구</h3>
+  <ul>
+    {% for row in featured %}
+    <li><a href="{{ row.url }}" rel="noopener">
+      <time datetime="{{ row.published }}">{{ row.short }}</time>
+      <div>
+      <p class="headline"{% if not row.ko %} lang="en"{% endif %}>{{ row.ko or row.title }}</p>
+      {% if row.note %}<p class="note-text"><b>AI 요약</b> {{ row.note }}</p>{% endif %}
+      <p class="muted">{{ row.source }} · 원문 보기</p>
+      </div>
+    </a></li>
+    {% endfor %}
+  </ul>
+  </div>
+  {% endif %}
   {% include "_filter.html" %}
   <div class="dates" role="group" aria-label="분야 선택">
     {% for group in groups %}<a class="date-chip" href="#d-{{ group.id }}"><b>{{ group.name }}</b></a>{% endfor %}
