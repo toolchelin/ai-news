@@ -108,6 +108,105 @@
   "note": "방대한 글 속에서 AI가 찾아낸 답변이 어떤 근거로 나온 것인지 일반 사용자가 이해하기 어려웠어요. 복잡한 자료 속에서 답변의 근거를 쉽게 찾아볼 수 있는 대화형 도구를 만들었다고 해요."
  },
  {
+  "url": "https://arxiv.org/abs/2612.19038",
+  "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:59:59+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.19037",
+  "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:59:57+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.19034",
+  "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:59:41+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.19012",
+  "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:55:07+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.19001",
+  "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:50:37+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18990",
+  "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:46:21+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18988",
+  "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:43:33+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18985",
+  "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:42:05+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18943",
+  "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:09:33+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18933",
+  "title": "There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T18:05:22+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18922",
+  "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-11T17:58:26+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
   "url": "https://arxiv.org/abs/2612.18513",
   "title": "Stroke-JEPA: Sketching the World One Stroke at a Time",
   "group": "vision",
@@ -117,103 +216,58 @@
   "note": "사람이 그림을 그릴 때 순서대로 그려나가는 과정을 AI가 이해하기 어려웠어요. 사람이 그린 순서대로 그림을 학습하는 모델을 만들었더니 완성되지 않은 그림도 더 잘 알아볼 수 있었다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.18510",
-  "title": "SketchSmith: Seeing What Should Be There, Not Just What Is Drawn",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.19031",
+  "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T13:41:26+00:00",
-  "ko": "스케치스미스: 그려진 것만이 아니라 그려져야 할 것 보기",
-  "note": "사람이 그림을 그릴 때 컵의 손잡이처럼 빠진 부분을 AI가 스스로 찾아내지 못하는 문제가 있었어요. 빠진 부분을 찾아서 어디가 비었는지 정확히 짚어내는 새로운 인공지능을 만들었다고 해요."
+  "published": "2026-12-11T18:59:07+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18500",
-  "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.19026",
+  "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T13:36:22+00:00",
-  "ko": "EO-DINO: 지구 관측을 위한 레이블 없는 자기 증류",
-  "note": "위성 사진이나 지도처럼 다양한 형태의 지구 관측 자료를 사람의 설명 없이 AI가 학습하기 어려웠어요. 여러 형태의 사진을 함께 배우는 하나의 프로그램을 만들어 여러 과제에서 뛰어난 성능을 보였다고 해요."
+  "published": "2026-12-11T18:58:44+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18497",
-  "title": "An Approach and Evaluation of Visual Counterfactual Explanations Using Semantic Parts Metadata",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.19022",
+  "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T13:33:28+00:00",
-  "ko": "시맨틱 부품 메타데이터를 사용한 시각적 반사실적 설명의 접근 방식 및 평가",
-  "note": "AI의 판단 이유를 설명하려고 사진을 바꿀 때 수정된 부분들이 서로 자연스럽게 어울리지 않는 문제가 있었어요. 신체 부위의 위치 정보를 활용해 사진을 수정해 보았으나 사람들이 느끼기에는 오히려 부자연스러울 수 있다고 해요."
+  "published": "2026-12-11T18:57:36+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18495",
-  "title": "Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.19017",
+  "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T13:30:26+00:00",
-  "ko": "연결을 끊지 말고 리디렉션하라: 다중 인스턴스 이미지 편집을 위한 회전 기반 잔차 조향",
-  "note": "여러 가지 수정 명령을 한 번에 처리할 때 이미지들이 서로 방해하여 어색해지는 문제가 있었어요. 수정하는 과정에서 이미지들이 겹치지 않도록 방향을 조절하는 방법을 통해 더 자연스러운 편집이 가능해졌다고 해요."
+  "published": "2026-12-11T18:56:07+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18487",
-  "title": "From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.18958",
+  "title": "Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T13:26:13+00:00",
-  "ko": "토큰에서 물리적 증거로: 효율적인 3D-VLM을 위한 쿼리 인식 시각적 압축",
-  "note": "여러 각도에서 찍은 3차원 입체 영상을 AI가 처리할 때 정보가 너무 많아 계산이 느려지는 문제가 있었어요. 중요한 부분만 골라내어 정보를 압축하는 방법을 통해 적은 데이터로도 원래 성능을 거의 유지했다고 해요."
+  "published": "2026-12-11T18:22:33+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18471",
-  "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.18956",
+  "title": "Containing Rogue AI Swarms with Defender Agents",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T13:11:15+00:00",
-  "ko": "히스토짐: 관찰 예산 하에서 병리학자에 대항하는 전슬라이드 내비게이션 에이전트 벤치마킹",
-  "note": "의사가 현미경 사진에서 암 조직을 찾는 과정과 AI가 사진을 살펴보는 방식을 비교하기 어려웠어요. AI가 사진을 확대하고 이동하는 과정을 의사의 방식과 비교해 보니 작은 병변을 찾는 데는 한계가 있었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18467",
-  "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-11T13:06:43+00:00",
-  "ko": "마이오플레임: 통계적 3D 얼굴 모델을 위한 역물리학 근육 활성화",
-  "note": "사람의 얼굴 움직임을 3차원으로 보여줄 때 겉모습만 바뀔 뿐 실제로 어떤 근육이 움직여서 그런 표정이 되었는지 알기 어려웠어요. 얼굴 겉모습과 실제 근육의 움직임을 함께 보여주는 새로운 도구를 만들었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18461",
-  "title": "TBDM: Temporal Boundary Distillation Module for Surgical Gesture Segmentation",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-11T13:01:50+00:00",
-  "ko": "TBDM: 수술 제스처 분할을 위한 시간적 경계 증류 모듈",
-  "note": "수술 영상에서 동작이 바뀔 때 경계선 찾기가 어려워서 수술 동작을 더 정확하게 나누는 방법을 고민했어요. 연구진은 훈련할 때만 쓰는 특별한 길잡이 기술을 더해 수술 동작 나누기 성능을 높였다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18458",
-  "title": "AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-11T12:57:50+00:00",
-  "ko": "앵커월드: 최적 수송을 통한 공간 제어 가능한 3D 월드 생성",
-  "note": "짧은 설명이나 공간 배치를 바탕으로 3차원 가상 세계를 자연스럽게 만들기가 쉽지 않아요. 연구진은 서로 다른 설명 사이의 연결 고리를 찾아 3차원 세상을 매끄럽게 그리는 방법을 제안했어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18449",
-  "title": "Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-11T12:49:03+00:00",
-  "ko": "빠른 추론, 더 나은 일반화: 월드 액션 모델을 위한 영역 인식 감독",
-  "note": "로봇을 빠르게 움직이게 하는 기술은 복잡한 환경에서 일반적인 대처 능력이 떨어진다는 문제가 있었어요. 연구진은 학습할 때 특정 구역의 중요도에 따라 손실을 조절하는 방식으로 여러 테스트에서 성공률을 높였다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18434",
-  "title": "Surface-Anchored Correspondence Injection for Video Reshooting",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-11T12:41:39+00:00",
-  "ko": "비디오 재촬영을 위한 표면 고정 대응 주입",
-  "note": "기존 영상의 카메라 움직임을 바꾸면서 원래 내용을 유지하는 일이 까다로웠어요. 연구진은 영상 속 표면에 기준을 세워 공간과 시간 정보를 직접 넣어주는 방식으로 화질과 일관성을 지켰다고 해요."
+  "published": "2026-12-11T18:21:47+00:00",
+  "ko": "",
+  "note": ""
  },
  {
   "url": "https://arxiv.org/abs/2612.18514",
@@ -268,60 +322,6 @@
   "published": "2026-12-11T12:49:53+00:00",
   "ko": "리치빌리티벤치: 제어된 메서드 도달 가능성 작업에 대한 LLM 진단",
   "note": "컴퓨터 프로그램 안에서 함수가 서로 연결되어 실행되는지 인공지능이 잘 맞히는지 확인할 도구가 부족했어요. 연구진은 다양한 구조의 프로그램을 담은 시험대를 만들어 살펴보니 인공지능이 조건이 복잡해질수록 문제를 푸는 데 어려움을 겪었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18432",
-  "title": "LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-11T12:39:47+00:00",
-  "ko": "레저SVG: 광범위한 커버리지 SVG 생성 및 상태 유지 편집을 위한 요구사항 원장 평가",
-  "note": "디자인을 수정할 때 이전 요구사항을 깨뜨리지 않고 새로운 지시를 반영하기가 어려워요. 연구진은 모든 요구사항을 만족해야만 통과하는 새로운 시험대를 만들었고, 성능 좋은 모델들도 여러 단계를 거치며 실수를 많이 했다고 밝혔어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18425",
-  "title": "An Epistemic First-Order Modal Logic for Actual Causality",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-11T12:32:41+00:00",
-  "ko": "실제 인과관계를 위한 인식론적 1계 모달 논리",
-  "note": "인공지능이 이야기나 가정 상황 속에서 원인과 결과를 따져보게 만들기는 복잡하고 어려웠어요. 연구진은 복잡한 수학적 방식 대신 더 단순한 논리 체계를 도입해 인공지능이 유해한 결과를 미리 예측하고 막도록 도왔다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18423",
-  "title": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-11T12:30:14+00:00",
-  "ko": "진보의 환상: 단 한 비트의 피드백이 고정된 벤치마크에 과적합하는 방식",
-  "note": "고정된 시험대에서 반복해서 모델을 고르면 실제 실력보다 점수가 과장되는 문제가 생겨요. 연구진은 매번 새로운 검증 데이터를 쓰면 점수 부풀리기를 줄이고 실제 성능을 더 정확히 파악할 수 있다고 밝혔어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.18421",
-  "title": "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-11T12:28:13+00:00",
-  "ko": "아르케오레스토어: 텍스트 유도 비디오 생성을 통한 3D 고고학적 복원",
-  "note": "손상된 유적 문화재를 원래 모습으로 되돌릴 때 질감과 입체 모양을 모두 살리기 어려웠어요. 연구진은 영상 복구 기술을 활용해 원래 형태를 해치지 않으면서 빈곳을 자연스럽게 메우는 방식을 선보였어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.17347",
-  "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-10T18:59:59+00:00",
-  "ko": "MI-MMSearch: 멀티모달 에이전트 검색을 위한 다중 이미지 비전 중심 벤치마크",
-  "note": "여러 이미지와 자료를 함께 살펴봐야 하는 복잡한 검색에서, 현재 검색 도우미들이 이미지 간의 관계를 제대로 파악하지 못하는 문제가 있어요. 연구자들은 여러 이미지에 걸친 시각적 증거를 종합해 추론하는 새로운 평가 방법을 만들고 성능 저하 원인을 분석했다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.17336",
-  "title": "Agentic Video Motion Editing with Point Tracks",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-10T18:59:33+00:00",
-  "ko": "포인트 트랙을 활용한 에이전트 기반 비디오 모션 편집",
-  "note": "영상 속 물체의 여러 지점이 어떻게 움직이는지 추적하고, 그 경로를 코드로 바꿔 지시한 동작을 반영하는 방법을 개발했어요. 실험에서는 기존 도구보다 원하는 동작을 더 잘 반영하면서 나머지 장면도 더 잘 유지했어요."
  },
  {
   "url": "https://arxiv.org/abs/2612.17284",
@@ -441,6 +441,87 @@
   "note": ""
  },
  {
+  "url": "https://arxiv.org/abs/2612.19032",
+  "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T18:59:17+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18940",
+  "title": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T18:08:29+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18926",
+  "title": "Simulation and Planning of Soft Growing Robots with Movable Objects",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T18:00:49+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18894",
+  "title": "Autonomous Blood Suction in Robot-Assisted Minimally Invasive Surgery via a Continuum Robot",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T17:37:04+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18819",
+  "title": "DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T16:57:15+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18815",
+  "title": "Reinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T16:50:39+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18814",
+  "title": "When Does a Learned Residual Help a Physics-Based EKF? A Leak-Free Study on NCLT",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T16:49:06+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18798",
+  "title": "SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T16:35:06+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18778",
+  "title": "Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-11T16:23:29+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
   "url": "https://arxiv.org/abs/2612.18506",
   "title": "Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations",
   "group": "robot",
@@ -465,87 +546,6 @@
   "source": "arXiv",
   "published": "2026-12-11T12:16:55+00:00",
   "ko": "구조화된 자연어를 이용한 학습된 표현 공간에서의 메커니즘 연산: 문맥 유도 연산 및 설계 의도 주입에 관한 예비 연구",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18403",
-  "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T12:06:19+00:00",
-  "ko": "월드메모리: 월드 액션 모델에서 회상과 예측의 통합",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18396",
-  "title": "$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T12:01:04+00:00",
-  "ko": "$΃$-0: 모든 시연으로부터 휴머노이드 정교한 전신 조작 학습",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18391",
-  "title": "Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T11:54:11+00:00",
-  "ko": "Sound2Place: 접촉 오디오 보상을 통한 부드럽고 안정적인 로봇 배치 학습",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18388",
-  "title": "MANTA: A Rideable Mobile Manipulator Equipped with a Hyper-Redundant Tail Shared for Manipulation, Transport, and Mobility Assistance",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T11:52:47+00:00",
-  "ko": "MANTA: 조작, 운송 및 이동 지원을 공유하는 초중복 꼬리가 장착된 탑승형 모바일 매니퓰레이터",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18383",
-  "title": "Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T11:47:16+00:00",
-  "ko": "잔여 속도 조향: 시연을 넘어선 동결된 흐름 VLA 적응",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18377",
-  "title": "Experimental Validation of a Hybrid Geometric Computed Torque Controller for a Quadrotor with an Attached 2-DOF Robot Manipulator",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T11:41:28+00:00",
-  "ko": "2자유도 로봇 매니퓰레이터가 부착된 쿼드로터를 위한 하이브리드 기하학적 계산 토크 제어기의 실험적 검증",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18343",
-  "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T11:06:38+00:00",
-  "ko": "RISC-3D: 실제 캡처에서 상호작용 가능한 3D 장면 재구성",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18313",
-  "title": "Data-Driven Optimisation-Based Point-to-Point Iterative Learning Control with Faster Convergence",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T10:44:51+00:00",
-  "ko": "더 빠른 수렴을 위한 데이터 기반 최적화 기반 점대점 반복 학습 제어",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.18284",
-  "title": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-11T10:26:16+00:00",
-  "ko": "TERN: 에이전트 내비게이션을 위한 학습이 필요 없고 상호작용이 효율적인 추론 및 실행",
   "note": ""
  },
  {
