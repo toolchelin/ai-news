@@ -4,6 +4,7 @@ days: 14        # 이보다 오래된 글은 지운다
 per_group: 12   # 분야마다 남기는 최신 글 수
 # 인스타 릴스에 소개한 연구. 연구 페이지 맨 위에 고정하고 목록에서 지우지 않는다(새 것을 위에)
 featured:
+  - https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207   # 하사비스: AI가 다 풀면 과학자는 뭘 할까
   - https://arxiv.org/abs/2612.17284   # 영상이 거꾸로인지 맞히기
 groups:
   - {id: lang, name: "언어·대화 AI", arxiv: cs.CL}
