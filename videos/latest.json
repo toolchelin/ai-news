@@ -1,5 +1,23 @@
 [
  {
+  "id": "drOg1MMECHI",
+  "title": "Extended Interview: Anthropic CEO Dario Amodei",
+  "channel": "60 Minutes",
+  "published": "2026-12-14T00:35:49+00:00",
+  "ko": "심층 인터뷰: 앤스로픽 CEO 다리오 아모데이",
+  "speaker": "다리오 아모데이",
+  "musk": false
+ },
+ {
+  "id": "S3NO9K2mSmU",
+  "title": "Dario Amodei: The 60 Minutes Interview",
+  "channel": "60 Minutes",
+  "published": "2026-12-14T00:21:09+00:00",
+  "ko": "다리오 아모데이: 60 미니츠 인터뷰",
+  "speaker": "다리오 아모데이",
+  "musk": false
+ },
+ {
   "id": "K4ldC-JtGYQ",
   "title": "Dario Amodei on staying ahead of China in AI race",
   "channel": "60 Minutes",
