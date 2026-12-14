@@ -126,9 +126,18 @@ def by_day(items, digests=None):
 
 
 def featured_research(root, groups):
-    """research.yaml 의 featured(릴스에 소개한 글)를 적은 순서대로."""
+    """research.yaml 의 featured(릴스에 소개한 글)를 적은 순서대로. reel_titles 가 있으면 릴스에서 쓴 제목을 붙인다."""
+    config = load_yaml(root / "research.yaml")
     rows = {row["url"]: row for group in groups for row in group["rows"]}
-    return [rows[url] for url in load_yaml(root / "research.yaml").get("featured") or [] if url in rows]
+    titles = config.get("reel_titles")
+    titles = titles if isinstance(titles, dict) else {}
+    return [{**rows[url], "reel_title": titles.get(url, "")} for url in config.get("featured") or [] if url in rows]
+
+
+def instagram_id(site):
+    """주소에 그대로 들어가므로 인스타 아이디에 쓰는 글자만 받는다."""
+    name = str(site.get("instagram") or "")
+    return name if re.fullmatch(r"[A-Za-z0-9._]{1,30}", name) and name.strip(".") else ""
 
 
 def research_groups(root, hidden=()):
@@ -245,6 +254,7 @@ def build(root, output, drafts=False, now=None):
     shared = {
         "site": site,
         "counter": counter_code(site),
+        "instagram": instagram_id(site),
         "board": board_settings(site),
         "months": list(labels.items()),
         "collected": f"{day_label(collected)} {collected:%H:%M}",
@@ -295,8 +305,10 @@ def build(root, output, drafts=False, now=None):
     else:
         (output / "research.html").unlink(missing_ok=True)
     target = output / "index.html"
+    # 프로필 링크로 들어오면 늘 첫 화면이므로, 릴스에서 본 이야기를 여기에 둔다
+    reels = featured_research(root, research)[:3] if research else []
     target.write_text(
-        template.render(**shared, month=None, picks=picks, days=by_day(recent, digests)), encoding="utf-8"
+        template.render(**shared, month=None, picks=picks, days=by_day(recent, digests), reels=reels), encoding="utf-8"
     )
     return target
 

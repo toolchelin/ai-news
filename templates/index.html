@@ -19,6 +19,22 @@
 </header>
 {% set page = "month" if month else "news" %}{% include "_menu.html" %}
 <main>
+  {% if reels %}
+  <section class="reels" aria-labelledby="reels">
+    <h2 id="reels">📌 릴스에서 본 이야기</h2>
+    <div class="cards">
+    {% for row in reels %}
+    <article class="pick">
+      <a href="{{ row.url }}" rel="noopener"><h3>{{ row.reel_title or row.ko or row.title }}</h3></a>
+      {% if row.note %}<p class="summary"><b>AI 요약</b> {{ row.note }}</p>{% endif %}
+      <a class="source-link" href="{{ row.url }}" rel="noopener">{{ row.source }} 원문 보기 →</a>
+    </article>
+    {% endfor %}
+    </div>
+    <p class="muted note">AI 요약은 틀릴 수 있으니 원문을 확인해 주세요.</p>
+    {% if instagram %}<a class="follow" href="https://www.instagram.com/{{ instagram }}/" rel="noopener">인스타에서 팔로우하기 @{{ instagram }}</a>{% endif %}
+  </section>
+  {% endif %}
   <section aria-labelledby="latest">
     <h2 id="latest">{% if month %}{{ month_label }} AI 뉴스{% else %}날짜별 AI 뉴스{% endif %}</h2>
     {% if days %}
@@ -85,6 +101,7 @@
   <p>제목을 누르면 영문 원문으로 이동합니다. 한국어 제목은 기계 번역이라 틀릴 수 있어 원제를 함께 보여드려요.</p>
   <p>기사의 저작권은 각 출처에 있습니다. 요약은 원문과 다를 수 있으니 원문을 확인해 주세요.</p>
   {% if site.contact %}<p>정정·삭제 요청: {{ site.contact }}</p>{% endif %}
+  {% if instagram %}<p><a class="follow" href="https://www.instagram.com/{{ instagram }}/" rel="noopener">인스타에서 팔로우하기 @{{ instagram }}</a></p>{% endif %}
 </footer>
 {% include "_dates.html" %}
 {% include "_count.html" %}

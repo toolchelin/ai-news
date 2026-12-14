@@ -6,6 +6,10 @@ per_group: 12   # 분야마다 남기는 최신 글 수
 featured:
   - https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207   # 하사비스: AI가 다 풀면 과학자는 뭘 할까
   - https://arxiv.org/abs/2612.17284   # 영상이 거꾸로인지 맞히기
+# 첫 화면 "릴스에서 본 이야기"에 쓰는 제목(릴스의 첫 질문). 없으면 원래 제목을 쓴다.
+reel_titles:
+  https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207: "AI가 다 풀면, 과학자란 무슨 의미일까?"
+  https://arxiv.org/abs/2612.17284: "이 영상, 거꾸로 튼 걸까요?"
 groups:
   - {id: lang, name: "언어·대화 AI", arxiv: cs.CL}
   - {id: vision, name: "이미지·영상 AI", arxiv: cs.CV}

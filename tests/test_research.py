@@ -69,3 +69,14 @@ def test_featured_paper_stays_after_it_falls_off_the_list(tmp_path):
     rows = run(tmp_path, lambda url: atom(2, 3, day="2026-12-12"))
     assert [r["url"][-1] for r in rows if r["group"] == "a"] == ["3", "2", "1"]
     assert [r["url"][-1] for r in build.featured_research(tmp_path, build.research_groups(tmp_path))] == ["1"]
+
+
+def test_reel_title_is_used_for_featured_items_and_instagram_id_is_checked(tmp_path):
+    setup(tmp_path)
+    run(tmp_path, lambda url: atom(1))
+    path = tmp_path / "research.yaml"
+    path.write_text(path.read_text(encoding="utf-8") + "featured: ['https://arxiv.org/abs/1']\nreel_titles: {'https://arxiv.org/abs/1': '릴스 제목'}\n", encoding="utf-8")
+    assert build.featured_research(tmp_path, build.research_groups(tmp_path))[0]["reel_title"] == "릴스 제목"
+    assert build.instagram_id({"instagram": "toolchelin.kr"}) == "toolchelin.kr"
+    for bad in ("", None, "a/b", 'x"><script>'):
+        assert build.instagram_id({"instagram": bad}) == ""
