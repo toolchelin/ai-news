@@ -549,6 +549,15 @@
   "note": ""
  },
  {
+  "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+  "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-14T18:00:00+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
   "group": "campus",
@@ -645,15 +654,6 @@
   "source": "MIT News",
   "published": "2026-12-03T21:35:00+00:00",
   "ko": "엔터프라이즈 AI로 미래를 보다",
-  "note": ""
- },
- {
-  "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-  "title": "Children, AI, and chatbots",
-  "group": "campus",
-  "source": "MIT News",
-  "published": "2026-12-01T22:00:00+00:00",
-  "ko": "어린이, AI, 그리고 챗봇",
   "note": ""
  }
 ]

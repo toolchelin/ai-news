@@ -1,5 +1,68 @@
 [
  {
+  "id": "8olBU_vS62c",
+  "title": "Everything You Need to Know About the New Gemini Agent",
+  "channel": "Google Gemini",
+  "published": "2026-12-14T20:03:30+00:00",
+  "ko": "새로운 Gemini 에이전트에 대해 알아야 할 모든 것",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "PTuBIC_1tmc",
+  "title": "Meet Skydive in ChatGPT",
+  "channel": "OpenAI",
+  "published": "2026-12-14T19:52:50+00:00",
+  "ko": "ChatGPT의 Skydive 만나보기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "suIHOhNhgao",
+  "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+  "channel": "OpenAI",
+  "published": "2026-12-14T19:31:56+00:00",
+  "ko": "ChatGPT의 Skydive 소개: 생각의 속도로 컴퓨터 사용하기",
+  "speaker": "샘 올트먼",
+  "musk": false
+ },
+ {
+  "id": "-TdPrW_yVek",
+  "title": "🎹 Turning everyday sounds into music with Gemini 4",
+  "channel": "Google for Developers",
+  "published": "2026-12-14T17:00:35+00:00",
+  "ko": "🎹 Gemini 4로 일상적인 소리를 음악으로 바꾸기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "fPqqs1Nvhec",
+  "title": "Spinning up something new… 👀",
+  "channel": "Google Gemini",
+  "published": "2026-12-14T17:00:24+00:00",
+  "ko": "새로운 무언가를 준비 중입니다… 👀",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "Z7DGtitGhp4",
+  "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+  "channel": "OpenAI",
+  "published": "2026-12-14T16:04:39+00:00",
+  "ko": "모질라가 Firefox의 보안을 강화하기 위해 GPT‑6 Cyber를 사용하는 방법",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "dl9dNV0OlAs",
+  "title": "LVMH and OpenAI | Bringing AI to every Maison",
+  "channel": "OpenAI",
+  "published": "2026-12-14T16:01:46+00:00",
+  "ko": "LVMH와 OpenAI | 모든 메종에 AI 도입하기",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "GWWPuoH10RE",
   "title": "Dario Amodei says humans one day handing control over to AI “doesn’t make sense”",
   "channel": "60 Minutes",
