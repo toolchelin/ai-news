@@ -198,5 +198,17 @@
  "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": {
   "ko": "퍼플렉시티, 엔비디아가 참여한 가운데 350억 달러 가치로 투자 유치",
   "title": "Perplexity raises at $35B valuation with participation from Nvidia"
+ },
+ "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/": {
+  "ko": "클로드, 이제 iOS와 안드로이드에서 위젯 생성 기능 지원",
+  "title": "Claude now lets you create widgets on iOS and Android"
+ },
+ "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/": {
+  "ko": "뉴럴왓, 신규 발전소 없이 추론 용량을 두 배로 늘릴 수 있다고 주장 — 그 방법은 다음과 같음",
+  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how"
+ },
+ "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": {
+  "ko": "영국 CMA, 인스틱트 차단 이후 왓츠앱에 다른 AI 에이전트 허용 명령",
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
  }
 }
