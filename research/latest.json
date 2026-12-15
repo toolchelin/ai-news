@@ -1,109 +1,208 @@
 [
  {
-  "url": "https://arxiv.org/abs/2612.21581",
-  "title": "Circuit: Counterfactual Influence Routing for Budgeted Language-Model Reasoning",
+  "url": "https://arxiv.org/abs/2612.22959",
+  "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T06:32:19+00:00",
+  "published": "2026-12-14T18:59:36+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21574",
-  "title": "Same Text, More Tokens: A Controlled Test of the Token Tax on Bangla",
+  "url": "https://arxiv.org/abs/2612.22952",
+  "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T06:29:59+00:00",
+  "published": "2026-12-14T18:59:13+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21571",
-  "title": "SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models",
+  "url": "https://arxiv.org/abs/2612.22939",
+  "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T06:27:36+00:00",
+  "published": "2026-12-14T18:57:58+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21569",
-  "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
+  "url": "https://arxiv.org/abs/2612.22933",
+  "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T06:26:58+00:00",
+  "published": "2026-12-14T18:57:06+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21564",
-  "title": "LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs",
+  "url": "https://arxiv.org/abs/2612.22901",
+  "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T06:20:51+00:00",
+  "published": "2026-12-14T18:47:20+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21552",
-  "title": "When Does Intrinsic Identity Bias Become Output-Level Bias? Tracing and Detecting Bias Propagation in Large Language Models",
+  "url": "https://arxiv.org/abs/2612.22881",
+  "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T06:08:25+00:00",
+  "published": "2026-12-14T18:40:46+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21522",
-  "title": "The Cost of Selective Reporting under Limited Verification",
+  "url": "https://arxiv.org/abs/2612.22802",
+  "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T05:36:34+00:00",
+  "published": "2026-12-14T17:55:25+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21516",
-  "title": "When Is It Worth Asking the Large Model? Value-of-Information Routing for LLM Cascades",
+  "url": "https://arxiv.org/abs/2612.22800",
+  "title": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T05:27:01+00:00",
+  "published": "2026-12-14T17:52:54+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21511",
-  "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+  "url": "https://arxiv.org/abs/2612.22794",
+  "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T05:22:05+00:00",
+  "published": "2026-12-14T17:51:40+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21495",
-  "title": "Training Health Agents for Proactive User Understanding",
+  "url": "https://arxiv.org/abs/2612.22789",
+  "title": "When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T05:00:13+00:00",
+  "published": "2026-12-14T17:50:29+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21492",
-  "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
+  "url": "https://arxiv.org/abs/2612.22788",
+  "title": "Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T04:54:33+00:00",
+  "published": "2026-12-14T17:50:27+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.21489",
-  "title": "Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding",
+  "url": "https://arxiv.org/abs/2612.22787",
+  "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-14T04:53:51+00:00",
+  "published": "2026-12-14T17:50:21+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22951",
+  "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:59:05+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22942",
+  "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:58:06+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22925",
+  "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:55:41+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22924",
+  "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:55:40+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22915",
+  "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:52:31+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22913",
+  "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:52:09+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22905",
+  "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:49:33+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22894",
+  "title": "SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:46:05+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22892",
+  "title": "AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:45:03+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22840",
+  "title": "Reins: Agentic Autonomous Driving",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:15:58+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22831",
+  "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-14T18:10:32+00:00",
   "ko": "",
   "note": ""
  },
@@ -117,101 +216,47 @@
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22782",
-  "title": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.22935",
+  "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-14T17:47:32+00:00",
+  "published": "2026-12-14T18:57:31+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22772",
-  "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.22921",
+  "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-14T17:42:28+00:00",
+  "published": "2026-12-14T18:54:06+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22765",
-  "title": "Procedural VFX Generation with AI Agents",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.22914",
+  "title": "Automated discovery of quantum-enhanced telescopes",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-14T17:39:20+00:00",
+  "published": "2026-12-14T18:52:28+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22760",
-  "title": "RelScan: Open-Vocabulary Object Relations for 3D Scans with Query-Time Semantic Cracking",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.22897",
+  "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-14T17:34:13+00:00",
+  "published": "2026-12-14T18:46:28+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22751",
-  "title": "NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.22864",
+  "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+  "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-14T17:31:01+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22746",
-  "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-14T17:29:26+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22742",
-  "title": "HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-14T17:26:52+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22727",
-  "title": "YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-14T17:20:04+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22726",
-  "title": "Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-14T17:20:02+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22723",
-  "title": "On Persistent Socioeconomic Priors in Text-to-Image Models",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-14T17:19:11+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22691",
-  "title": "FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-14T17:00:31+00:00",
+  "published": "2026-12-14T18:31:53+00:00",
   "ko": "",
   "note": ""
  },
@@ -279,51 +324,6 @@
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22140",
-  "title": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-14T12:38:21+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22133",
-  "title": "FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-14T12:35:23+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22117",
-  "title": "Language Models Reject Claims Made in Their Own Explanations",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-14T12:24:32+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22073",
-  "title": "AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-14T12:00:43+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22059",
-  "title": "A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-14T11:52:35+00:00",
-  "ko": "",
-  "note": ""
- },
- {
   "url": "https://arxiv.org/abs/2612.17284",
   "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
   "group": "agent",
@@ -331,6 +331,96 @@
   "published": "2026-12-10T18:46:25+00:00",
   "ko": "비디오 및 세계 모델은 시간의 화살표를 이해해야 하지만, 대신 압축 아티팩트로 은밀하게 속일 수 있는가?",
   "note": "AI가 영상의 정방향과 역방향을 구분할 때, 영상 압축이 남긴 흔적만으로도 정답을 맞힐 수 있었어요. 연구자들은 그 흔적을 이용할 수 없도록 한 평가 방법을 제안했어요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22962",
+  "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:59:51+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22960",
+  "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:59:41+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22953",
+  "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:59:16+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22929",
+  "title": "The minimax regret of convex bandits on an interval",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:56:14+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22920",
+  "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:54:04+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22916",
+  "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:52:48+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22912",
+  "title": "Unified Weakly Modular Function Guarantees",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:51:28+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22908",
+  "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:50:45+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22896",
+  "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:46:24+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22822",
+  "title": "Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T18:06:01+00:00",
+  "ko": "",
+  "note": ""
  },
  {
   "url": "https://arxiv.org/abs/2612.22223",
@@ -351,94 +441,58 @@
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22185",
-  "title": "Kirchhoff-inspired Graph Neural Network for Building Energy Modeling",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.22954",
+  "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-14T13:03:53+00:00",
+  "published": "2026-12-14T18:59:19+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22179",
-  "title": "Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.22941",
+  "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-14T13:00:03+00:00",
+  "published": "2026-12-14T18:58:03+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22138",
-  "title": "Enhancement of Physical Models with Rashomon-Set-Controlled Deep Learning for Robust Inference and Extrapolation",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.22936",
+  "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-14T12:37:15+00:00",
+  "published": "2026-12-14T18:57:45+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22130",
-  "title": "Probing the DistPFN methods for mitigating label shift",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.22931",
+  "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-14T12:32:26+00:00",
+  "published": "2026-12-14T18:57:03+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22116",
-  "title": "Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.22832",
+  "title": "Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-14T12:24:29+00:00",
+  "published": "2026-12-14T18:10:43+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.22098",
-  "title": "Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.22791",
+  "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-14T12:13:12+00:00",
+  "published": "2026-12-14T17:51:16+00:00",
   "ko": "",
   "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22095",
-  "title": "Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-14T12:11:55+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22091",
-  "title": "Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-14T12:09:24+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.20963",
-  "title": "Dust: Small Open Models That Write 3D Assets as Code",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T16:54:19+00:00",
-  "ko": "Dust: 3차원 에셋을 코드로 작성하는 소형 오픈 모델",
-  "note": "3차원 형태를 코드로 만들어내는 작은 인공지능 모델을 위해 새로운 언어와 학습 방식을 도입하여 성능을 크게 높였어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20960",
-  "title": "Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T16:48:36+00:00",
-  "ko": "밀리초의 차이: 실시간 객체 검출을 위해 YOLO의 한계를 끌어올리기",
-  "note": "실시간으로 물체를 찾아내는 기술을 기기 안에서 훨씬 빠르게 작동하도록 여러 단계를 거쳐 최적화했어요."
  },
  {
   "url": "https://arxiv.org/abs/2612.22208",
@@ -491,60 +545,6 @@
   "group": "robot",
   "source": "arXiv",
   "published": "2026-12-14T12:05:36+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22048",
-  "title": "SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-14T11:47:21+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22045",
-  "title": "MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-14T11:44:22+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.22023",
-  "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-14T11:26:56+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.21997",
-  "title": "FunFrame: Function-Centric Role Frames for Embodied Interaction",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-14T11:12:11+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.21992",
-  "title": "Optimal Performance of Cooperative Energy-Replenishment in Robot Swarms",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-14T11:07:39+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.21978",
-  "title": "SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-14T11:00:56+00:00",
   "ko": "",
   "note": ""
  },
