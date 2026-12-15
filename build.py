@@ -134,6 +134,20 @@ def featured_research(root, groups):
     return [{**rows[url], "reel_title": titles.get(url, "")} for url in config.get("featured") or [] if url in rows]
 
 
+def home_extras(days, picks, research, limit=5):
+    """첫 화면용: 오늘의 Pick(요약이 있는 최신 소식 최대 5건)과 최신 열(뉴스·툴·연구)."""
+    pickups = [row for day in days for row in day["digest"]][:limit]
+    news = [
+        {"title": item["ko"] or item["title"], "url": item["url"], "source": item["source"], "short": day["short"]}
+        for day in days
+        for item in day["items"]
+    ][:limit]
+    tools = [{"title": pick["title"], "url": pick["url"], "day_label": pick["day_label"]} for pick in picks[:3]]
+    rows = sorted((row for group in research for row in group["rows"]), key=lambda row: row["published"], reverse=True)
+    papers = [{"title": row.get("ko") or row["title"], "url": row["url"], "short": row["short"]} for row in rows[:3]]
+    return {"pickups": pickups, "latest_news": news, "latest_tools": tools, "latest_research": papers}
+
+
 def instagram_id(site):
     """주소에 그대로 들어가므로 인스타 아이디에 쓰는 글자만 받는다."""
     name = str(site.get("instagram") or "")
@@ -307,8 +321,10 @@ def build(root, output, drafts=False, now=None):
     target = output / "index.html"
     # 프로필 링크로 들어오면 늘 첫 화면이므로, 릴스에서 본 이야기를 여기에 둔다
     reels = featured_research(root, research)[:3] if research else []
+    days = by_day(recent, digests)
     target.write_text(
-        template.render(**shared, month=None, picks=picks, days=by_day(recent, digests), reels=reels), encoding="utf-8"
+        template.render(**shared, month=None, picks=picks, days=days, reels=reels, **home_extras(days, picks, research)),
+        encoding="utf-8",
     )
     return target
 

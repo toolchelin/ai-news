@@ -53,7 +53,7 @@ def test_only_publishable_sources_are_listed(tmp_path):
 
 def test_duplicate_urls_are_listed_once(tmp_path):
     page = render(site(tmp_path, [item("Open", "https://x.test/1"), item("Open", "https://x.test/1")]))
-    assert page.count('href="https://x.test/1"') == 1
+    assert page.count('<li data-item') == 1
 
 
 def test_external_text_is_escaped_and_bad_links_dropped(tmp_path):
@@ -161,7 +161,9 @@ def test_secret_key_or_foreign_url_stops_the_build(tmp_path, url, key):
 def test_picks_have_their_own_page_and_news_page_only_links_to_it(tmp_path):
     root = site(tmp_path, [item("Open", "https://x.test/1")], [pick()])
     page = render(root)
-    assert 'href="picks.html"' in page and "고른 제목" not in page
+    # 첫 화면에는 제목만 나오고(최신 툴 열), 설명·쓰임새·원문 주소는 툴 페이지에만 있다
+    assert 'href="picks.html"' in page and "고른 제목" in page
+    assert "https://a.test/p" not in page and "과제" not in page
     assert "고른 제목" in (root / "dist" / "picks.html").read_text(encoding="utf-8")
 
 

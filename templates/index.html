@@ -19,6 +19,44 @@
 </header>
 {% set page = "month" if month else "news" %}{% include "_menu.html" %}
 <main>
+  {% if pickups and not month %}
+  <section class="todaypick" aria-labelledby="todaypick">
+    <h2 id="todaypick">최근 Pick</h2>
+    <div class="pickgrid">
+      <article class="bigpick">
+        <p class="kicker">핵심 소식 · 자동 요약</p>
+        <a href="{{ pickups[0].url }}" rel="noopener"><h3>{{ pickups[0].ko_title }}</h3></a>
+        <p class="summary">{{ pickups[0].summary }}</p>
+        <p class="use"><b>어디에 쓰나</b> {{ pickups[0].use }}</p>
+        <a class="source-link" href="{{ pickups[0].url }}" rel="noopener">{{ pickups[0].source }} 원문 보기 →</a>
+      </article>
+      {% if pickups|length > 1 %}
+      <ol class="picklist">
+        {% for row in pickups[1:] %}
+        <li><a href="{{ row.url }}" rel="noopener"><span class="num">{{ loop.index }}</span><span>{{ row.ko_title }}<small class="muted"> {{ row.source }}</small></span></a></li>
+        {% endfor %}
+      </ol>
+      {% endif %}
+    </div>
+    <p class="muted note">AI 소식 자동 요약이에요. 직접 써보지 않았어요. 틀릴 수 있으니 원문을 확인해 주세요.</p>
+  </section>
+  {% endif %}
+  {% if not month and (latest_news or latest_tools or latest_research) %}
+  <section class="latest" aria-labelledby="latestcols">
+    <h2 class="sr" id="latestcols">최신 소식 한눈에</h2>
+    <div class="latestcols">
+      {% if latest_news %}
+      <div><h3>최신 AI 뉴스</h3><ul>{% for row in latest_news %}<li><a href="{{ row.url }}" rel="noopener"><small class="muted">{{ row.short }} · {{ row.source }}</small><span>{{ row.title }}</span></a></li>{% endfor %}</ul></div>
+      {% endif %}
+      {% if latest_tools %}
+      <div><h3>직접 사용해본 툴</h3><ul>{% for row in latest_tools %}<li><a href="picks.html"><small class="muted">{{ row.day_label }}</small><span>{{ row.title }}</span></a></li>{% endfor %}</ul><a class="more" href="picks.html">툴 전체 보기 →</a></div>
+      {% endif %}
+      {% if latest_research %}
+      <div><h3>최신 연구</h3><ul>{% for row in latest_research %}<li><a href="{{ row.url }}" rel="noopener"><small class="muted">{{ row.short }}</small><span>{{ row.title }}</span></a></li>{% endfor %}</ul><a class="more" href="research.html">연구 전체 보기 →</a></div>
+      {% endif %}
+    </div>
+  </section>
+  {% endif %}
   {% if reels %}
   <section class="reels" aria-labelledby="reels">
     <h2 id="reels">📌 릴스에서 본 이야기</h2>
