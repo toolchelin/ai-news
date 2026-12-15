@@ -1,5 +1,131 @@
 [
  {
+  "id": "UEAH--23bSs",
+  "title": "⚡Multimodal snap decisions with Gemini Decision 2",
+  "channel": "Google for Developers",
+  "published": "2026-12-15T22:00:24+00:00",
+  "ko": "제미나이 디시전 2(Gemini Decision 2)로 멀티모달 신속 결정 내리기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "v7i4x1S1PqQ",
+  "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+  "channel": "OpenAI",
+  "published": "2026-12-15T19:30:15+00:00",
+  "ko": "마감일 | 챗GPT(ChatGPT)로 하루를 무엇이든 가능하게 만들기 (공식)",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "w0HaRg1LqlA",
+  "title": "Get more out of ChatGPT at work",
+  "channel": "OpenAI",
+  "published": "2026-12-15T18:00:41+00:00",
+  "ko": "업무에서 챗GPT(ChatGPT) 활용도 높이기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "o4oo7AF8Jzc",
+  "title": "Collaborate with your team and ChatGPT",
+  "channel": "OpenAI",
+  "published": "2026-12-15T18:00:41+00:00",
+  "ko": "팀과 챗GPT(ChatGPT)로 협업하기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "liKb8Gef6F0",
+  "title": "Connect ChatGPT to your work",
+  "channel": "OpenAI",
+  "published": "2026-12-15T18:00:41+00:00",
+  "ko": "챗GPT(ChatGPT)를 업무에 연결하기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "UyZe41IiQzU",
+  "title": "Let ChatGPT take on the work you do often",
+  "channel": "OpenAI",
+  "published": "2026-12-15T18:00:41+00:00",
+  "ko": "자주 하는 업무를 챗GPT(ChatGPT)에 맡기기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "K2RBo4Sety4",
+  "title": "From notes to polished work with ChatGPT",
+  "channel": "OpenAI",
+  "published": "2026-12-15T18:00:41+00:00",
+  "ko": "챗GPT(ChatGPT)로 메모를 완성도 높은 업무 결과물로 바꾸기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "F0Dq9X8X9TY",
+  "title": "Make ChatGPT sound like you",
+  "channel": "OpenAI",
+  "published": "2026-12-15T18:00:41+00:00",
+  "ko": "챗GPT(ChatGPT)가 나와 비슷한 목소리를 내도록 만들기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "7xRooahzm-8",
+  "title": "Making a track with Mathame and Lyria 4",
+  "channel": "Google DeepMind",
+  "published": "2026-12-15T17:57:04+00:00",
+  "ko": "마타메(Mathame) 및 리리아 4(Lyria 4)와 함께 트랙 만들기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "Vlt3h-Bj8zo",
+  "title": "Getting started with Tax Checkup in ChatGPT",
+  "channel": "OpenAI",
+  "published": "2026-12-15T17:16:18+00:00",
+  "ko": "챗GPT(ChatGPT)에서 세금 체크업(Tax Checkup) 시작하기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "wSk3_fZnWbw",
+  "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
+  "channel": "OpenAI",
+  "published": "2026-12-15T17:02:59+00:00",
+  "ko": "코드래빗(CodeRabbit)의 ASCII 토끼가 코덱스(Codex)를 통해 탄생한 과정",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "FL5Gp-2FZyk",
+  "title": "How a CodeRabbit designer used Codex to ship on day one",
+  "channel": "OpenAI",
+  "published": "2026-12-15T16:55:52+00:00",
+  "ko": "코드래빗(CodeRabbit) 디자이너가 코덱스(Codex)를 사용해 첫날에 출시한 방법",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "lmYbIq5JTno",
+  "title": "Designing a Drone from Scratch with Codex",
+  "channel": "OpenAI",
+  "published": "2026-12-15T16:43:37+00:00",
+  "ko": "코덱스(Codex)로 처음부터 드론 디자인하기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "2lO4AfgMGWE",
+  "title": "Select, recolor, resize, or erase specific elements while keeping the rest of your vision intact ✂️",
+  "channel": "Google Gemini",
+  "published": "2026-12-15T15:47:39+00:00",
+  "ko": "나머지 비전은 그대로 유지한 채 특정 요소 선택, 색상 변경, 크기 조절 또는 지우기 ✂️",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "8Cl28ZBOtWg",
   "title": "Mad Money: Cramer's exclusive with Cloudflare & his take on SpaceX vs. Tesla - Audio Only 12/14/26",
   "channel": "CNBC Television",
