@@ -168,8 +168,8 @@
   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
  },
  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/": {
-  "ko": "인터넷에 돌고 있는 AI 바이킹 슬롭에는 더 많은 의미가 담겨 있다",
-  "title": "There’s more to the AI viking slop that’s circulating on the internet"
+  "ko": "인터넷에 유행하는 AI 바이킹 저품질 콘텐츠에는 더 많은 이야기가 숨어 있다",
+  "title": "There’s more to the AI Viking slop that’s circulating on the internet"
  },
  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
   "ko": "인터넷에 떠도는 AI 바이킹 슬롭에는 더 많은 의미가 담겨 있습니다",
@@ -183,12 +183,20 @@
   "ko": "구글의 새로운 제미나이 에이전트, 뮤즈와 인스팅트에 도전장",
   "title": "Google’s new Gemini agent takes on Muse and Instinct"
  },
+ "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": {
+  "ko": "카라, 인공 다이아몬드로 AI 칩을 냉각하기 위해 820만 달러 투자 유치",
+  "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds"
+ },
  "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": {
   "ko": "오픈AI의 스카이다이브, 고속 음성 제어 컴퓨터 사용 기능 제공",
   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
  },
+ "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": {
+  "ko": "오라클, AI 회의론에 반박하며 2030년까지 AI 인프라 구축 자금 '완전 확보' 선언",
+  "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out"
+ },
  "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": {
   "ko": "퍼플렉시티, 엔비디아가 참여한 가운데 350억 달러 가치로 투자 유치",
-  "title": "Perplexity raises at $35 billion valuation with participation from Nvidia"
+  "title": "Perplexity raises at $35B valuation with participation from Nvidia"
  }
 }

@@ -1,5 +1,32 @@
 [
  {
+  "id": "8Cl28ZBOtWg",
+  "title": "Mad Money: Cramer's exclusive with Cloudflare & his take on SpaceX vs. Tesla - Audio Only 12/14/26",
+  "channel": "CNBC Television",
+  "published": "2026-12-15T01:01:33+00:00",
+  "ko": "매드 머니: 크레이머의 클라우드플레어 단독 인터뷰 및 스페이스X 대 테슬라에 대한 견해 - 오디오 전용 12/14/26",
+  "speaker": "",
+  "musk": true
+ },
+ {
+  "id": "kqCv05HrLrU",
+  "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+  "channel": "OpenAI",
+  "published": "2026-12-15T00:13:44+00:00",
+  "ko": "라흐마니노프 – 첼로 소나타 안단테, 작품번호 19 | 조나 김 & 크리스틴 맥리비",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "HyCI00V-rDA",
+  "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+  "channel": "OpenAI",
+  "published": "2026-12-14T22:52:47+00:00",
+  "ko": "스티브 웨이 + 대니 커츠먼, ChatGPT의 스카이다이브에 반응하다",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "PG61RxSb-Sk",
   "title": "Behind the scenes of Dear Upstairs Neighbors",
   "channel": "Google DeepMind",
