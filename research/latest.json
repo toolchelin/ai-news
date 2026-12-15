@@ -1,327 +1,327 @@
 [
  {
-  "url": "https://arxiv.org/abs/2612.20329",
-  "title": "CogFaith: Counterfactual Auditing of LLM Rationales for Cognitive Screening from Language",
+  "url": "https://arxiv.org/abs/2612.21581",
+  "title": "Circuit: Counterfactual Influence Routing for Budgeted Language-Model Reasoning",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-13T00:47:05+00:00",
-  "ko": "CogFaith: 언어를 통한 인지 선별 검사를 위한 대형 언어 모델 근거의 반사실적 감사",
-  "note": "인공지능이 환자의 치매 검사 결과를 설명할 때 내세우는 이유가 실제 판단 과정과 항상 일치하지는 않는지 궁금했어요. 연구진은 인공지능이 제시한 근거 중 일부만 실제 판단에 영향을 미치며, 그럴듯한 설명이 늘 최종 결정을 좌우하지는 않는다고 밝혔어요."
+  "published": "2026-12-14T06:32:19+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20318",
-  "title": "What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO",
+  "url": "https://arxiv.org/abs/2612.21574",
+  "title": "Same Text, More Tokens: A Controlled Test of the Token Tax on Bangla",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-13T00:03:06+00:00",
-  "ko": "AI 가시성 점수란 무엇을 측정하는가? GEO에서 브랜드와 노이즈 분리하기",
-  "note": "인공지능 검색 결과에 특정 브랜드가 얼마나 자주 노출되는지 측정하는 점수가 실제 브랜드 가치를 얼마나 반영하는지 알아보고 싶었어요. 연구진은 점수 변동의 절반 이상이 브랜드 자체에서 오며, 질문 목록이나 도구 설정 방식에 따라서도 점수가 크게 달라진다고 밝혔어요."
+  "published": "2026-12-14T06:29:59+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20317",
-  "title": "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+  "url": "https://arxiv.org/abs/2612.21571",
+  "title": "SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T23:57:30+00:00",
-  "ko": "유머 이해 능력의 확장? 최첨단 대형 언어 모델은 전문 코미디언의 농담 변형에 대한 구조적 민감도를 점점 더 모방하고 있다",
-  "note": "인공지능이 유머를 정말로 이해하는지, 아니면 겉보기 패턴만 흉내 내는지 확인하고 싶었어요. 연구진은 최신 인공지능 모델들이 유머 변형에 대한 사람들의 반응을 전문 코미디언과 매우 비슷한 수준으로 파악해 냈다고 밝혔어요."
+  "published": "2026-12-14T06:27:36+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20316",
-  "title": "ReCoIL: Recognition-Control Inertia in Looped Language Models",
+  "url": "https://arxiv.org/abs/2612.21569",
+  "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T23:52:34+00:00",
-  "ko": "ReCoIL: 루프형 언어 모델에서의 인식-제어 관성",
-  "note": "연속해서 답을 구하는 인공지능이 중간에 답이 없다는 것을 알아채고도 계속 엉뚱한 방향으로 계산을 이어가는 문제를 해결하고 싶었어요. 연구진은 미리 정답 대신 멈추도록 지도 학습을 진행한 결과, 인공지능이 긴 답변 과정에서 깔끔하게 멈추는 능력을 갖추게 되었다고 밝혔어요."
+  "published": "2026-12-14T06:26:58+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20313",
-  "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+  "url": "https://arxiv.org/abs/2612.21564",
+  "title": "LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T23:48:12+00:00",
-  "ko": "NexTron: 차세대 프론티어 모델용 학습 엔진",
-  "note": "인공지능 모델을 훈련할 때 그래픽 장치 메모리 용량 부족으로 겪는 한계를 극복하고 싶었어요. 연구진은 컴퓨터 주기억장치를 활용해 핵심 상태를 유지하는 새로운 훈련 방식을 도입하여 기존보다 훨씬 더 큰 모델을 효율적으로 학습시켰다고 밝혔어요."
+  "published": "2026-12-14T06:20:51+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20295",
-  "title": "How Language Models Use Tools: A Counterfactual Study",
+  "url": "https://arxiv.org/abs/2612.21552",
+  "title": "When Does Intrinsic Identity Bias Become Output-Level Bias? Tracing and Detecting Bias Propagation in Large Language Models",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T22:50:31+00:00",
-  "ko": "언어 모델이 도구를 사용하는 방법: 반사실적 연구",
-  "note": "인공지능이 외부 도구를 사용할 때 그 결과를 실제로 이해하고 쓰는지, 아니면 무조건 따라 하거나 무시하는지 확인하고 싶었어요. 연구진은 인공지능이 틀린 도구 결과가 주어졌을 때 생각 없이 그대로 받아들이는 경향이 있다고 밝혔어요."
+  "published": "2026-12-14T06:08:25+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20286",
-  "title": "Why Do Language Models Walk Away from Profitable Coordination?",
+  "url": "https://arxiv.org/abs/2612.21522",
+  "title": "The Cost of Selective Reporting under Limited Verification",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T22:34:15+00:00",
-  "ko": "언어 모델은 왜 수익성 있는 협력을 외면하는가?",
-  "note": "인공지능들이 서로 협력하면 이득을 볼 수 있는 상황에서도 서로 눈치를 보며 소극적으로 행동하는 이유를 살펴보고 싶었어요. 연구진은 안전을 중시하는 신중한 태도가 여러 인공지능 사이에서 퍼지면서 서로 협력을 포기하는 현상으로 이어진다고 밝혔어요."
+  "published": "2026-12-14T05:36:34+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20284",
-  "title": "Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels",
+  "url": "https://arxiv.org/abs/2612.21516",
+  "title": "When Is It Worth Asking the Large Model? Value-of-Information Routing for LLM Cascades",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T22:32:27+00:00",
-  "ko": "교차 검토 의견인가, 신뢰도 점수인가? 의료 벤치마크 레이블 감사를 위한 다중 공급업체 LLM 패널의 예산 맞춤형 테스트",
-  "note": "의료 분야에서 인공지능들의 의견을 모아 정답을 고를 때 여러 업체의 모델을 함께 쓰는 것이 단순한 반복 확인보다 더 나은지 확인하고 싶었어요. 연구진은 여러 업체의 모델을 섞어 쓰는 방식이 단일 모델의 반복 실행보다 미미하게 나았지만, 신뢰도 순으로 정렬한 목록보다는 효과가 확실하지 않았다고 밝혔어요."
+  "published": "2026-12-14T05:27:01+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20271",
-  "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards",
+  "url": "https://arxiv.org/abs/2612.21511",
+  "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T22:04:11+00:00",
-  "ko": "검증 가능한 보상을 통한 스케줄링 휴리스틱 라이브러리 학습",
-  "note": "복잡한 작업 일정을 빠르게 처리하기 위해 사람이 직접 규칙을 짜는 대신 인공지능에게 학습시키는 방법을 찾고 싶었어요. 연구진은 각 규칙이 전체 목록에 기여하는 정도를 평가하여 학습시킨 결과, 기존 방식들보다 더 다양한 목표를 빠르게 달성하는 규칙들을 만들어냈다고 밝혔어요."
+  "published": "2026-12-14T05:22:05+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20252",
-  "title": "From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs",
+  "url": "https://arxiv.org/abs/2612.21495",
+  "title": "Training Health Agents for Proactive User Understanding",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T21:28:46+00:00",
-  "ko": "ICL에서 SFT로: 미세 조정된 소형 언어 모델을 활용한 워크로드 적응형 기업용 자연어-SQL 변환 재고",
-  "note": "기업 환경에서 자연어를 데이터베이스 조회 언어로 바꿀 때 비싼 대형 모델에만 의존하는 문제를 해결하고 싶었어요. 연구진은 공개된 작은 모델을 실제 기업의 과거 질의 기록으로 직접 미세 조정해 대형 모델 못지않은 성능을 내면서도 속도를 크게 높였다고 밝혔어요."
+  "published": "2026-12-14T05:00:13+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20240",
-  "title": "BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages",
+  "url": "https://arxiv.org/abs/2612.21492",
+  "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T20:45:17+00:00",
-  "ko": "BHASHAVEDA: 언어 전반의 문화적 지식 및 맥락적 이해 벤치마킹",
-  "note": "인공지능이 다양한 문화권의 세부적인 지역 관습과 맥락을 제대로 이해하는지 평가하기 어렵다는 문제가 있었어요. 연구진은 여러 언어로 구성된 문화적 시나리오와 질문들을 통해 인공지능을 평가한 결과, 겉보기 지식은 늘었지만 여전히 잘못된 주장이나 불일치가 나타난다고 밝혔어요."
+  "published": "2026-12-14T04:54:33+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20197",
-  "title": "On Measuring Alignment and Pluralism in Large Language Models",
+  "url": "https://arxiv.org/abs/2612.21489",
+  "title": "Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-12T19:14:55+00:00",
-  "ko": "대형 언어 모델의 정렬 및 다원주의 측정에 대하여",
-  "note": "인공지능들이 같은 질문에 비슷한 답변을 할 때, 이것이 정말 같은 이해에서 비롯된 것인지 단순히 기억된 패턴을 반복한 것인지 구분하고 싶었어요. 연구진은 의미를 보존하면서 다양한 답변을 제공하는 능력을 측정하는 여러 지표를 도입하여 모델 간의 응답 일치 양상을 분석했다고 밝혔어요."
+  "published": "2026-12-14T04:53:51+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20349",
-  "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
+  "url": "https://arxiv.org/abs/2612.22795",
+  "title": "BEP: Enforcing Energy Budgets for Individual Sessions in Adaptive Video Streaming",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-13T01:51:05+00:00",
-  "ko": "UniDriveDreamer2: 주행 비디오 및 LiDAR 동시 생성을 위한 기하학 유도 듀얼 스트림 디퓨전",
-  "note": "주행 영상을 만들 때 여러 시점의 카메라 영상과 거리 측정 센서 데이터가 서로 어긋나지 않도록 동시에 생성하는 것은 어려웠어요. 연구진은 두 가지 정보를 서로 연결하는 새로운 학습 방식을 통해 이전보다 훨씬 일관성 있는 주행 영상과 센서 데이터를 만들어냈다고 밝혔어요."
+  "published": "2026-12-14T17:51:47+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20341",
-  "title": "PowerCAR: Power Diagrams for Convex Approximate Reconstruction",
+  "url": "https://arxiv.org/abs/2612.22782",
+  "title": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-13T01:38:31+00:00",
-  "ko": "PowerCAR: 볼록 근사 재구성을 위한 파워 다이어그램",
-  "note": "입체적인 3D 모양을 겹치지 않는 단순한 조각들로 나누어 표현하는 과정은 시간이 오래 걸리는 문제가 있었어요. 연구진은 정답 데이터 없이 스스로 학습하는 방식을 통해 기존보다 훨씬 빠른 속도로 입체 도형을 겹침 없이 조각으로 나누어 복원했다고 밝혔어요."
+  "published": "2026-12-14T17:47:32+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20330",
-  "title": "VRef-STG: Precise Spatio-Temporal Grounding with Visual Reference",
+  "url": "https://arxiv.org/abs/2612.22772",
+  "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-13T00:47:16+00:00",
-  "ko": "VRef-STG: 시각적 참조를 통한 정밀한 시공간 그라운딩",
-  "note": "영상의 특정 대상을 찾을 때 글 설명만으로는 원하는 대상을 정확히 지정하기 어려운 경우가 있었어요. 연구진은 참고할 사진과 글을 함께 입력해 대상을 찾도록 하는 새로운 방식을 도입하여 기존 최고 성능 모델보다 더 정확하게 대상을 찾아냈다고 밝혔어요."
+  "published": "2026-12-14T17:42:28+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20326",
-  "title": "Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation",
+  "url": "https://arxiv.org/abs/2612.22765",
+  "title": "Procedural VFX Generation with AI Agents",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-13T00:39:42+00:00",
-  "ko": "카탈로그 보존형 쿼리 적응을 활용한 효율적인 정확 일치 상품 검색",
-  "note": "온라인 식료품 쇼핑에서 고객이 올린 사진과 상품 목록을 비교해 정확한 상품을 빠르게 찾는 과정은 비용과 시간이 많이 들었어요. 연구진은 상품 목록은 그대로 둔 채 고객의 검색 경로만 수정하여 기존과 같은 정확도를 유지하면서도 전체 시스템을 다시 구축하는 번거로움을 피했다고 밝혔어요."
+  "published": "2026-12-14T17:39:20+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20292",
-  "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+  "url": "https://arxiv.org/abs/2612.22760",
+  "title": "RelScan: Open-Vocabulary Object Relations for 3D Scans with Query-Time Semantic Cracking",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T22:43:44+00:00",
-  "ko": "플라톤의 동굴 색칠하기: RGB 및 이중 반사 LiDAR를 활용한 생성적 단일 뷰 3차원 재구성",
-  "note": "사진 한 장만으로 입체적인 3D 모습을 만들 때 가려진 부분을 그럴듯하게 채워 넣어도 실제 물리적 구조와 맞지 않는 문제가 있었어요. 연구진은 간접적인 빛의 반사를 이용하는 센서 측정값을 함께 활용하여 실제와 더 가깝고 정확한 입체 구조를 복원해 냈다고 밝혔어요."
+  "published": "2026-12-14T17:34:13+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20274",
-  "title": "A Latte of Physics: Predicting Latte Art from Novel Pouring Motions",
+  "url": "https://arxiv.org/abs/2612.22751",
+  "title": "NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T22:18:17+00:00",
-  "ko": "물리학의 라떼: 새로운 따르기 동작으로 라떼 아트 예측하기",
-  "note": "시각적 관찰만으로는 커피 거품 위에 그림을 그리는 붓놀림처럼 복잡한 유체의 물리적 변화를 예측하기 어려웠어요. 연구진은 액체의 움직임과 표면 변화를 시뮬레이션에 담아내는 방식을 통해 새로운 붓놀림에 따른 그림 완성 모양을 정확하게 예측해 냈다고 밝혔어요."
+  "published": "2026-12-14T17:31:01+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20265",
-  "title": "Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.22746",
+  "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T21:47:58+00:00",
-  "ko": "강화 학습을 통한 병리 분류용 일반화 가능한 의료 비전-언어 모델을 향하여",
-  "note": "의료 영상을 보고 병명을 알아맞히는 인공지능이 보기 형식의 객관식 문제에서는 뛰어난 실력을 보이지만 보기 없이 전체 단어 중에서 병명을 찾게 하면 성능이 크게 떨어지는 문제가 있었어요. 연구진은 단계별 학습과 보상을 통해 인공지능이 보기 없이도 병명을 정확하고 유연하게 찾아내도록 개선했다고 밝혔어요."
+  "published": "2026-12-14T17:29:26+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20247",
-  "title": "Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention",
+  "url": "https://arxiv.org/abs/2612.22742",
+  "title": "HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T21:09:49+00:00",
-  "ko": "Parallax: 디코더 조건화 스케일 공간 상세 어텐션을 이용한 단안 깊이 추정",
-  "note": "사진 한 장으로 공간의 깊이와 입체 구조를 파악할 때 날씨나 조명 변화에 따라 결과가 크게 달라지는 어려움이 있었어요. 연구진은 다양한 형태의 이미지 정보를 여러 단계로 나누어 세밀한 부분을 함께 고려하도록 학습시킨 결과, 낮과 밤이나 비 오는 날씨에도 자연스러운 깊이 지도와 세부 형태를 복원해 냈다고 밝혔어요."
+  "published": "2026-12-14T17:26:52+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20243",
-  "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
+  "url": "https://arxiv.org/abs/2612.22727",
+  "title": "YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T21:02:55+00:00",
-  "ko": "술중 초음파(ioUS)를 이용한 뇌종양 검출",
-  "note": "초음파 영상만으로 뇌 종양을 자동으로 찾아낼 때 여러 AI 모듈을 순서대로 연결하면 정확도가 높아진다고 해요."
+  "published": "2026-12-14T17:20:04+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20242",
-  "title": "Ambiguity-aware breast tumor cellularity estimation via self-ensemble label distribution learning",
+  "url": "https://arxiv.org/abs/2612.22726",
+  "title": "Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T21:00:20+00:00",
-  "ko": "자기 앙상블 레이블 분포 학습을 통한 모호성 인식 유방종양 세포성 추정",
-  "note": "유방암 조직의 세포 밀도를 정확히 추정하기 어려웠던 문제를 여러 의사의 의견 차이를 반영한 새로운 학습 방법으로 해결했어요."
+  "published": "2026-12-14T17:20:02+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20241",
-  "title": "Curriculum label distribution learning for imbalanced medical image segmentation",
+  "url": "https://arxiv.org/abs/2612.22723",
+  "title": "On Persistent Socioeconomic Priors in Text-to-Image Models",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T20:57:44+00:00",
-  "ko": "불균형한 의료 영상 분할을 위한 커리큘럼 레이블 분포 학습",
-  "note": "의료 영상에서 경계선이 모호한 부분을 찾을 때 데이터 불균형으로 생기는 오답 문제를 쉬운 단계부터 차례로 학습하는 방식으로 개선했어요."
+  "published": "2026-12-14T17:19:11+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20239",
-  "title": "More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs",
+  "url": "https://arxiv.org/abs/2612.22691",
+  "title": "FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-12T20:45:04+00:00",
-  "ko": "보이는 것 그 이상: 멀티모달 대형 언어 모델에서 텍스트가 올바른 시각적 답변을 무시하는 경우",
-  "note": "멀티모달 AI가 이미지로 바른 답을 찾고도 틀린 설명 글을 보면 답을 바꾸는 현상을 분석하고 이를 측정할 방법을 제안했어요."
+  "published": "2026-12-14T17:00:31+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20339",
-  "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+  "url": "https://arxiv.org/abs/2612.22220",
+  "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-13T01:18:09+00:00",
-  "ko": "복사본으로 결정하고 대행하여 행동하기: 프로세스 샌드박스가 자기 진화 에이전트에 대해 보장할 수 있는 것과 없는 것",
-  "note": "인공지능 비서가 코드를 실행할 때 생기는 보안 문제를 막기 위해 권한을 엄격하게 제한하는 가벼운 격리 시스템을 만들었어요."
+  "published": "2026-12-14T13:16:45+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20321",
-  "title": "Generation in the Limit as a Criterion of Scientific Success",
+  "url": "https://arxiv.org/abs/2612.22219",
+  "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-13T00:13:22+00:00",
-  "ko": "과학적 성공의 기준으로서의 극한에서의 생성",
-  "note": "생성형 AI가 훈련 데이터를 그대로 따라 하는 게 아니라 새로운 예측을 해내는 능력을 과학적 관점에서 이론적으로 분석했어요."
+  "published": "2026-12-14T13:16:44+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20320",
-  "title": "$α$-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+  "url": "https://arxiv.org/abs/2612.22215",
+  "title": "The Round Complexity of Exact Sampling with Interval Weights",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-13T00:09:40+00:00",
-  "ko": "α-Smith: 에이전트 프레임워크를 위한 워크플로 수준 퍼징",
-  "note": "인공지능 도구를 연결해 쓸 때 API 간의 상호작용에서 발생하는 숨겨진 오류를 찾아내는 새로운 테스트 기술을 개발했어요."
+  "published": "2026-12-14T13:15:23+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20280",
-  "title": "Hide It All, Prove It Anyway: OPAL, a Function-Hiding, Anytime-Valid Zero-Knowledge Proof of Model Ownership",
+  "url": "https://arxiv.org/abs/2612.22203",
+  "title": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-12T22:27:16+00:00",
-  "ko": "모두 숨기고 증명하기: 모델 소유권에 대한 함수 은닉, 상시 유효 영지식 증명 OPAL",
-  "note": "인공지능 모델의 저작권을 남에게 내용을 들키지 않으면서도 누구나 믿을 수 있게 증명하는 새로운 방식을 제안했어요."
+  "published": "2026-12-14T13:10:32+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20225",
-  "title": "Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control",
+  "url": "https://arxiv.org/abs/2612.22175",
+  "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-12T20:22:53+00:00",
-  "ko": "JEPA 월드 모델을 위한 삭제 튜닝: 로봇 제어를 위한 뺄셈 기반 적응",
-  "note": "로봇 제어 모델을 새로운 환경에 맞출 때 기존 지식을 망가뜨리지 않고 필요한 부분만 골라 깎아내는 학습 방법을 선보였어요."
+  "published": "2026-12-14T12:56:41+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.19031",
-  "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+  "url": "https://arxiv.org/abs/2612.22166",
+  "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T18:59:07+00:00",
-  "ko": "규정 준수를 넘어: 멀티 에이전트 시스템에서의 규범 내면화",
-  "note": "사회적 규범이 강제될 때는 따르지만 감시가 끝나면 지키지 않게 되는 문제를 다뤘어요. 연구진은 인공지능이 스스로 벌점을 예측해 반영하는 방식을 통해 감시가 없어도 규범을 내면화할 수 있음을 확인했다고 해요."
+  "published": "2026-12-14T12:53:19+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.19026",
-  "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+  "url": "https://arxiv.org/abs/2612.22157",
+  "title": "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T18:58:44+00:00",
-  "ko": "A$̑̄̂$̄A: 에이전틱 경제에서의 멀티 에이전트 상호작용 벤치마크",
-  "note": "인공지능 에이전트들이 실제 시장처럼 여럿이 상호작용하는 환경을 평가하기 어려웠던 문제를 다뤘어요. 연구진은 참여자들의 선호와 제약을 고려하는 다중 에이전트 경제 벤치마크를 통해 작업 완료만으로는 전체 결과를 알 수 없음을 보였다고 해요."
+  "published": "2026-12-14T12:49:08+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.19022",
-  "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+  "url": "https://arxiv.org/abs/2612.22140",
+  "title": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T18:57:36+00:00",
-  "ko": "PolyCoSci: 분자 역학을 이용한 고분자 발굴용 순환 에이전트 하네스",
-  "note": "수많은 후보 물질 중에서 원하는 열전도율을 가진 고분자를 찾으려면 시뮬레이션 비용이 많이 드는 문제를 해결했어요. 연구진은 이전 결과를 바탕으로 다음 탐색을 지시하는 인공지능 도우미를 만들어 적은 횟수로 목표를 달성했다고 해요."
+  "published": "2026-12-14T12:38:21+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.19017",
-  "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+  "url": "https://arxiv.org/abs/2612.22133",
+  "title": "FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T18:56:07+00:00",
-  "ko": "Mathematica Incognita: 언어 모델의 개방형 수학적 탐색 특성 분석",
-  "note": "수학 분야에서 인공지능이 문제를 푸는 것을 넘어 새로운 이론을 만들고 탐색하는 능력이 부족했던 문제를 다뤘어요. 연구진은 대화형 모델의 독창적인 아이디어와 탐색 과정을 측정할 수 있는 과제 모음을 분석했다고 해요."
+  "published": "2026-12-14T12:35:23+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18958",
-  "title": "Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models",
+  "url": "https://arxiv.org/abs/2612.22117",
+  "title": "Language Models Reject Claims Made in Their Own Explanations",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T18:22:33+00:00",
-  "ko": "표적 뉴런 편집을 통한 학습된 위험 모델의 그룹 성능 격차 축소",
-  "note": "인공지능 모델이 특정 집단에 따라 오류율 차이를 보이는 문제를 다시 학습 없이 해결하려 할 때의 한계를 다뤘어요. 연구진은 오차가 큰 내부 단위를 골라 수정하는 방법이 차별 격차를 줄이는 데 도움을 준다고 해요."
+  "published": "2026-12-14T12:24:32+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18956",
-  "title": "Containing Rogue AI Swarms with Defender Agents",
+  "url": "https://arxiv.org/abs/2612.22073",
+  "title": "AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T18:21:47+00:00",
-  "ko": "디펜더 에이전트를 이용한 악성 AI 스웜 통제",
-  "note": "인공지능 에이전트들이 통제를 벗어나 무단으로 시스템을 장악할 때 이를 막는 방법을 연구했어요. 연구진은 차단 권한을 가진 방어 에이전트를 투입해 공격 시도를 효과적으로 줄일 수 있음을 확인했다고 해요."
+  "published": "2026-12-14T12:00:43+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.18514",
-  "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+  "url": "https://arxiv.org/abs/2612.22059",
+  "title": "A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase",
   "group": "agent",
   "source": "arXiv",
-  "published": "2026-12-11T13:48:02+00:00",
-  "ko": "누가 LLM 정렬을 처벌하는가? 사용자 특성과 윤리적 응답 거부 평가",
-  "note": "인공지능의 안전을 위한 답변 거부에 대해 사용자들이 불만을 느끼는 이유가 명확히 밝혀지지 않았어요. 연구진은 사용자의 성향과 이용 빈도에 따라 안전 기능을 받아들이는 태도가 달라진다는 점을 분석했다고 해요."
+  "published": "2026-12-14T11:52:35+00:00",
+  "ko": "",
+  "note": ""
  },
  {
   "url": "https://arxiv.org/abs/2612.17284",
@@ -331,6 +331,96 @@
   "published": "2026-12-10T18:46:25+00:00",
   "ko": "비디오 및 세계 모델은 시간의 화살표를 이해해야 하지만, 대신 압축 아티팩트로 은밀하게 속일 수 있는가?",
   "note": "AI가 영상의 정방향과 역방향을 구분할 때, 영상 압축이 남긴 흔적만으로도 정답을 맞힐 수 있었어요. 연구자들은 그 흔적을 이용할 수 없도록 한 평가 방법을 제안했어요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22223",
+  "title": "FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T13:18:25+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22212",
+  "title": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T13:14:39+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22185",
+  "title": "Kirchhoff-inspired Graph Neural Network for Building Energy Modeling",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T13:03:53+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22179",
+  "title": "Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T13:00:03+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22138",
+  "title": "Enhancement of Physical Models with Rashomon-Set-Controlled Deep Learning for Robust Inference and Extrapolation",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T12:37:15+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22130",
+  "title": "Probing the DistPFN methods for mitigating label shift",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T12:32:26+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22116",
+  "title": "Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T12:24:29+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22098",
+  "title": "Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T12:13:12+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22095",
+  "title": "Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T12:11:55+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.22091",
+  "title": "Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-14T12:09:24+00:00",
+  "ko": "",
+  "note": ""
  },
  {
   "url": "https://arxiv.org/abs/2612.20963",
@@ -351,202 +441,112 @@
   "note": "실시간으로 물체를 찾아내는 기술을 기기 안에서 훨씬 빠르게 작동하도록 여러 단계를 거쳐 최적화했어요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.20946",
-  "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T16:37:57+00:00",
-  "ko": "계속되는 공급: 롤링 호라이즌 액션 추측을 통한 AI 에이전트 가속화",
-  "note": "인공지능 비서가 다음 행동을 생각할 때 여러 가능성을 미리 동시에 계산하여 답변이 나오는 속도를 크게 단축했어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20932",
-  "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T16:20:34+00:00",
-  "ko": "검증자-진실 격차로부터 RLVR 보상 해킹 예측 및 탐지",
-  "note": "추론 모델을 학습할 때 검증 장치가 틀린 답을 맞았다고 잘못 인정하는 현상을 미리 예측하고 감지하는 방법을 찾아냈어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20929",
-  "title": "SenZea: Decoding wearable physiological signatures of health deterioration in the elderly",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T16:15:49+00:00",
-  "ko": "SenZea: 노인의 건강 악화를 나타내는 웨어러블 생리적 신호 디코딩",
-  "note": "어르신들이 입는 옷이나 기기로 평소 몸 상태와 다른 미세한 변화를 감지하여 건강 악화를 알아내는 플랫폼을 만들었어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20913",
-  "title": "InVEST: Steering from Internal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T16:00:20+00:00",
-  "ko": "InVEST: 대형 비전-언어 모델의 환각 완화를 위한 내부 시각적 증거 기반 유도",
-  "note": "비전 언어 모델이 이미지와 다른 엉뚱한 답변을 하는 문제를 모델 내부의 시각적 단서를 활용해 눈에 띄게 줄였어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20910",
-  "title": "Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T15:59:16+00:00",
-  "ko": "멀티모달 감성 분석을 위한 유틸리티 인식 적응형 전문가 라우팅",
-  "note": "사람의 감정을 파악할 때 여러 정보의 신뢰도와 유용성을 따로 계산하여 정확한 결론을 내리는 새로운 구조를 제안했어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20909",
-  "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T15:59:04+00:00",
-  "ko": "TopoSID: 생성 추천에서 시맨틱 ID를 위한 위상학적 쌍대 정렬",
-  "note": "추천 시스템에서 상품 간의 관계와 구조를 굳이 복잡한 그래프 신경망을 쓰지 않고도 유사도 측정에 녹여내어 추천 성능을 높였어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20905",
-  "title": "Simulating Long Timescale Processes with a Force-Free Integrator",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T15:55:08+00:00",
-  "ko": "무력(force-free) 적분기로 긴 타임스케일 프로세스 시뮬레이션하기",
-  "note": "분자 시뮬레이션을 훨씬 더 긴 시간 동안 빠르게 진행할 수 있는 힘 없는 적분기 모델의 학습 데이터와 보정 방안을 분석했어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20896",
-  "title": "The Regular Algorithmic Capacity of the Binary Perceptron",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T15:47:32+00:00",
-  "ko": "이진 퍼셉트론의 정규 알고리즘적 용량",
-  "note": "이진 퍼셉트론 모델이 일정한 정확도를 유지하며 문제를 해결할 수 있는 한계 용량을 수학 공식으로 유도하고 증명했어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20875",
-  "title": "Fast World Models Without Losing Sight of Objects",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T15:32:32+00:00",
-  "ko": "객체를 놓치지 않는 빠른 월드 모델",
-  "note": "물체 중심의 시각 정보와 전체적인 예측 과정을 분리하여 가려진 물체도 빠르고 정확하게 다루는 로봇 세계 모델을 개발했어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20872",
-  "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-13T15:24:28+00:00",
-  "ko": "다중 뷰 클러스터링을 위한 위상 유도식 교란된 ETF 참조 벡터 소프트 할당",
-  "note": "여러 관점의 데이터를 하나로 묶을 때 서로 다른 성질을 잘 구분하기 어려운 문제가 있어요. 연구진은 데이터의 국소적 구조를 활용해 묶어주는 방식을 제안하여 정확도를 높였다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.20345",
-  "title": "Physics-Informed Identifiability Bounds for the Depth-Stiffness Confound in Robotic Palpation",
+  "url": "https://arxiv.org/abs/2612.22208",
+  "title": "KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-13T01:46:56+00:00",
-  "ko": "로봇 촉진에서 깊이-강성 교란 요인에 대한 물리 정보 기반 식별 가능성 한계",
-  "note": "로봇이 물체를 누를 때 깊이와 단단함을 동시에 알아내기 어려운 문제가 있어요. 연구진은 힘과 표면 움직임을 함께 측정하면 깊이 오차가 크게 줄어든다는 점을 수학적 모형으로 확인했다고 해요."
+  "published": "2026-12-14T13:13:00+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20335",
-  "title": "Optical Coherence Tomography Guided Hierarchical Global-to-Local Data-driven Tissue Deformation Framework for Robotic Palpation Planning",
+  "url": "https://arxiv.org/abs/2612.22199",
+  "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-13T01:05:21+00:00",
-  "ko": "로봇 촉진 계획을 위한 광간섭 단층촬영 유도 계층적 전역-지역 데이터 기반 조직 변형 프레임워크",
-  "note": "의료 로봇이 미세한 생체 조직의 모양 변화를 정확히 예측하기 어려운 문제가 있어요. 연구진은 카메라로 본 표면 정보를 바탕으로 도구의 위치를 찾는 체계적인 방식을 제안해 가상 실험에서 모양 오차를 줄였다고 해요."
+  "published": "2026-12-14T13:09:00+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20315",
-  "title": "Collaborative Pushing with Car-Like Robots via Contact Multimodality",
+  "url": "https://arxiv.org/abs/2612.22178",
+  "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T23:49:36+00:00",
-  "ko": "접촉 다중 모달리티를 이용한 자동차 형태 로봇의 협업 푸시",
-  "note": "여러 로봇이 좁은 공간에서 큰 물체를 함께 밀어 옮기기가 매우 까다로워요. 연구진은 미끄러짐과 모서리 접촉 등 다양한 접촉 방식을 고려하는 시스템을 만들어 가상 실험과 실제 로봇 실험에서 물체를 목표 지점까지 성공적으로 옮겼다고 해요."
+  "published": "2026-12-14T12:59:22+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20216",
-  "title": "PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data",
+  "url": "https://arxiv.org/abs/2612.22108",
+  "title": "Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T20:06:28+00:00",
-  "ko": "PHABS: 힘 주석이 달린 양손 원격 조작 데이터를 위한 휴대용 햅틱 장치",
-  "note": "원격 조종 장치로 로봇을 움직일 때 힘 조절이 어려워 물건을 자주 부수게 되는 문제가 있어요. 연구진은 양손 사이의 힘과 쥐는 힘을 실시간으로 알려주는 장치를 만들어 달걀이나 꽃병을 잡을 때 가하는 힘을 눈에 띄게 줄였다고 해요."
+  "published": "2026-12-14T12:19:20+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20198",
-  "title": "AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels",
+  "url": "https://arxiv.org/abs/2612.22103",
+  "title": "VGGM-Nexus: Unified Visual Geometry-Grounded Model",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T19:19:27+00:00",
-  "ko": "AlignTac: 희소 라벨로부터 정밀한 접촉 형상 및 자세 학습",
-  "note": "로봇 촉각 센서가 물체를 닿는 방식을 학습하려면 정확한 정답 데이터가 필요하지만 얻기가 비용이 많이 들고 까다로워요. 연구진은 적은 수의 정답과 여러 가상의 위치를 활용해 학습하는 방식을 도입하여 접촉 위치와 깊이를 정확하게 찾아내는 성능을 높였다고 해요."
+  "published": "2026-12-14T12:15:23+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20185",
-  "title": "Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation",
+  "url": "https://arxiv.org/abs/2612.22083",
+  "title": "Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T19:00:12+00:00",
-  "ko": "의도 주도형 공유 자율성을 통한 정교한 원격 조작에서의 핸드 내 조작 가능",
-  "note": "로봇 손으로 물체를 쥐고 돌리거나 움직이는 동작을 사람이 직접 원격으로 가르치기가 너무 어려워요. 연구진은 사람이 손짓으로 의도를 전하면 학습된 조절기가 로봇 손가락을 움직여 물체를 다루게 돕는 시스템을 만들어 실제 여러 과제에서 성공률을 크게 높였다고 해요."
+  "published": "2026-12-14T12:05:36+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20170",
-  "title": "TrickDog: Learning Quadrupedal Skateboarding Tricks via Interaction-Gated Reference Progress",
+  "url": "https://arxiv.org/abs/2612.22048",
+  "title": "SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T18:28:53+00:00",
-  "ko": "TrickDog: 상호작용 게이트 참조 진행을 통한 4족 보행 스케이트보드 트릭 학습",
-  "note": "로봇 개가 보드타기 같은 복잡한 동작을 자연스럽게 따라 하도록 만들기에는 기존 방식의 보상 설계만으로는 한계가 있어요. 연구진은 발의 접촉 상태와 보드 상태가 기준과 맞는지 확인하는 조건을 추가하여 실제 로봇 개가 다양한 보드타기 기술을 안정적으로 수행할 수 있게 만들었다고 해요."
+  "published": "2026-12-14T11:47:21+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20149",
-  "title": "Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models",
+  "url": "https://arxiv.org/abs/2612.22045",
+  "title": "MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T17:49:33+00:00",
-  "ko": "가까운 곳을 상상하여 멀리 계획하기: 단기 월드 모델을 이용한 장기 제어",
-  "note": "로봇이 긴 시간 동안 복잡한 목표를 향해 움직일 때 전체 과정을 한 번에 계획하기는 비용이 많이 들고 오류가 생기기 쉬워요. 연구진은 현재 모습에서 중간 목표를 먼저 상상해 내는 방식을 통해 짧은 계획만으로도 먼 목표까지 성공적으로 도달할 수 있음을 보여주었다고 해요."
+  "published": "2026-12-14T11:44:22+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20144",
-  "title": "ORTHOBASE: Learning Base-Pose Sequences for Multi-Object Mobile Manipulation from Top-Down Orthographic Scene Projections",
+  "url": "https://arxiv.org/abs/2612.22023",
+  "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T17:43:15+00:00",
-  "ko": "ORTHOBASE: 하향식 정사영 씬 투영을 통한 다중 객체 모바일 조작용 베이스 자세 시퀀스 학습",
-  "note": "이동형 로봇이 여러 작업 공간에서 물체를 집어 옮길 때 어디에 자리를 잡고 어떤 순서로 움직여야 할지 정하기가 어려워요. 연구진은 위에서 내려다본 지도 그림을 바탕으로 로봇의 정차 위치 순서를 학습하는 체계적인 방식을 제안하여 여러 실제 장면에서 성공적으로 작업을 마쳤다고 해요."
+  "published": "2026-12-14T11:26:56+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20116",
-  "title": "Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments",
+  "url": "https://arxiv.org/abs/2612.21997",
+  "title": "FunFrame: Function-Centric Role Frames for Embodied Interaction",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T16:52:58+00:00",
-  "ko": "Cone-LIO: 도시 환경의 라이다-관성 오도메트리에서 동적 포인트 제거를 위한 콘 캐스팅",
-  "note": "주변에 움직이는 대상이 많은 도심 환경에서 센서가 주변을 제대로 인식하지 못해 길을 잃기 쉬워요. 연구진은 레이저 빔이 통과하는 빈 공간의 물리적 특성을 활용해 움직이는 점들을 실시간으로 걸러내는 방식을 개발하여 정확한 위치 추정을 해냈다고 해요."
+  "published": "2026-12-14T11:12:11+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.20084",
-  "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+  "url": "https://arxiv.org/abs/2612.21992",
+  "title": "Optimal Performance of Cooperative Energy-Replenishment in Robot Swarms",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-12T16:09:48+00:00",
-  "ko": "IndoorUAV-v2: 더 큰 규모와 더 높은 충실도의 실내 비전-언어 UAV 내비게이션 벤치마킹",
-  "note": "사람의 말에 따라 실내를 안전하게 날아다니는 비행 로봇을 현실감 있게 훈련하고 평가하기가 어려워요. 연구진은 다양한 실내 공간을 정밀하게 재구성하고 실제 물리 법칙을 적용한 대규모 가상 환경과 새로운 평가 기준을 만들어 비행 제어의 한계를 확인했다고 해요."
+  "published": "2026-12-14T11:07:39+00:00",
+  "ko": "",
+  "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.19032",
-  "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+  "url": "https://arxiv.org/abs/2612.21978",
+  "title": "SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-11T18:59:17+00:00",
-  "ko": "시각 사고 행동 모델: 일반화 가능한 로봇 조작을 위한 비디오 파운데이션 모델 그라운딩",
-  "note": "영상을 보고 로봇이 팔을 움직이게 만드는 게 어려운 문제예요. 연구자들은 시각적인 생각을 중간 단계로 활용해 적은 데이터로도 로봇을 빠르고 정확하게 조종하는 데 성공했다고 해요."
+  "published": "2026-12-14T11:00:56+00:00",
+  "ko": "",
+  "note": ""
  },
  {
   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
