@@ -1,5 +1,14 @@
 [
  {
+  "id": "vu9CvitGsSI",
+  "title": "We Built an AI Garden Gnome with Gemini to Save Our Plants",
+  "channel": "Google Gemini",
+  "published": "2026-12-15T22:50:08+00:00",
+  "ko": "식물들을 구하기 위해 Gemini로 AI 정원 요정을 만들었습니다",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "UEAH--23bSs",
   "title": "⚡Multimodal snap decisions with Gemini Decision 2",
   "channel": "Google for Developers",
