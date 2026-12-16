@@ -1,5 +1,23 @@
 [
  {
+  "id": "4st44O1ybEc",
+  "title": "The new Gemini agent works across your Google apps to keep your whole day in one conversation 💬",
+  "channel": "Google Gemini",
+  "published": "2026-12-16T20:36:26+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "fUG4HaMqnek",
+  "title": "Introducing Gemini Live Duplex 1",
+  "channel": "Google for Developers",
+  "published": "2026-12-16T20:02:35+00:00",
+  "ko": "",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "a22ukUDFHgY",
   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
   "channel": "Google DeepMind",
@@ -109,10 +127,10 @@
  },
  {
   "id": "vu9CvitGsSI",
-  "title": "We Built an AI Garden Gnome with Gemini to Save Our Plants",
+  "title": "We Built an AI Garden Gnome to Save Our Plants",
   "channel": "Google Gemini",
   "published": "2026-12-15T22:50:08+00:00",
-  "ko": "식물들을 구하기 위해 Gemini로 AI 정원 요정을 만들었습니다",
+  "ko": "",
   "speaker": "",
   "musk": false
  },

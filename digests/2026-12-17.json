@@ -6,5 +6,21 @@
   "ko_title": "코그니션, 보안 스타트업 젤릭 인수",
   "summary": "AI 코딩 에이전트 데빈의 개발사인 코그니션이 젤릭을 인수하며 사이버 보안 역량을 강화하고 있다. 이번 인수는 최근 두 달 새 이뤄진 두 번째 보안 관련 인수합병이다.",
   "use": "소프트웨어 개발자와 기업은 AI 코딩 에이전트의 강화된 보안 기능을 활용해 안전하게 코드를 작성할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "original": "Google launches Titanium, its first dedicated frontier cyber model",
+  "source": "TechCrunch",
+  "ko_title": "구글, 최초의 전용 프론티어 사이버 모델 티타늄 출시",
+  "summary": "구글이 뛰어난 능력을 갖춘 자사의 첫 번째 전용 프론티어 사이버 모델을 선보였다. 이 모델은 연구원들이 핵심 시스템에서 제로데이 취약점을 발견하는 데 도움을 준 것으로 알려졌다.",
+  "use": "보안 연구원과 개발자가 시스템의 취약점을 분석하고 탐색하는 데 활용할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+  "original": "Muse arrives on Meta AI glasses in the US",
+  "source": "TechCrunch",
+  "ko_title": "미국 메타 AI 안경에 뮤즈 기능 탑재",
+  "summary": "이번 업그레이드를 통해 메타 AI 안경 착용자는 뮤즈의 연결된 앱과 서비스에 접근할 수 있게 된다. 또한 기기 간 대화를 이어가고 사용자 지정 호출어를 사용할 수 있다.",
+  "use": "메타 AI 안경 사용자가 다양한 기기와 앱을 연동하여 음성 대화와 서비스를 편리하게 이용하는 데 활용할 수 있다."
  }
 ]

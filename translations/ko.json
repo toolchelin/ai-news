@@ -259,6 +259,10 @@
   "ko": "에이전트 보안에 집중하는 사이버 보안 스타트업 사이라(Cyera), 10억 달러 투자 유치",
   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
  },
+ "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": {
+  "ko": "구글, 최초의 전용 프런티어 사이버 모델 '티타늄' 출시",
+  "title": "Google launches Titanium, its first dedicated frontier cyber model"
+ },
  "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/": {
   "ko": "구글, 10억 달러 규모의 FTC 합의 이후 학교에서 검색 내 AI 기능 끌 수 있게 허용 예정",
   "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
@@ -267,8 +271,20 @@
   "ko": "메타, 180억 달러 규모의 합의 이후 15분 휴식 알림을 포함한 청소년 보호 기능 추가",
   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
  },
+ "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": {
+  "ko": "미국 메타 AI 안경에 '뮤즈' 탑재",
+  "title": "Muse arrives on Meta AI glasses in the US"
+ },
+ "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": {
+  "ko": "전개되고 있는 젠슨 황 스캔들: 연대기",
+  "title": "The unfolding Jensen Huang scandal: a timeline"
+ },
  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": {
   "ko": "램프(Ramp), 30억 달러 투자 유치로 6개월 만에 기업 가치 거의 두 배로 증가",
   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise"
+ },
+ "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": {
+  "ko": "주(州) 검찰총장들, 프런티어 AI를 통제하는 데 새로운 법은 필요 없다고 밝혀",
+  "title": "State AGs say they don’t need new laws to rein in frontier AI"
  }
 }
