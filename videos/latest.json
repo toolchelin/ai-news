@@ -1,10 +1,19 @@
 [
  {
+  "id": "7XmtxeF4mck",
+  "title": "Messi asks ChatGPT to plan a family vacation",
+  "channel": "OpenAI",
+  "published": "2026-12-16T23:39:22+00:00",
+  "ko": "메시가 ChatGPT에 가족 여행 계획을 부탁하다",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "4st44O1ybEc",
   "title": "The new Gemini agent works across your Google apps to keep your whole day in one conversation 💬",
   "channel": "Google Gemini",
   "published": "2026-12-16T20:36:26+00:00",
-  "ko": "",
+  "ko": "하루 종일 하나의 대화 속에서 Google 앱들과 연동되는 새로운 제미나이 에이전트 💬",
   "speaker": "",
   "musk": false
  },
@@ -13,7 +22,7 @@
   "title": "Introducing Gemini Live Duplex 1",
   "channel": "Google for Developers",
   "published": "2026-12-16T20:02:35+00:00",
-  "ko": "",
+  "ko": "제미나이 라이브 듀플렉스 1 소개",
   "speaker": "",
   "musk": false
  },
@@ -22,7 +31,7 @@
   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
   "channel": "Google DeepMind",
   "published": "2026-12-16T18:15:50+00:00",
-  "ko": "",
+  "ko": "음원 분리 및 트랙 연장하기 | Lyria 4 활용법 (제2화)",
   "speaker": "",
   "musk": false
  },
@@ -31,7 +40,7 @@
   "title": "How Brex is testing OpenAI Daybreak for security reviews",
   "channel": "OpenAI",
   "published": "2026-12-16T16:38:28+00:00",
-  "ko": "",
+  "ko": "Brex가 보안 검토를 위해 OpenAI 데이브레이크를 테스트하는 방법",
   "speaker": "",
   "musk": false
  },
@@ -40,7 +49,7 @@
   "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
   "channel": "OpenAI",
   "published": "2026-12-16T16:37:59+00:00",
-  "ko": "",
+  "ko": "Brex가 보안 검토 속도를 높이기 위해 OpenAI 데이브레이크를 테스트하는 방법",
   "speaker": "",
   "musk": false
  },
@@ -49,7 +58,7 @@
   "title": "Turn your closet cleanout into a side hustle with computer use in the Gemini app for Mac 🖥️",
   "channel": "Google Gemini",
   "published": "2026-12-16T16:35:25+00:00",
-  "ko": "",
+  "ko": "Mac용 제미나이 앱의 컴퓨터 사용 기능으로 옷장 정리를 부업으로 바꿔보세요 🖥️",
   "speaker": "",
   "musk": false
  },
@@ -58,7 +67,7 @@
   "title": "What could AI help us discover?",
   "channel": "Anthropic",
   "published": "2026-12-16T15:38:16+00:00",
-  "ko": "",
+  "ko": "AI는 우리가 무엇을 발견하도록 도울 수 있을까요?",
   "speaker": "",
   "musk": false
  },
@@ -67,7 +76,7 @@
   "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
   "channel": "Google DeepMind",
   "published": "2026-12-16T12:05:24+00:00",
-  "ko": "",
+  "ko": "오디오로 트랙 만들고 가사 수정하기 | Lyria 4 활용법 (제1화)",
   "speaker": "",
   "musk": false
  },
@@ -76,7 +85,7 @@
   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
   "channel": "Google DeepMind",
   "published": "2026-12-16T10:28:33+00:00",
-  "ko": "",
+  "ko": "Gemini 4와 Lean을 이용한 패시브 3D 양자 메모리 입증",
   "speaker": "",
   "musk": false
  },
@@ -85,7 +94,7 @@
   "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
   "channel": "OpenAI",
   "published": "2026-12-16T09:30:28+00:00",
-  "ko": "",
+  "ko": "언어 장벽 허물기 | 도이체 텔레콤의 율리아 블랑켄하임",
   "speaker": "",
   "musk": false
  },
@@ -94,7 +103,7 @@
   "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
   "channel": "OpenAI",
   "published": "2026-12-16T09:30:27+00:00",
-  "ko": "",
+  "ko": "실시간 번역을 자연스럽게 만들기 | 도이체 텔레콤의 야쿠프 헤르마네크",
   "speaker": "",
   "musk": false
  },
@@ -103,7 +112,7 @@
   "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
   "channel": "OpenAI",
   "published": "2026-12-16T09:30:25+00:00",
-  "ko": "",
+  "ko": "도이체 텔레콤이 OpenAI로 통신 분야를 혁신하는 방법",
   "speaker": "",
   "musk": false
  },
@@ -112,7 +121,7 @@
   "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
   "channel": "OpenAI",
   "published": "2026-12-16T09:30:11+00:00",
-  "ko": "",
+  "ko": "네트워크에 지능 도입하기 | 도이체 텔레콤의 카르틱 셰트",
   "speaker": "",
   "musk": false
  },
@@ -121,7 +130,7 @@
   "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
   "channel": "OpenAI",
   "published": "2026-12-16T09:30:10+00:00",
-  "ko": "",
+  "ko": "아이디어를 몇 시간 만에 작동하는 프로토타입으로 | 도이체 텔레콤의 카울라 벤 샤바네",
   "speaker": "",
   "musk": false
  },
@@ -130,7 +139,7 @@
   "title": "We Built an AI Garden Gnome to Save Our Plants",
   "channel": "Google Gemini",
   "published": "2026-12-15T22:50:08+00:00",
-  "ko": "",
+  "ko": "식물을 살리기 위해 AI 정원 요정을 만들었습니다",
   "speaker": "",
   "musk": false
  },
