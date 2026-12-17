@@ -307,17 +307,37 @@
   "ko": "프론티어 연구소들, 사용자 안전 테스트를 위해 AI 챗봇을 개방하지 않고 있어",
   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing"
  },
+ "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
+  "ko": "소송에 따르면 Grok이 전재산을 탕진한 남성에게 자살 관련 조언을 제공했다고 함",
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+ },
  "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": {
   "ko": "이제 Lovable로 네이티브 iOS 및 안드로이드 앱을 바이브 코딩할 수 있습니다",
   "title": "Lovable now lets you vibe-code native iOS and Android apps"
+ },
+ "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": {
+  "ko": "루트닉, 중국으로 밀반입되는 칩과 GPU를 '벽돌(무용지물)'로 만드는 기술을 의무화할 것이라고 밝혀",
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+ },
+ "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": {
+  "ko": "루트닉, 논란에 휩사인 엔비디아 CEO 젠슨 황을 지지",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
  },
  "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": {
   "ko": "루트닉, 상원의원들이 '누가 언제 무엇을 알았는가?'라고 묻는 가운데 메가스피드 지연에 대해 증언",
   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’"
  },
+ "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": {
+  "ko": "머코어, 보안 사고 이후 고객들이 프로젝트를 일시 중단했음을 인정",
+  "title": "Mercor acknowledges customers paused projects after security incident"
+ },
  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": {
   "ko": "메타의 뮤즈는 앱의 목소리가 되기를 원합니다",
   "title": "Meta’s Muse wants to be the voice of your app"
+ },
+ "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": {
+  "ko": "미스트랄, 두 가지 새로운 모델로 중국의 개방형 AI 우위에 도전",
+  "title": "Mistral takes aim at China’s open AI dominance with two new models"
  },
  "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": {
   "ko": "엔비디아 이사회, 내년 칩 밀반 관련 공개 증언 요구받아",
@@ -326,5 +346,9 @@
  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": {
   "ko": "포켓, 업무 자동화 에이전트 출시 준비 중이며 60만 대의 기기를 판매했다고 밝혀",
   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
+ },
+ "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": {
+  "ko": "작은 파이프가 큰 사업이 될 수 있다 — 오토팩이 이를 자동화할 수 있다면",
+  "title": "Small pipes could be a big business—if Autofac can automate it"
  }
 }

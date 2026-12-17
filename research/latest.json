@@ -549,6 +549,15 @@
   "note": "우주 로봇을 지상에서 미리 시험해보려면 바닥이 아주 평평하고 마찰이 없는 환경이 필요하지만 비용이 많이 들어요. 연구자들은 움직이는 기저 장치에 수평 조절 장치를 달아 기존보다 훨씬 빠르게 수평을 맞출 수 있음을 확인했어요."
  },
  {
+  "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+  "title": "To adapt an AI model to a small device, keep its training notes concise",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-17T21:00:00+00:00",
+  "ko": "AI 모델을 소형 기기에 맞추려면 학습 노트를 간결하게 유지하세요",
+  "note": ""
+ },
+ {
   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
   "group": "campus",
@@ -637,23 +646,5 @@
   "published": "2026-12-07T14:00:00+00:00",
   "ko": "AI가 존재하는 세상에서 과학자란 무엇을 의미하는가?",
   "note": "노벨상을 받은 데미스 하사비스는 새로운 가설을 떠올리는 일이 주어진 문제를 푸는 것보다 훨씬 어려울 때가 많고, 실험 결과를 검증할 땐 사람의 전문성이 필요할 거라고 말했어요. AI가 너무 빨리 퍼지는 건 걱정하면서도, 판이 바뀌면 큰 기회가 생긴다고 봤어요."
- },
- {
-  "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-  "title": "Could AI be used to predict pregnancy complications?",
-  "group": "campus",
-  "source": "MIT News",
-  "published": "2026-12-03T22:00:00+00:00",
-  "ko": "AI를 사용하여 임신 합병증을 예측할 수 있을까?",
-  "note": ""
- },
- {
-  "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-  "title": "Seeing the future with enterprise AI",
-  "group": "campus",
-  "source": "MIT News",
-  "published": "2026-12-03T21:35:00+00:00",
-  "ko": "엔터프라이즈 AI로 미래를 보다",
-  "note": ""
  }
 ]

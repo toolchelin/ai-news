@@ -1,5 +1,32 @@
 [
  {
+  "id": "ATvEGA9jpeM",
+  "title": "Calling your dot from Apple CarPlay",
+  "channel": "OpenAI",
+  "published": "2026-12-17T20:13:07+00:00",
+  "ko": "애플 카플레이에서 도트 호출하기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "Qk0JZ5ca6oU",
+  "title": "How to make better 3D apps with Gemini and Nano Banana",
+  "channel": "Google for Developers",
+  "published": "2026-12-17T20:00:13+00:00",
+  "ko": "Gemini와 Nano Banana로 더 나은 3D 앱을 만드는 방법",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "o1vioPQWAog",
+  "title": "How the new Gemini agent keeps up with your day all in one chat, whether you're typing or talking 💬",
+  "channel": "Google Gemini",
+  "published": "2026-12-17T18:59:56+00:00",
+  "ko": "타이핑을 하든 대화를 하든, 새로운 Gemini 에이전트가 하나의 채팅 안에서 하루 종일 일정을 따라잡는 방법",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "l3FJZzTTXl0",
   "title": "A look back at AI in 2026 with Hannah Fry",
   "channel": "Google DeepMind",
