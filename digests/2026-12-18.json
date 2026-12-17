@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "original": "Lovable now lets you vibe-code native iOS and Android apps",
+  "source": "TechCrunch",
+  "ko_title": "Lovable, 네이티브 iOS 및 안드로이드 앱 개발 기능 지원",
+  "summary": "AI 앱 빌더가 웹 앱을 넘어 사용자가 네이티브 모바일 앱을 만들고 테스트하여 양대 앱스토어에 제출할 수 있도록 돕는다. 모바일 환경까지 아우르는 확장성을 제공하여 앱 개발의 편의성을 높였다.",
+  "use": "모바일 앱을 직접 제작하고 앱스토어에 출시하려는 개발자와 창업자가 유용하게 활용할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "original": "Claude will now let you trigger tasks and write emails by voice",
+  "source": "TechCrunch",
+  "ko_title": "클로드, 음성을 통한 작업 실행 및 실시간 번역 기능 도입",
+  "summary": "클로드가 음성으로 태스크를 트리거하고 이메일을 작성할 수 있는 기능을 제공한다. 또한 다른 사람과의 대화를 실시간으로 번역하는 기능도 함께 지원한다.",
+  "use": "음성 명령으로 업무를 처리하고 실시간 번역이 필요한 사용자가 활용할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "original": "Meta’s Muse wants to be the voice of your app",
+  "source": "TechCrunch",
+  "ko_title": "메타, 음성 상호작용 모델 'Muse' 개발자 공개",
+  "summary": "뮤즈의 음성 상호작용을 구동하는 동일한 모델이 이제 개발자들에게 제공된다. 이를 통해 다양한 애플리케이션에 자연스러운 음성 기능을 통합할 수 있게 되었다.",
+  "use": "애플리케이션에 음성 상호작용 기능을 구축하려는 개발자가 활용할 수 있다."
+ }
+]

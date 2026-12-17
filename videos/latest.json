@@ -1,5 +1,59 @@
 [
  {
+  "id": "l3FJZzTTXl0",
+  "title": "A look back at AI in 2026 with Hannah Fry",
+  "channel": "Google DeepMind",
+  "published": "2026-12-17T18:00:28+00:00",
+  "ko": "한나 프라이와 함께 돌아보는 2026년의 AI",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "OdtnEOckO10",
+  "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+  "channel": "OpenAI",
+  "published": "2026-12-17T18:00:11+00:00",
+  "ko": "코드래빗이 수천 개의 풀 리퀘스트에서 GPT-6.3 아스트라를 테스트한 방법",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "mY9lemOtqmU",
+  "title": "The latest from our biology team",
+  "channel": "Anthropic",
+  "published": "2026-12-17T17:24:23+00:00",
+  "ko": "생물학 팀의 최신 소식",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "LouMWXf4ZwQ",
+  "title": "Dario Amodei; Cocaine Wars; The Louvre Lift | 60 Minutes Full Broadcast",
+  "channel": "60 Minutes",
+  "published": "2026-12-17T17:13:04+00:00",
+  "ko": "다리오 아모데이; 코카인 전쟁; 루브르 박물관 엘리베이터 | 60 미닛 전체 방송",
+  "speaker": "다리오 아모데이",
+  "musk": false
+ },
+ {
+  "id": "1tyywaRhWck",
+  "title": "Introducing Claude Conjectures",
+  "channel": "Anthropic",
+  "published": "2026-12-17T17:12:59+00:00",
+  "ko": "클로드 컨젝처스 소개",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "HXUYBLMT4K8",
+  "title": "This AI Gnome Emails Us",
+  "channel": "Google Gemini",
+  "published": "2026-12-17T15:40:50+00:00",
+  "ko": "이 AI 그놈은 우리에게 이메일을 보낸다",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "aCTQE97erXo",
   "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
   "channel": "Google DeepMind",
