@@ -1,10 +1,19 @@
 [
  {
+  "id": "orzfno7-BBo",
+  "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+  "channel": "OpenAI",
+  "published": "2026-12-17T09:09:39+00:00",
+  "ko": "PerfectTed가 ChatGPT와 Codex를 통해 AI를 모든 이의 무기로 만드는 방법",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "UOM938uBhm0",
   "title": "How MIXI uses Codex to test games and help employees build software",
   "channel": "OpenAI",
   "published": "2026-12-17T04:55:00+00:00",
-  "ko": "",
+  "ko": "MIXI가 Codex를 사용하여 게임을 테스트하고 임직원의 소프트웨어 개발을 돕는 방법",
   "speaker": "",
   "musk": false
  },
