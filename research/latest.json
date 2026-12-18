@@ -549,6 +549,15 @@
   "note": "자율주행 레이싱에서 가장 빠른 기록을 실시간으로 내는 것은 계산량이 많아 어려워요. 저자들이 고안한 제어 방식은 주행 궤도의 반복적인 특징을 이용해 실시간으로 안정적인 경주가 가능함을 보여주었다고 해요."
  },
  {
+  "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+  "title": "Concerto Biosciences is tapping into the power of microbial communities",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-18T16:00:00+00:00",
+  "ko": "콘체르토 바이오사이언스가 미생물 군집의 힘을 활용하고 있다",
+  "note": ""
+ },
+ {
   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
   "title": "To adapt an AI model to a small device, keep its training notes concise",
   "group": "campus",
