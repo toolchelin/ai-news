@@ -6,5 +6,13 @@
   "ko_title": "ChatGPT에 실시간 비디오 채팅 기능 추가",
   "summary": "오픈에이아이(OpenAI)가 챗지피티에 실시간 비디오 채팅 기능을 추가했다. 사용자는 휴대폰 카메라를 통해 주변의 모습을 보여주고 그에 대한 답변을 실시간으로 받을 수 있다.",
   "use": "AI 도구를 활용해 주변 사물이나 상황에 대한 즉각적인 시각적 피드백과 답변을 얻고자 하는 사용자가 유용하게 활용할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "original": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "source": "TechCrunch",
+  "ko_title": "EFF, 구글 검색 내 AI 요약 제거 브라우저 확장 프로그램 출시",
+  "summary": "디지털 권익 단체 EFF가 구글과 빙 검색 결과에서 인공지능 생성 요약을 제거하는 무료 브라우저 확장 프로그램을 공개했습니다. 또한 구글을 향해 모든 사용자가 검색에서 인공지능 기능을 끌 수 있는 옵션을 제공할 것을 촉구했습니다.",
+  "use": "검색 결과에서 인공지능 요약을 제외하고 깔끔한 웹 검색 결과를 보고 싶은 일반 사용자가 유용하게 활용할 수 있습니다."
  }
 ]
