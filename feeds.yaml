@@ -6,6 +6,9 @@ sources:
   # 일론 머스크 관련 기사. 같은 매체·같은 조건이라 이름을 같게 둔다(겹치는 글은 한 번만 남는다)
   - {name: TechCrunch, url: "https://techcrunch.com/tag/elon-musk/feed/", category: news, lang: en, publish: true, terms: "https://techcrunch.com/rss-terms-of-use/", checked: "2026-12-10"}
   - {name: TechCrunch, url: "https://techcrunch.com/tag/xai/feed/", category: news, lang: en, publish: true, terms: "https://techcrunch.com/rss-terms-of-use/", checked: "2026-12-10"}
+  # CC BY-ND: 출처 표시·원문 링크, 글을 고치지 않음, 발췌·링크 허용, 전체를 체계적으로 재게시하는 것은 금지(AI 주제 글의 제목과 링크만 싣는다).
+  # 번역은 파생물이라 저자 승인이 필요하다는 조항이 있다. 번역 제목 표시는 확인이 필요하다. 법률 자문 아님.
+  - {name: The Conversation, url: "https://theconversation.com/us/topics/artificial-intelligence-ai-90/articles.atom", category: news, lang: en, publish: true, terms: "https://theconversation.com/us/republishing-guidelines", checked: "2026-12-19"}
   # RSS 재게시 규정 없음(자동 추출·배포 제한 일반 조항 있음)
   - {name: OpenAI, url: "https://openai.com/news/rss.xml", category: official, lang: en, publish: false, terms: "https://openai.com/policies/terms-of-use/", checked: "2026-12-10"}
   # RSS 전용 규정 없음
