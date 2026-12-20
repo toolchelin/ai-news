@@ -9,6 +9,7 @@ import shutil
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 from jinja2 import Environment, FileSystemLoader
@@ -132,6 +133,32 @@ def featured_research(root, groups):
     titles = config.get("reel_titles")
     titles = titles if isinstance(titles, dict) else {}
     return [{**rows[url], "reel_title": titles.get(url, "")} for url in config.get("featured") or [] if url in rows]
+
+
+OWN_HOSTS = {"youtube": ("youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"), "shorts": ("youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"),
+             "reel": ("instagram.com", "www.instagram.com")}
+OWN_LABELS = {"youtube": "유튜브에서 보기", "shorts": "쇼츠로 보기", "reel": "인스타 릴스로 보기"}
+
+
+def own_videos(root, limit=6):
+    """mine.yaml 의 직접 올린 영상. 허용한 사이트의 https 주소만 담는다."""
+    path = root / "mine.yaml"
+    if not path.exists():
+        return []
+    rows = []
+    for entry in (load_yaml(path) or {}).get("items") or []:
+        title = str(entry.get("title") or "").strip()
+        links = []
+        for key in ("youtube", "shorts", "reel"):
+            url = str(entry.get(key) or "").strip()
+            if url:
+                parts = urlsplit(url)
+                if parts.scheme != "https" or (parts.hostname or "").lower() not in OWN_HOSTS[key]:
+                    raise ValueError(f"mine.yaml: {key} 주소가 올바르지 않음: {url}")
+                links.append({"url": url, "label": OWN_LABELS[key]})
+        if title and links:
+            rows.append({"title": title, "note": str(entry.get("note") or "").strip(), "links": links})
+    return rows[:limit]
 
 
 def home_extras(days, picks, research, limit=5):
@@ -323,7 +350,7 @@ def build(root, output, drafts=False, now=None):
     reels = featured_research(root, research)[:3] if research else []
     days = by_day(recent, digests)
     target.write_text(
-        template.render(**shared, month=None, picks=picks, days=days, reels=reels, **home_extras(days, picks, research)),
+        template.render(**shared, month=None, picks=picks, days=days, reels=reels, mine=own_videos(root), **home_extras(days, picks, research)),
         encoding="utf-8",
     )
     return target

@@ -57,6 +57,21 @@
     </div>
   </section>
   {% endif %}
+  {% if mine %}
+  <section class="reels" aria-labelledby="mine">
+    <h2 id="mine">🎬 툴슐랭이 올린 영상</h2>
+    <div class="cards">
+    {% for row in mine %}
+    <article class="pick">
+      <h3>{{ row.title }}</h3>
+      {% if row.note %}<p class="summary">{{ row.note }}</p>{% endif %}
+      <p>{% for link in row.links %}<a class="source-link" href="{{ link.url }}" rel="noopener">{{ link.label }} →</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    </article>
+    {% endfor %}
+    </div>
+    <p class="muted note">캐릭터와 음성은 AI로 만들었어요. 영상 속 연출 장면은 개념 그림이에요.</p>
+  </section>
+  {% endif %}
   {% if reels %}
   <section class="reels" aria-labelledby="reels">
     <h2 id="reels">📌 릴스에서 본 이야기</h2>

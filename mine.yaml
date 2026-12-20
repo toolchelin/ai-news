@@ -1,0 +1,23 @@
+﻿# 툴슐랭이 직접 올린 영상. 첫 화면 '🎬 툴슐랭이 올린 영상'에 위에 있는 것부터 6개까지 보여 준다(새 영상은 맨 위에 추가).
+# 비워 두면 칸이 보이지 않는다. 주소는 유튜브(youtube.com, youtu.be)와 인스타그램(instagram.com)만 허용한다.
+# 항목마다: title(필수), note(한 줄 설명), youtube(긴 영상), shorts(유튜브 쇼츠), reel(인스타 릴스) 중 주소는 하나 이상.
+# 올린 영상 목록은 채널 피드(https://www.youtube.com/feeds/videos.xml?channel_id=UCgcrNPOuG_fc18zfw5bGwug)에서 확인한다.
+items:
+  - title: "AI 해킹, 정말 더 위험해졌을까?"
+    note: "올스테이트 사고와 CISA 경보, 그리고 오늘 할 수 있는 보안 수칙 5가지."
+    youtube: https://www.youtube.com/watch?v=a2AjRvzkNjw
+    shorts: https://www.youtube.com/shorts/ulhvUZDCavY
+  - title: "ChatGPT vs Claude vs Gemini, 똑같은 업무를 27번 시켜봤습니다"
+    youtube: https://www.youtube.com/watch?v=lv5Jd8UKfL0
+  - title: "GPT가 추천한 논문 링크를 눌렀더니 전혀 다른 논문이 나왔어요"
+    shorts: https://www.youtube.com/shorts/wvlSxGLLwak
+  - title: "구글 제미나이 에이전트, 메일·일정까지 대신 해준다고?"
+    shorts: https://www.youtube.com/shorts/C03ap-7W75Q
+  - title: "사람들은 왜 AI 데이터센터를 싫어할까?"
+    youtube: https://www.youtube.com/watch?v=ieban3vWJFQ
+  - title: "하사비스가 말한 AI 시대의 위험과 기회 5분 정리"
+    youtube: https://www.youtube.com/watch?v=WQ4CWV2WARM
+  - title: "1936년에 쓴 소설이 AI 의심 63.6%? 툴슐랭 검증단 EP.01"
+    shorts: https://www.youtube.com/shorts/29oooxI9Qc0
+  - title: "이 영상, 거꾸로 튼 걸까요? AI의 컨닝 힌트"
+    shorts: https://www.youtube.com/shorts/ttdz5oTsi8Y
