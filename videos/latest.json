@@ -1,5 +1,23 @@
 [
  {
+  "id": "Ghu6Od2nCuA",
+  "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+  "channel": "Lex Fridman",
+  "published": "2026-12-20T21:24:17+00:00",
+  "ko": "Anthropic, Claude, Claude Code, AI 에이전트와 프로그래밍의 미래 | 렉스 프리드먼 팟캐스트 #507",
+  "speaker": "보리스 체르니",
+  "musk": false
+ },
+ {
+  "id": "OA4coY6IbQ4",
+  "title": "Introducing Skydive",
+  "channel": "OpenAI",
+  "published": "2026-12-20T19:55:19+00:00",
+  "ko": "Skydive 소개",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "rULRmRt6UT0",
   "title": "GPT-6.3 Astra for Developers",
   "channel": "OpenAI",
