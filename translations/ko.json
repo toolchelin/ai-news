@@ -419,9 +419,21 @@
   "ko": "이렌딜, 오픈소스 에이전틱 운영체제 파이 로밍 출시",
   "title": "Earendil releases Pi Roam, an open source agentic operating system"
  },
+ "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+  "ko": "구글, AI 검색과 트래픽 감소에 관한 삭제된 블로그 게시물에 대해 '편집상의 실수' 탓으로 돌리다",
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
+ },
+ "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": {
+  "ko": "마이크로소프트 CEO, 사이버 보안 위기를 초래하고 이를 통해 수익을 올리는 AI 연구소들을 맹비난하다",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it"
+ },
+ "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": {
+  "ko": "오픈AI, 사이버 보안 전문가들을 위해 자사 모델의 제한을 완화하다",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros"
+ },
  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": {
-  "ko": "오픈에이아이는 '퍼플렉시티'가 AI의 속도 제한에 도움이 될 수 있다고 생각하지만, 연구원들은 사각지대를 본다",
-  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots"
+  "ko": "오픈AI는 '퍼플렉시티'가 AI의 속도 제한을 두는 데 도움이 될 수 있다고 보지만, 연구원들은 일부 사각지대를 지적한다",
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots"
  },
  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
   "ko": "오픈에이아이, 미출시 고성능 AI 모델인 GPT-Ada를 위한 파트너를 모색 중",
