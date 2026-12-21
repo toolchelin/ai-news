@@ -1,10 +1,64 @@
 [
  {
+  "id": "Q1ZCj4CJ8-o",
+  "title": "How Qodo uses GPT-6 to improve AI code review",
+  "channel": "OpenAI",
+  "published": "2026-12-21T19:00:34+00:00",
+  "ko": "Qodo가 GPT-6를 사용하여 AI 코드리뷰를 개선하는 방법",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "xEXg5UPsouw",
+  "title": "Last One Out | A Skydive Holiday Short",
+  "channel": "OpenAI",
+  "published": "2026-12-21T17:25:22+00:00",
+  "ko": "마지막 탈출자 | 스카이다이빙 휴가 단편",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "53M1MRb08bw",
+  "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+  "channel": "Google for Developers",
+  "published": "2026-12-21T17:00:07+00:00",
+  "ko": "젠 잼(Gen Jam) 제작기: 제미나이로 음악적 추론 테스트하기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "Fe1KhJWR-UI",
+  "title": "The future of game development",
+  "channel": "OpenAI",
+  "published": "2026-12-21T14:12:43+00:00",
+  "ko": "게임 개발의 미래",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "X4SyCMN4P8Y",
+  "title": "How physicists are using GPT-Ada",
+  "channel": "OpenAI",
+  "published": "2026-12-21T14:12:19+00:00",
+  "ko": "물리학자들이 GPT-Ada를 활용하는 방식",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "k6k-l4MAPCg",
+  "title": "Introducing OpenAI Voyager",
+  "channel": "OpenAI",
+  "published": "2026-12-21T14:10:11+00:00",
+  "ko": "오픈에이아이 보이저(OpenAI Voyager) 소개",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "Ghu6Od2nCuA",
-  "title": "Future of Coding, AI & Claude with Anthropic Engineering Team | Lex Fridman Podcast #507",
+  "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
   "channel": "Lex Fridman",
   "published": "2026-12-20T21:24:17+00:00",
-  "ko": "앤스로픽 엔지니어링 팀과 함께하는 코딩, AI, 그리고 Claude의 미래 | 렉스 프리드먼 팟캐스트 #507",
+  "ko": "AI와 프로그래밍의 미래: 앤스로픽, 클로드, 클로드 코드, 그리고 AI 에이전트 | 렉스 프리드먼 팟캐스트 #507",
   "speaker": "보리스 체르니",
   "musk": false
  },
