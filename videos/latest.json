@@ -1,5 +1,32 @@
 [
  {
+  "id": "XBz1yGo2NH4",
+  "title": "What happens when writing code gets easy?",
+  "channel": "OpenAI",
+  "published": "2026-12-22T19:00:30+00:00",
+  "ko": "코딩이 쉬워지면 어떤 일이 벌어질까?",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "BbdH267cKow",
+  "title": "The best gift this season: a holiday invite that keeps up with your last-minute changes 🎁",
+  "channel": "Google Gemini",
+  "published": "2026-12-22T18:44:36+00:00",
+  "ko": "이번 시즌 최고의 선물: 마지막 순간의 변경 사항을 따라잡는 홀리데이 초대장 🎁",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "tEteIRs6ma8",
+  "title": "What's new in Nano Banana 3",
+  "channel": "Google for Developers",
+  "published": "2026-12-22T17:00:15+00:00",
+  "ko": "나노 바나나 3의 새로운 기능",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "OPCnNlEWd3o",
   "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
   "channel": "Google for Developers",
