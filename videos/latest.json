@@ -1,5 +1,41 @@
 [
  {
+  "id": "FFOl3i-KxJU",
+  "title": "Watch SpaceX Make Historic Double Catch of Starship Rocket | WSJ News",
+  "channel": "WSJ News",
+  "published": "2026-12-22T21:40:43+00:00",
+  "ko": "스페이스X의 스타십 로켓 역사적인 더블 캐치 현장 시청 | WSJ 뉴스",
+  "speaker": "",
+  "musk": true
+ },
+ {
+  "id": "Ja10jidCRf8",
+  "title": "Create live music videos with Skydive",
+  "channel": "OpenAI",
+  "published": "2026-12-22T21:00:18+00:00",
+  "ko": "스카이다이브로 라이브 뮤직 비디오 만들기",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "LTjFyjJPhA0",
+  "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+  "channel": "OpenAI",
+  "published": "2026-12-22T19:48:07+00:00",
+  "ko": "헤비아, GPT-6.3 아스트라로 40% 더 적은 단계에서 동일한 결과 도출",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "3Zat8CbqKqw",
+  "title": "What's new in ChatGPT for Financial Services",
+  "channel": "OpenAI",
+  "published": "2026-12-22T19:47:14+00:00",
+  "ko": "금융 서비스를 위한 챗GPT의 새로운 기능",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "XBz1yGo2NH4",
   "title": "What happens when writing code gets easy?",
   "channel": "OpenAI",
@@ -118,10 +154,10 @@
  },
  {
   "id": "Ghu6Od2nCuA",
-  "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
+  "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
   "channel": "Lex Fridman",
   "published": "2026-12-20T21:24:17+00:00",
-  "ko": "프로그래밍의 미래, 인공지능, 앤스로픽, 클로드 및 클로드 코드 | 렉스 프리드먼 팟캐스트 #507",
+  "ko": "AI와 프로그래밍의 미래: 앤스로픽, 클로드, 클로드 코드, 그리고 AI 에이전트 | 렉스 프리드먼 팟캐스트 #507",
   "speaker": "보리스 체르니",
   "musk": false
  },
