@@ -1,5 +1,68 @@
 [
  {
+  "url": "https://arxiv.org/abs/2612.35509",
+  "title": "Signals and Limits of Black-Box Text Watermark Detection",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-21T18:58:36+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35473",
+  "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-21T18:49:04+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35459",
+  "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-21T18:45:44+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35428",
+  "title": "Intellect-4",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-21T18:33:03+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35420",
+  "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-21T18:29:26+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35406",
+  "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-21T18:22:07+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.35340",
+  "title": "SightFirst: When Reasoning Amplifies Visual Sycophancy",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-21T17:52:11+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
   "url": "https://arxiv.org/abs/2612.35336",
   "title": "Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres",
   "group": "lang",
@@ -41,69 +104,6 @@
   "group": "lang",
   "source": "arXiv",
   "published": "2026-12-21T17:20:44+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.35209",
-  "title": "\"Should I Follow My Heart or Focus on My Career?\": Identity Disclosure Shapes Sycophancy in LLM Personal Advice",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-21T16:57:16+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.35199",
-  "title": "When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact Verification",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-21T16:53:43+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.35160",
-  "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-21T16:35:26+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.35151",
-  "title": "Contrastive Self-Distillation from User Feedback",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-21T16:33:39+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.35149",
-  "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-21T16:32:31+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.35119",
-  "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-21T16:21:22+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.35102",
-  "title": "Post-Training Loops Work in Hybrid LLMs",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-21T16:08:15+00:00",
   "ko": "",
   "note": ""
  },
