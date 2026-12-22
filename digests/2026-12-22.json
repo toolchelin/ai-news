@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "original": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "source": "TechCrunch",
+  "ko_title": "앤스로픽, 향상된 3D 기술을 탑재한 새로운 Sonnet 및 Opus 모델 출시",
+  "summary": "앤스로픽이 향상된 3D 기술을 갖춘 새로운 Sonnet 및 Opus 모델을 공개했다. 두 모델 모두 기존과 동일한 가격으로 제공된다.",
+  "use": "3D 관련 작업 능력이 향상된 AI 모델을 활용해 복잡한 개발 및 디자인 작업을 수행하려는 개발자와 디자이너가 사용할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "original": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "source": "TechCrunch",
+  "ko_title": "오픈에이아이, 사이버 보안 전문가를 위해 모델 제한 완화",
+  "summary": "오픈에이아이가 기업들의 불만에 대응하여 방어자들이 시스템을 더 빠르게 패치할 수 있도록 설계된 새로운 사이버 보안 모델을 출시했다. 이를 통해 보안 전문가들은 모델의 제한이 완화된 환경에서 업무를 수행할 수 있게 되었다.",
+  "use": "시스템을 신속하게 진단하고 보안 패치를 적용하려는 사이버 보안 전문가가 활용할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "original": "Proton takes on Google Translate with a privacy-focused translation service",
+  "source": "TechCrunch",
+  "ko_title": "프로톤, 프라이버시를 강조한 AI 번역 서비스 출시",
+  "summary": "프로톤이 사용자 콘텐츠를 저장하거나 AI 모델 학습에 사용하지 않는 프라이버시 중심의 번역 서비스를 선보였다. 이 AI 기반 서비스는 75개 언어에 걸쳐 텍스트, 이미지, 문서를 번역한다.",
+  "use": "개인 정보를 보호하면서 문서와 이미지를 다양한 언어로 번역하고자 하는 사용자가 활용할 수 있습니다."
+ }
+]

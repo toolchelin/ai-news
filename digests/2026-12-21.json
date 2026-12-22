@@ -6,5 +6,13 @@
   "ko_title": "수학계에 불어닥친 AI 혁명과 과부하",
   "summary": "AI 기술의 발전으로 수학계는 압도적인 양의 새로운 발견들을 마주하게 되었습니다. 이로 인해 연구자들은 쏟아지는 방대한 양의 AI 기반 발견들을 처리하느라 큰 부담을 겪고 있습니다.",
   "use": "수학 연구원들이 새로운 AI 기반 발견들을 분석하고 검증하는 과정에서 활용할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "original": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "source": "TechCrunch",
+  "ko_title": "인스틱트 AI 에이전트, 아마존 쇼핑 기능 연동",
+  "summary": "인스틱트와 아마존이 협력하여 AI 에이전트를 통한 커머스 기능을 선보였습니다. 다만 결제 단계에서는 알렉사를 거쳐야 하는 방식으로 작동합니다.",
+  "use": "쇼핑 자동화를 연구하는 개발자나 AI 에이전트 활용에 관심 있는 사용자가 쇼핑 기능 연동 방식을 참고하는 데 유용합니다."
  }
 ]

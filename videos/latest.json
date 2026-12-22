@@ -1,5 +1,23 @@
 [
  {
+  "id": "OPCnNlEWd3o",
+  "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+  "channel": "Google for Developers",
+  "published": "2026-12-22T00:00:31+00:00",
+  "ko": "방어자를 위한 새로운 사이버 보안 모델, 제미니 티타늄 소개",
+  "speaker": "",
+  "musk": false
+ },
+ {
+  "id": "ukNfAUCEX3k",
+  "title": "SpaceX Launches Starship and Catches Rocket Booster | WSJ News",
+  "channel": "WSJ News",
+  "published": "2026-12-21T23:09:08+00:00",
+  "ko": "스페이스X, 스타십 발사 및 로켓 부스터 회수 성공 | WSJ 뉴스",
+  "speaker": "",
+  "musk": true
+ },
+ {
   "id": "5XWz8Q2nm14",
   "title": "Create holiday cards, custom ornaments, and ugly sweaters, all in a few taps.",
   "channel": "Google Gemini",
@@ -136,10 +154,10 @@
  },
  {
   "id": "2Lx_Bgd7ILo",
-  "title": "What’s new with GPT-6.3 Astra?",
+  "title": "GPT-6.3 Astra explained for beginners",
   "channel": "OpenAI",
   "published": "2026-12-18T23:37:19+00:00",
-  "ko": "GPT-6.3 아스트라(Astra)의 새로운 기능은 무엇인가요?",
+  "ko": "초보자를 위한 GPT-6.3 아스트라 설명",
   "speaker": "",
   "musk": false
  },
