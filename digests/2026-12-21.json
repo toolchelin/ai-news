@@ -14,5 +14,13 @@
   "ko_title": "인스틱트 AI 에이전트, 아마존 쇼핑 기능 연동",
   "summary": "인스틱트와 아마존이 협력하여 AI 에이전트를 통한 커머스 기능을 선보였습니다. 다만 결제 단계에서는 알렉사를 거쳐야 하는 방식으로 작동합니다.",
   "use": "쇼핑 자동화를 연구하는 개발자나 AI 에이전트 활용에 관심 있는 사용자가 쇼핑 기능 연동 방식을 참고하는 데 유용합니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "original": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+  "source": "TechCrunch",
+  "ko_title": "첨단 AI 모델 성능 측정을 위한 퍼플렉시티 활용 연구",
+  "summary": "퍼플렉시티는 최첨단 인공지능 모델의 능력을 정확하게 측정할 수 있는 새로운 방법을 제공합니다. 하지만 연구자들은 이 방식에 일부 맹점이 존재한다고 지적합니다.",
+  "use": "AI 모델의 성능과 능력을 정확하게 평가하고자 하는 연구자와 개발자가 활용할 수 있습니다."
  }
 ]
