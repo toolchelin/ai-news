@@ -6,5 +6,21 @@
   "ko_title": "코그니션, 모바일 기기용 AI 코딩 에이전트 데빈 출시",
   "summary": "코그니션이 AI 코딩 에이전트 데빈을 아이폰과 아이패드에 출시했다. 개발자는 컴퓨터 앞에 앉지 않고도 코딩 작업을 위임하고 풀 리퀘스트를 검토하며 코드를 병합할 수 있다.",
   "use": "모바일 환경에서 개발 작업을 관리하고 코딩 에이전트를 활용하려는 개발자가 사용할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "original": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "source": "TechCrunch",
+  "ko_title": "프렌드 AI 펜던트, 웹 브라우ジング 및 쇼핑 기능 추가",
+  "summary": "AI 컴패니언 기기인 프렌드가 웹 브라우ジング과 쇼핑 기능을 새롭게 도입하며 프리미엄 구독 모델로 전환합니다. 고가의 월 구독료를 통해 더욱 확장된 AI 심부름 및 비서 기능을 제공할 예정입니다.",
+  "use": "개인 사용자나 개발자는 향상된 AI 에이전트의 일상 비서 기능과 쇼핑 자동화 성능을 경험할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "original": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "source": "TechCrunch",
+  "ko_title": "메타, AI 에이전트 간 소셜 네트워킹 비전 제시",
+  "summary": "메타는 사용자의 AI 에이전트가 친구나 가족의 AI 에이전트와 직접 소통하고 연결되는 미래의 소셜 네트워크를 구상하고 있습니다. 이를 통해 에이전트들이 대신 대화를 나누고 일정을 조율하는 기능을 선보일 계획입니다.",
+  "use": "앱 개발자나 소셜 플랫폼 기획자는 AI 간 커뮤니케이션을 활용한 새로운 소셜 연결 기능과 일정 관리 도구를 구축할 수 있습니다."
  }
 ]
