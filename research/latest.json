@@ -549,6 +549,15 @@
   "note": "로봇이 복잡한 손동작을 할 때 어떤 모양으로 손을 잡아야 할지 알아내는 과정이 너무 복잡하다는 문제가 있었어요. 연구진은 손 모양을 미리 그림으로 그려서 계획을 세우는 방식을 도입해 실제 로봇 실험에서 계산 비용과 시간을 크게 줄였다고 해요."
  },
  {
+  "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+  "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+  "group": "campus",
+  "source": "MIT News",
+  "published": "2026-12-23T14:40:00+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
   "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
   "title": "MIT community members elected to the National Academy of Inventors for 2026",
   "group": "campus",
@@ -609,24 +618,6 @@
   "source": "MIT News",
   "published": "2026-12-09T22:15:00+00:00",
   "ko": "학제간 전문성으로 사회의 가장 큰 과제 해결하기",
-  "note": ""
- },
- {
-  "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-  "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-  "group": "campus",
-  "source": "MIT News",
-  "published": "2026-12-09T19:20:00+00:00",
-  "ko": "데이터 센터가 우주에서 감지될 수 있는 오염을 발생시킬 수 있다는 MIT 연구 결과",
-  "note": ""
- },
- {
-  "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-  "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-  "group": "campus",
-  "source": "MIT News",
-  "published": "2026-12-09T16:25:00+00:00",
-  "ko": "AI 센서가 누군가 항우울제를 복용하고 있음을 대기 중에서 감지할 수 있다",
   "note": ""
  },
  {

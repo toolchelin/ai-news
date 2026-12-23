@@ -1,5 +1,14 @@
 [
  {
+  "id": "HW7Z91FmVYU",
+  "title": "What did you ship in 2026 that you’re most proud of?",
+  "channel": "OpenAI",
+  "published": "2026-12-23T19:01:17+00:00",
+  "ko": "2026년에 가장 자랑스럽게 선보인 제품이나 기능은 무엇인가요?",
+  "speaker": "",
+  "musk": false
+ },
+ {
   "id": "FFOl3i-KxJU",
   "title": "Watch SpaceX Make Historic Double Catch of Starship Rocket | WSJ News",
   "channel": "WSJ News",
@@ -154,10 +163,10 @@
  },
  {
   "id": "Ghu6Od2nCuA",
-  "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+  "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
   "channel": "Lex Fridman",
   "published": "2026-12-20T21:24:17+00:00",
-  "ko": "앤트로픽, 클로드, 클로드 코드, AI 에이전트 및 프로그래밍의 미래 | 렉스 프리드먼 팟캐스트 #507",
+  "ko": "AI와 프로그래밍의 미래: 앤스로픽, 클로드, 클로드 코드, 그리고 AI 에이전트 | 렉스 프리드먼 팟캐스트 #507",
   "speaker": "보리스 체르니",
   "musk": false
  },
