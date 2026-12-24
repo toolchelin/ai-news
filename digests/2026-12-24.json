@@ -6,5 +6,13 @@
   "ko_title": "AI 해킹 급증으로 클라우드플레어 보안 대응 요청 폭증",
   "summary": "AI 기반 해킹 도구들이 확산되면서 공격자들이 캠페인을 가속화하고 보안 취약점을 악용하고 있습니다. 이로 인해 관련 보안 대응 요청이 크게 증가했습니다.",
   "use": "보안 담당자는 AI 기반의 사이버 공격에 대비하여 시스템의 취약점을 점검하고 방어 체계를 강화하는 데 활용할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "original": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "source": "TechCrunch",
+  "ko_title": "앤스로픽, AI 에이전트가 주도하는 운영 체제 도입",
+  "summary": "앤스로픽은 수만 개의 AI 에이전트가 운영을 주도하고 인간이 따라잡기 위해 애쓰는 환경에서 운영되고 있는 것으로 나타났다. 독립 연구자들의 보고서와 직원들에 따르면 프론티어 랩 내부에서 AI 에이전트의 활용도가 매우 높은 것으로 확인되었다.",
+  "use": "소프트웨어 개발자와 연구원들이 AI 에이전트를 활용한 대규모 시스템 운영 방식을 이해하고 연구하는 데 참고할 수 있다."
  }
 ]
