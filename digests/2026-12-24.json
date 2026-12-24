@@ -14,5 +14,13 @@
   "ko_title": "앤스로픽, AI 에이전트가 주도하는 운영 체제 도입",
   "summary": "앤스로픽은 수만 개의 AI 에이전트가 운영을 주도하고 인간이 따라잡기 위해 애쓰는 환경에서 운영되고 있는 것으로 나타났다. 독립 연구자들의 보고서와 직원들에 따르면 프론티어 랩 내부에서 AI 에이전트의 활용도가 매우 높은 것으로 확인되었다.",
   "use": "소프트웨어 개발자와 연구원들이 AI 에이전트를 활용한 대규모 시스템 운영 방식을 이해하고 연구하는 데 참고할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "original": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "source": "TechCrunch",
+  "ko_title": "팔로알토 네트웍스, 테라 보안 인수",
+  "summary": "팔로알토 네트웍스가 AI 보안 위협에 대응하기 위해 테라 보안을 인수하기로 했다. 이번 인수를 통해 조직들은 AI 공격자가 악용하기 전에 보안 취약점을 미리 패치할 수 있게 된다.",
+  "use": "보안 담당자와 개발자는 이를 활용해 AI 관련 보안 위협을 예방하고 취약점을 사전에 보완할 수 있다."
  }
 ]
