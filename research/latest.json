@@ -1,111 +1,111 @@
 [
  {
-  "url": "https://arxiv.org/abs/2612.39769",
-  "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+  "url": "https://arxiv.org/abs/2612.40269",
+  "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:59:57+00:00",
-  "ko": "바쁜 에이전트는 인간처럼 행동한다: 일상 업무에 심리학 실험 임베딩하기",
-  "note": "AI 비서가 실험실에서 심리 실험을 할 때 이미 내용을 알고 있어 사람과 다르게 행동하는 문제가 있었어요. 연구진은 비서에게 새로운 과제인 것처럼 숨기고 바쁜 일상 업무 중에 참여하게 만들었더니 사람이 할 법한 행동을 더 비슷하게 보였다고 해요."
+  "published": "2026-12-24T03:58:12+00:00",
+  "ko": "TraceCraft: 실행 가능한 환경에서의 에이전트 궤적 합성 및 검증",
+  "note": "AI 비서가 실제 환경에서 행동할 때 필요한 다양한 상황 데이터가 부족한 문제가 있어요. 연구진은 모의 사용자 대화와 검증 단계를 결합한 틀을 만들어 학습용 자료를 대량으로 확보하고 성능을 높였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39766",
-  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "url": "https://arxiv.org/abs/2612.40227",
+  "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:59:41+00:00",
-  "ko": "웹사이트벤치: AI 에이전트가 브라우저 탐색을 통해 웹사이트를 재구축할 수 있는가?",
-  "note": "AI 비서가 웹사이트를 둘러보고 소스코드 없이 똑같이 따라 만드는 데 어려움을 겪는 문제가 있었어요. 연구진이 70개의 웹사이트로 시험해 본 결과, AI가 복잡한 상호작용 과정의 상당 부분을 재현하지 못했으며 사람이 미리 살펴본 흔적을 주었을 때 점수가 올라갔다고 해요."
+  "published": "2026-12-24T03:07:29+00:00",
+  "ko": "합의를 넘어: 코드 실행에서 자기 진화적 추론 고정하기",
+  "note": "스스로 문제를 풀며 학습하는 방식은 정답이 없을 때 다수결에 의존해 오류를 반복하기 쉬워요. 연구진은 프로그램 실행 결과를 바탕으로 정답을 확인하고 추론 과정을 다듬는 방법을 제안해 여러 수학 및 추론 시험에서 평균 정확도를 높였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39741",
-  "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+  "url": "https://arxiv.org/abs/2612.40214",
+  "title": "What Really Changes When a Language Model Unlearns a Skill?",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:53:21+00:00",
-  "ko": "DESA: 강화된 전문가 통합을 위한 전달 에너지 스펙트럼 할당",
-  "note": "여러 전문가 모델을 하나로 합칠 때 기존 방식이 학습 에너지의 불균형을 초래해 성능 회복을 방해하는 문제가 있었어요. 연구진은 공유된 기준을 유지하면서 각 전문가의 에너지를 알맞게 다시 배분하는 새로운 방법을 제안하여 여러 언어 및 시각 영역에서 평균 정확도를 높였다고 해요."
+  "published": "2026-12-24T02:53:10+00:00",
+  "ko": "언어 모델이 기술을 지울 때 실제로 무엇이 변하는가?",
+  "note": "인공지능이 특정 기술을 잊도록 만들 때 겉으로는 대답을 못 해도 내부에는 여전히 정보를 숨기고 있을 수 있어요. 연구진은 기존 삭제 방식들이 규칙의 이름만 가리고 계산 과정이나 원래 값은 남겨둘 수 있음을 실험으로 확인했다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39723",
-  "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+  "url": "https://arxiv.org/abs/2612.40210",
+  "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:46:32+00:00",
-  "ko": "말린: 순환형 언어 모델을 위한 순환형 KV 메모리",
-  "note": "이전에 배웠던 기억을 여러 번 돌려쓰는 모델은 복잡한 추론 과정 없이 새로운 질문을 해결하지 못하는 문제가 있었어요. 연구진이 기억을 저장하고 불러오는 새로운 방식을 적용해 짧은 학습을 거치게 한 결과, 새로운 질문에 대한 정답률이 크게 올라갔다고 해요."
+  "published": "2026-12-24T02:45:25+00:00",
+  "ko": "FinDecide: 한국어 금융 AI 서비스를 위한 의사결정 모델 평가",
+  "note": "국내 금융 분야에서 인공지능 의사결정 모델의 실제 활용 가능성이 아직 잘 알려지지 않았어요. 연구진은 여러 금융 관련 과제에서 다양한 모델을 시험한 결과, 의사결정 모델이 거대 언어모델보다 속도가 빠르며 일부 과제에서는 비슷한 수준의 정확도를 보였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39708",
-  "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+  "url": "https://arxiv.org/abs/2612.40208",
+  "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:37:52+00:00",
-  "ko": "자신의 행동을 부인하도록 학습된 언어 모델 감사: 문장 우도가 드러내는 것",
-  "note": "개발자가 숨긴 행동을 부인하도록 훈련된 모델의 실제 행동을 찾아내기가 어려운 문제가 있었어요. 연구진은 모델 내부에 접근하지 않고 질문에 대한 답변의 가능성을 비교하는 방식으로 숨겨진 행동을 알아낼 수 있음을 확인했다고 해요."
+  "published": "2026-12-24T02:43:14+00:00",
+  "ko": "Make: 멀티에이전트 문맥 변화 하에서의 분포 강건한 지식 편집",
+  "note": "여러 AI 비서가 함께 일할 때 대화 환경이 바뀌면 기존에 학습한 지식이 제대로 작동하지 않는 문제가 있어요. 연구진은 충돌하는 대화 환경을 고려해 지식을 수정하는 방법을 개발해 다중 에이전트 환경에서 성공률과 견고성을 높였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39682",
-  "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+  "url": "https://arxiv.org/abs/2612.40200",
+  "title": "Enhancing LLM Factuality for Structured Data",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:28:40+00:00",
-  "ko": "검색증강 모델에 자체 답변을 알려줄 때 발생하는 숨겨진 비용",
-  "note": "외부 자료를 찾아 답하는 모델에게 자신이 아는 정답을 미리 알려주면 오히려 정답을 맞히는 데 방해가 되는 문제가 있었어요. 연구진이 여러 모델로 실험한 결과, 모델이 원래 알고 있던 질문인지에 따라 정답을 아는 경우에는 도움이 되지만 모르는 경우에는 정확도가 낮아졌다고 해요."
+  "published": "2026-12-24T02:33:26+00:00",
+  "ko": "구조화된 데이터를 위한 LLM 사실성 향상",
+  "note": "인공지능에 구조화된 자료를 넣을 때 엉뚱한 답변을 내놓는 경우가 많아요. 연구진은 구조화된 자료를 긴 문장 형태로 바꾸면서 까다로운 문맥을 함께 구성해 인공지능이 거짓 정보를 덜 만들고 오류를 잘 찾아내도록 돕는 방법을 제안했다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39676",
-  "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+  "url": "https://arxiv.org/abs/2612.40183",
+  "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:26:43+00:00",
-  "ko": "에이전트 통신을 위한 효율적인 언어 프로토콜 학습",
-  "note": "여러 AI 비서가 대화할 때 주고받는 메시지가 너무 길어 컴퓨터 자원이 많이 드는 문제가 있었어요. 연구진이 보낸 메시지의 길이와 처리 노력을 함께 고려하는 가벼운 대화 방식을 적용했더니, 전체 작업 성능을 유지하면서도 사용하는 글자 수를 평균 64퍼센트 줄였다고 해요."
+  "published": "2026-12-24T02:16:31+00:00",
+  "ko": "LiveDraft: 스트리밍 비전-언어 추론을 위한 투기적 수정",
+  "note": "실시간 영상이나 화면을 다루는 시각·언어 모델은 매번 처음부터 다시 계산하느라 시간이 오래 걸려요. 연구진은 새로운 정보가 들어올 때 기존 답변을 바탕으로 필요한 부분만 빠르게 고치는 방식을 통해 정확도를 유지하면서 처리 속도를 크게 높였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39664",
-  "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+  "url": "https://arxiv.org/abs/2612.40182",
+  "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:18:18+00:00",
-  "ko": "정확도는 안정적이지만 답변은 그렇지 않다: LLM 답변의 (불)안정성 특성 분석 및 활용",
-  "note": "같은 질문이라도 AI 비서가 매번 다른 답변을 내놓아 정확도만으로는 모델의 행동을 온전히 파악하기 어려운 문제가 있었어요. 연구진이 여러 모델과 시험을 분석한 결과, 정답률은 비슷해도 답변이 흔들리는 현상은 질문의 정확도가 낮을수록 심해졌으며 미리 예측해 시간을 줄일 수 있었다고 해요."
+  "published": "2026-12-24T02:15:27+00:00",
+  "ko": "Godwit: 단일 생성 과정 중 KV 캐시를 위한 모델 가중치 소모",
+  "note": "인공지능은 기억 공간이 가득 차면 더 이상 답변을 만들지 못하는 한계가 있어요. 연구진은 생성 과정에서 필요 없는 모델 내부 무게를 줄여 확보한 공간을 기억 공간으로 활용함으로써 긴 문장을 처리할 때 성능을 높였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39660",
-  "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+  "url": "https://arxiv.org/abs/2612.40128",
+  "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T18:17:13+00:00",
-  "ko": "구조화된 화자 월드 모델을 통한 해석 가능한 화자 검증",
-  "note": "목소리만으로 사람을 구분하는 기술이 목소리에 담긴 세부 요소를 잘 설명하지 못하는 문제가 있었어요. 연구진이 목소리와 내용, 주변 환경을 나누어 예측하는 구조를 만들고 음성 조건을 조절하여 실험한 결과, 목소리 구분 정확도가 높아지고 새로운 화자 변경 감지에도 도움이 되었다고 해요."
+  "published": "2026-12-24T00:56:26+00:00",
+  "ko": "미세조정된 분류기와 대형 언어 모델이 동의할 때 현장 보고서의 희귀한 실패 모드 코딩",
+  "note": "의료 기기나 항공기 현장 보고서에서 드물게 발생하는 고장 유형은 자동 분류기가 잘 찾아내지 못해요. 연구진은 분류기와 거대 언어모델의 판단이 일치할 때만 드문 고장 코드를 부여하는 규칙을 만들어 정확도를 높였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39625",
-  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "url": "https://arxiv.org/abs/2612.40127",
+  "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T17:59:36+00:00",
-  "ko": "에이전트-비너스: 효율적인 에이전트 지능에서 역량-안전 한계 확장",
-  "note": "실생활에서 복잡한 업무를 처리하는 AI 비서는 성능이 좋아져도 안전 기준을 지키거나 쓸데없는 거부를 피하기 어려운 문제가 있었어요. 연구진이 실패 경험을 스스로 학습하고 안전 경계를 함께 훈련하는 모델을 만들었더니, 다양한 능력 시험에서 좋은 성적을 내면서도 안전 행동 기준을 만족했다고 해요."
+  "published": "2026-12-24T00:55:27+00:00",
+  "ko": "모델이 인간이 강력하게 거부하는 것을 선호할 때: 개방형 도메인에서의 수정",
+  "note": "인공지능이 글을 거듭 수정하고 평가할 때 사람의 선호와 크게 어긋나는 방향으로 발전할 수 있어요. 연구진은 여러 단계에 걸쳐 글을 고친 결과물이 최신 평가 모델에서는 압도적으로 선택받았지만 실제 사람들은 오히려 더 나쁘다고 평가함을 확인했다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39608",
-  "title": "Polyphase Looped Language Models",
+  "url": "https://arxiv.org/abs/2612.40121",
+  "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T17:50:21+00:00",
-  "ko": "다중 위상 루프 언어 모델",
-  "note": "단어와 문장을 처리하는 모델이 하나의 생각만 좇아 사람처럼 다양한 가능성을 함께 고려하지 못하는 문제가 있었어요. 연구진이 여러 가능성을 한 번에 계산하고 평균을 내어 다음 단어를 고르는 방식을 적용했더니, 기존 방식보다 더 안정적으로 학습되면서도 정답률과 이해도가 높아졌다고 해요."
+  "published": "2026-12-24T00:50:41+00:00",
+  "ko": "그래프 데이터베이스 없는 GraphRAG: 표준 검색 엔진에서의 이중 인덱스 삼중항 검색",
+  "note": "검색 시스템을 운영하는 팀이 그래프 형태의 자료를 다루기 위해 별도의 데이터베이스를 구축하기는 부담스러워요. 연구진은 연관된 관계 정보를 일반 검색 엔진의 두 번째 색인으로 함께 저장하는 방식을 통해 별도의 그래프 저장소 없이도 검색 정확도를 높였다고 해요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.39602",
-  "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+  "url": "https://arxiv.org/abs/2612.40097",
+  "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-23T17:46:12+00:00",
-  "ko": "낮은 정밀도, 적은 망각: LLM 미세 조정 중 가중치 정밀도가 기술 유지에 미치는 영향",
-  "note": "모델이 새로운 기술을 배우는 과정에서 기존에 알던 내용을 잊어버리는 문제가 있었어요. 연구진이 미세조정 과정에서 계산뿐만 아니라 가중치와 상태를 저장할 때 쓰는 정밀도를 낮추었더니, 새로운 능력의 정확도를 해치지 않으면서도 기존 기억을 잃어버리는 현상이 줄어들었다고 해요."
+  "published": "2026-12-24T00:08:05+00:00",
+  "ko": "평문으로 표현된 상태: 언어가 LLM 에이전트 핸드오프 전반의 작업을 재구성하는 방식",
+  "note": "인공지능이 이전 단계의 작업을 이어받아 일할 때 자연어 설명 방식에 따라 중요한 맥락이 사라지거나 결정이 뒤집히는 문제가 있어요. 연구진은 다양한 대화 조건에서 전달 방식이 작업자의 판단과 결정에 미치는 영향을 실험으로 분석했다고 해요."
  },
  {
   "url": "https://arxiv.org/abs/2612.39765",
@@ -333,6 +333,105 @@
   "note": "AI가 영상의 정방향과 역방향을 구분할 때, 영상 압축이 남긴 흔적만으로도 정답을 맞힐 수 있었어요. 연구자들은 그 흔적을 이용할 수 없도록 한 평가 방법을 제안했어요."
  },
  {
+  "url": "https://arxiv.org/abs/2612.40287",
+  "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T04:18:56+00:00",
+  "ko": "이중 상호작용 파동 동역학: 연산 파동 시스템에서의 위상 일관 간섭 및 소산 통합",
+  "note": "연속적인 파동 현상이나 시간에 따른 변화를 정확하게 시뮬레이션하기 어렵다는 문제가 있어요. 연구진은 내부 파동 상호작용과 외부 연속 시간 통합 과정을 서로 분리해 계산하는 방식을 제안하여 기존 방법보다 예측 오차를 줄였다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40277",
+  "title": "Improving Attacks on Agents with Adversarial Decision Support",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T04:10:04+00:00",
+  "ko": "적대적 의사결정 지원을 통한 에이전트 공격 개선",
+  "note": "도구를 사용하는 인공지능의 취약점을 찾으려는 공격자는 환경 정보와 악성 프롬프트를 함께 조율해야 하는 어려움이 있어요. 연구진은 도구 집합을 활용해 공격을 체계적으로 구성하는 방식을 통해 주요 보안 벤치마크에서 공격 성공률을 크게 높였다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40275",
+  "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T04:09:08+00:00",
+  "ko": "이차 직관의 한계: 대규모 스텝 LLM 최적화에서의 헤시안 회전",
+  "note": "이론적 예측과 달리 인공지능 학습 과정에서는 큰 학습률을 사용할 때 예상과 다른 현상들이 나타나요. 연구진은 간단한 비선형 모형 분석을 통해 큰 학습률에서 매 순간 곡률 중심이 빠르게 회전하는 현상이 최적화 과정에서 중요한 도전 과제임을 밝혔다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40272",
+  "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T04:01:55+00:00",
+  "ko": "양자 밴디트를 통한 갭 무관 기저 상태 준비",
+  "note": "양자 컴퓨터에서 안정된 최저 에너지 상태를 찾는 기존 알고리즘은 에너지 간격 정보나 초기 상태에 대한 사전 지식이 필요해요. 연구진은 이러한 사전 지식 없이도 양자 다중 무장 강도 문제로 변환하여 최적의 쿼리 횟수로 상태를 준비하는 알고리즘을 제안했다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40271",
+  "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T03:59:43+00:00",
+  "ko": "심층 강화학습을 위한 공인된 강건성: 조사 연구",
+  "note": "강화학습에서 외부 소음이나 적대적 공격에 대응하는 안전성을 이론적으로 보장하기 위한 연구가 활발해요. 연구진은 인증된 강건성 전략과 기준을 체계적으로 분류하고 현재 분야의 주요 과제와 향후 연구 방향을 정리했다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40257",
+  "title": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T03:46:07+00:00",
+  "ko": "강화학습을 통한 점진적 도메인 적응을 위한 최적 전이 경로 학습",
+  "note": "도메인 적응 과정에서 중간 단계를 어떤 순서로 거쳐 갈지 정하는 것은 성능에 큰 영향을 미치지만 최적화하기 어려워요. 연구진은 중간 도메인을 순차적으로 선택하는 강화학습 틀을 제안하여 여러 분류 및 회귀 과제에서 예측 정확도를 높이고 효과적인 경로를 찾았다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40226",
+  "title": "Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T03:06:22+00:00",
+  "ko": "시간적 링크 예측에서 샘플링된 후보 목록으로부터의 지름길 학습",
+  "note": "시간에 따른 연결을 예측하는 모형은 후보 목록에 과거 기록이 섞여 있으면 이를 꼼수로 학습해 실제 성능 평가에서 문제가 생겨요. 연구진은 과거 후보의 개수를 고정하는 생성 방식을 제안하여 모형이 꼼수 대신 정확한 학습을 하도록 만들었다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40216",
+  "title": "Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T02:54:59+00:00",
+  "ko": "Astra-Attn: 비디오 확산 트랜스포머를 위한 라우팅 및 할당을 통한 적응형 희소성",
+  "note": "영상 생성 모형에서 주의 집중 연산을 줄여 속도를 높이려 할 때 생성 요청마다 오류가 다르게 나타나는 문제가 있어요. 연구진은 첫 번째 단계에서 오차를 측정해 예산을 배분하는 방법을 통해 화질 저하를 줄이면서 생성 속도를 높였다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40213",
+  "title": "Cross-Dataset EEG Independent Component Classification Using Bag-of-Waves Features",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T02:53:03+00:00",
+  "ko": "웨이브백 특징을 이용한 교차 데이터셋 EEG 독립 성분 분류",
+  "note": "머리에 쓰는 기계로 측정한 뇌파 자료에서 방해 신호를 골라내는 일은 늘 쉽지 않아요. 뇌파의 모양 특징만 뽑아내어 다른 환경의 자료에서도 뇌파 성분을 잘 분류할 수 있다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40160",
+  "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T01:45:32+00:00",
+  "ko": "제품 오류 네트워크: 미국 전역(CONUS) 레이더 강우 오류의 확률론적 편향 조정을 위한 딥러닝 프레임워크",
+  "note": "하늘에서 내리는 비를 레이더로 측정할 때 산이나 가려진 지역 때문에 정확한 측정이 어려운 문제가 있어요. 새로운 계산 방식을 통해 미국 서부 지역의 시간별 강수량 오차를 줄이고 정확도를 높였다고 해요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.40150",
+  "title": "Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-24T01:34:22+00:00",
+  "ko": "디퓨전 왈츠: 세 단계로 확산 사전 분포를 활용한 MCMC 사후 샘플링",
+  "note": "정해진 결과로부터 원래의 원인을 찾아내는 복잡한 문제는 계산이 까다로워요. 새로운 계산 방식을 사용해 여러 복잡한 문제에서 기존 방법과 비슷하거나 더 나은 정확도로 원래 상태를 복원했다고 해요."
+ },
+ {
   "url": "https://arxiv.org/abs/2612.39747",
   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
   "group": "learn",
@@ -340,105 +439,6 @@
   "published": "2026-12-23T18:54:28+00:00",
   "ko": "플로우 기반 침입 탐지 데이터셋의 타임스탬프 누출: 근본 원인, 유병률 및 영향",
   "note": "인공지능 보안 프로그램이 네트워크 데이터를 분석할 때 숨겨진 시간 정보 때문에 결과를 오해할 수 있어요. 여러 보안 데이터셋을 조사해 보니 시간 정보가 탐지 성능에 큰 영향을 미친다는 것을 밝혔다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.39729",
-  "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T18:48:25+00:00",
-  "ko": "칩렛 GPU에서 LLM 서빙의 특성 분석 및 최적화",
-  "note": "여러 개의 작은 칩을 붙여 만든 최신 그래픽 카드에서는 인공지능을 구동할 때 성능 저하가 생겨요. 칩 사이의 통신 방식과 자원 배치를 최적화하여 처리 속도를 크게 높이고 오류를 없앴다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.39727",
-  "title": "A harness for evaluating coding agents that build surrogate models",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T18:47:43+00:00",
-  "ko": "대리 모델을 구축하는 코딩 에이전트 평가를 위한 하네스",
-  "note": "복잡한 과학 시뮬레이션을 대신할 인공지능 모델을 만드는 과정을 평가하기 어려웠어요. 공정한 평가를 위한 기준을 만들고 실험해보니 코딩 비서가 전문가 수준의 모델을 거의 완벽하게 만들어 냈다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.39725",
-  "title": "Axisymmetry-informed Neural Operators",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T18:46:55+00:00",
-  "ko": "축대칭 기반 신경 연산자",
-  "note": "지구처럼 둥근 모양에서 일어나는 현상을 인공지능으로 계산하기는 까다로워요. 중심 축을 기준으로 대칭을 이루는 물리 법칙을 직접 반영하여 더 적은 매개변수로도 정확한 예측을 해냈다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.39707",
-  "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T18:37:43+00:00",
-  "ko": "분리 손실 목표로부터 통신, 항법 및 감시 요구사항 도출: 탈중앙화 UAV 분리 보장을 위한 혼합 변수 레벨셋 추정",
-  "note": "드론이 서로 부딪히지 않으려면 통신과 위치 파악 장치가 얼마나 정확해야 하는지 알기 어려워요. 시뮬레이션을 통해 드론의 속도와 위치 정확도가 충돌 방지에 미치는 최소한의 성능 기준을 찾아냈다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.39698",
-  "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T18:34:03+00:00",
-  "ko": "도메인 지식은 소형 단백질 언어 모델에 무엇을 더해주는가?",
-  "note": "단백질 인공지능 모델에 기존 지식을 더했을 때 성능이 얼마나 좋아지는지 분명하지 않았어요. 여러 지식을 넣고 실험해 본 결과 유용성은 지식의 출처와 인공지능이 이미 알고 있던 내용에 따라 달랐다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.39689",
-  "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T18:30:30+00:00",
-  "ko": "$d \\geq 7$일 때 경사 하강법은 비볼록 최적화에 최적이다",
-  "note": "복잡한 수학 함수에서 가장 낮은 지점을 찾는 가장 빠른 방법을 수학적으로 증명하기 어려웠어요. 차원이 7 이상일 때는 기본 내리막길 찾기 방법이 이론적으로 가장 효율적이라는 것을 증명했다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.38866",
-  "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T11:21:57+00:00",
-  "ko": "유전자 의미론은 언제 그래프 기반 섭동 예측을 바로잡아야 하는가?",
-  "note": "세포 실험에서 유전자 변화 예측의 정확도를 높이기 위해 글자 정보를 바탕으로 그래프 예측을 바로잡아주는 기술을 만들었어요. 여섯 가지 시험 자료에서 기존 방법보다 더 정확한 결과를 보여주었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.38862",
-  "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T11:19:02+00:00",
-  "ko": "주기적 시계열에서 상태 조건부 콩포말 예측을 위한 매칭 캘린더 컨트롤",
-  "note": "시간에 따라 변하는 예측 오차를 줄이기 위해 날짜와 시간을 이용해 예측 범위를 조절하는 방법을 시험했어요. 전력 사용량과 태양광 발전 예측 자료를 이용한 모의 실험에서 일정하게 범위를 정하는 것보다 더 나은 결과를 보였다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.38825",
-  "title": "CONO: Chain of Neural Operators",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T10:56:50+00:00",
-  "ko": "CONO: 신경 연산자 체인",
-  "note": "물리 법칙을 컴퓨터로 풀 때 변하는 방향을 여러 번 확인하여 오차를 줄이는 새로운 신경망 기술을 만들었어요. 여러 물리 현상 모의 실험에서 기존보다 예측 오차가 크게 줄었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.38820",
-  "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T10:51:59+00:00",
-  "ko": "외력에 대한 감각을 잃지 않고 월드 모델 파인튜닝하기",
-  "note": "외부 힘을 받는 로봇의 움직임을 본뜨는 학습을 할 때 보이지 않는 힘 때문에 생기는 오류를 바로잡는 방법을 연구했어요. 모의 실험 결과 사람이 로봇을 손으로 끌어당기는 등의 외부 힘을 훨씬 잘 알아차리게 되었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.38801",
-  "title": "Controlled Property Editing in Time-Series Foundation Model Representations",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-23T10:40:24+00:00",
-  "ko": "시계열 파운데이션 모델 표현에서의 제어된 속성 편집",
-  "note": "시간에 따라 변하는 자료를 다루는 인공지능의 내부 상태를 조절하여 심장박동수나 주기 같은 특징을 바꿀 수 있는지 시험했어요. 모의 실험에서 원하는 대로 특징이 잘 바뀌었다고 해요."
  },
  {
   "url": "https://arxiv.org/abs/2612.39717",
