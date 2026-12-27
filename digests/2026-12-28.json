@@ -6,5 +6,13 @@
   "ko_title": "아시아태평양 지역, AI 활용 사이バー 공격 우려로 보안 비상",
   "summary": "중국 결제 부문이 AI 보조를 받은 것으로 추정되는 공격을 받으면서 아시아태평양 지역 전체에 사이버 보안 경계령이 내려졌다. 이와 함께 발생한 여러 건의 데이터 유출 사고로 인해 수백만 명의 개인정보가 위협받고 있다.",
   "use": "사이버 보안 전문가와 기업들은 AI를 악용한 공격에 대비해 보안 시스템을 강화하는 데 활용할 수 있다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "source": "TechCrunch",
+  "ko_title": "구글, 제미나이에 암호화 약화 방지 가이드라인 추가",
+  "summary": "구글이 AI 모델의 안전성을 높이기 위해 제미나이에 암호화 기술을 약화시키는 것을 막는 가이드라인을 추가한다고 밝혔습니다. AI 모델의 기능 제한을 두고 안전성을 확보하기 위한 조치입니다.",
+  "use": "보안 관련 애플리케이션을 개발하는 소프트웨어 엔지니어가 안전한 AI 모델을 활용하는 데 도움을 줄 수 있습니다."
  }
 ]
