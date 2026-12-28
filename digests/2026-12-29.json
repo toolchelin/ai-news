@@ -1,0 +1,10 @@
+[
+ {
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "original": "Can a word-guessing game keep AI under control?",
+  "source": "TechCrunch",
+  "ko_title": "퍼플렉시티, AI 모델의 성능을 정확히 측정하는 방법 제시",
+  "summary": "퍼플렉시티가 최첨단 AI 모델의 능력을 정밀하게 측정할 수 있는 새로운 방식을 제공합니다. 다만 이 방식은 보기보다 단순하지 않으며 복잡한 과정을 거칩니다.",
+  "use": "AI 모델의 성능을 정밀하게 평가하고 비교하려는 개발자와 연구자가 활용할 수 있습니다."
+ }
+]
