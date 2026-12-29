@@ -1,217 +1,289 @@
 [
  {
-  "url": "https://arxiv.org/abs/2612.44674",
-  "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+  "url": "https://arxiv.org/abs/2612.45385",
+  "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
   "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T11:27:08+00:00",
-  "ko": "AthenaTTS-Bench: 현대 그리스어의 복잡한 언어적 과제를 위한 평가 프레임워크",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44650",
-  "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T11:05:53+00:00",
-  "ko": "시계열 파운데이션 모델에서 예측 정보부터 개입 가치까지",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44613",
-  "title": "Gradient-Guided Fine-Tuning",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T10:32:26+00:00",
-  "ko": "그래디언트 유도 미세조정",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44586",
-  "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T10:07:07+00:00",
-  "ko": "QRPE: 양자화 유도 상대적 프롬프트 진화를 통한 양자화 오차 길들이기",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44577",
-  "title": "Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T10:04:07+00:00",
-  "ko": "비트 단위 일관성 그 이상: 이종 LLM 학습을 위한 희소 활성화 리플레이",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44570",
-  "title": "Show, Don't Just Attribute: Grounding Interpretability Scores in Human Edits",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T09:56:56+00:00",
-  "ko": "속성만 하지 말고 보여주기: 사람의 편집에 해석 가능성 점수 근거화하기",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44536",
-  "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T09:27:25+00:00",
-  "ko": "QCover: 지식 자기 개선을 위한 커버리지 보장형 쿼리 합성",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44534",
-  "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T09:18:17+00:00",
-  "ko": "검증기 수락만으로는 행동 충실도가 확립되지 않음: LLM 에이전트를 위한 합성 벤치마크 감사",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44519",
-  "title": "Retrieval as a Local Gradient Step for Language Models",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T09:05:06+00:00",
-  "ko": "언어 모델을 위한 로컬 그래디언트 스텝으로서의 검색",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44518",
-  "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T09:04:06+00:00",
-  "ko": "CodeWM-RL: 검증기 피드백으로부터 실행 가능한 월드 모델을 작성하도록 소형 언어 모델 학습하기",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44511",
-  "title": "RespExBench: From User Behavior to Response Experience Evaluation",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T08:53:46+00:00",
-  "ko": "RespExBench: 사용자 행동에서 응답 경험 평가까지",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44510",
-  "title": "Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It",
-  "group": "lang",
-  "source": "arXiv",
-  "published": "2026-12-28T08:53:36+00:00",
-  "ko": "교차 모달 추론 증류가 손상을 입는 곳과 이를 되돌리는 방법",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44654",
-  "title": "HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations",
-  "group": "vision",
-  "source": "arXiv",
-  "published": "2026-12-28T11:10:52+00:00",
+  "published": "2026-12-28T18:59:05+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44652",
-  "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45380",
+  "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T11:07:47+00:00",
+  "published": "2026-12-28T18:58:01+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44651",
-  "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45354",
+  "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T11:07:18+00:00",
+  "published": "2026-12-28T18:48:13+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44641",
-  "title": "Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45349",
+  "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:56:04+00:00",
+  "published": "2026-12-28T18:46:47+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44625",
-  "title": "Track-Aligned Interaction Modeling for Group Activity Recognition",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45348",
+  "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:42:26+00:00",
+  "published": "2026-12-28T18:46:40+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44619",
-  "title": "Inverse Forcing for World Action Modeling",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45342",
+  "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:38:57+00:00",
+  "published": "2026-12-28T18:43:22+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44617",
-  "title": "Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45337",
+  "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:37:41+00:00",
+  "published": "2026-12-28T18:37:24+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44588",
-  "title": "Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45303",
+  "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:09:01+00:00",
+  "published": "2026-12-28T18:23:00+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44581",
-  "title": "Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45291",
+  "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:04:16+00:00",
+  "published": "2026-12-28T18:14:40+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44575",
-  "title": "PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45263",
+  "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:01:42+00:00",
+  "published": "2026-12-28T17:58:45+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44574",
-  "title": "PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas",
-  "group": "vision",
+  "url": "https://arxiv.org/abs/2612.45229",
+  "title": "The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online",
+  "group": "lang",
   "source": "arXiv",
-  "published": "2026-12-28T10:01:32+00:00",
+  "published": "2026-12-28T17:43:13+00:00",
   "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44564",
-  "title": "RT-B: Bidirectional Neural Video Compression Towards Real-Time Decoding",
+  "url": "https://arxiv.org/abs/2612.45210",
+  "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+  "group": "lang",
+  "source": "arXiv",
+  "published": "2026-12-28T17:36:06+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45392",
+  "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
   "group": "vision",
   "source": "arXiv",
-  "published": "2026-12-28T09:50:15+00:00",
+  "published": "2026-12-28T18:59:52+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45388",
+  "title": "Beyond Invariance: Learning Typed Multiview Representations",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:59:09+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45387",
+  "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:59:09+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45386",
+  "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:59:05+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45369",
+  "title": "Inferring Purpose from Visual Gaze",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:54:54+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45350",
+  "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:47:21+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45341",
+  "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:40:53+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45335",
+  "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:35:53+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45329",
+  "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:34:11+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45295",
+  "title": "Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:17:19+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45283",
+  "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T18:07:10+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45252",
+  "title": "Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity",
+  "group": "vision",
+  "source": "arXiv",
+  "published": "2026-12-28T17:53:13+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45391",
+  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:59:43+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45373",
+  "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:56:11+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45357",
+  "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:49:10+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45343",
+  "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:43:47+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45306",
+  "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:23:32+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45280",
+  "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:06:01+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45269",
+  "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:00:38+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45268",
+  "title": "An $H$-space structure on $S^7$ in homotopy type theory",
+  "group": "agent",
+  "source": "arXiv",
+  "published": "2026-12-28T18:00:15+00:00",
   "ko": "",
   "note": ""
  },
@@ -252,78 +324,6 @@
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44115",
-  "title": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Constraints",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-28T02:16:49+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44091",
-  "title": "Cross-Cultural Understanding and Cultural Alignment in Large Language Models: Evaluation References, Adaptation Mechanisms, and Communication Outcomes",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-28T01:37:01+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44039",
-  "title": "Design of a Sound Static Analyzer with an AI Agent",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-27T23:55:13+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44038",
-  "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-27T23:54:40+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44029",
-  "title": "Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-27T23:39:28+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44020",
-  "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-27T23:21:50+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.43551",
-  "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-27T13:36:24+00:00",
-  "ko": "신경망 차량 라우팅 솔버를 위한 대형 언어 모델 기반 공동 진화형 모델 병합",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.43546",
-  "title": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
-  "group": "agent",
-  "source": "arXiv",
-  "published": "2026-12-27T13:31:50+00:00",
-  "ko": "양자 헤비테일 멀티암드 밴디트: 향상된 차원 의존성과 하한",
-  "note": ""
- },
- {
   "url": "https://arxiv.org/abs/2612.17284",
   "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
   "group": "agent",
@@ -331,6 +331,60 @@
   "published": "2026-12-10T18:46:25+00:00",
   "ko": "비디오 및 세계 모델은 시간의 화살표를 이해해야 하지만, 대신 압축 아티팩트로 은밀하게 속일 수 있는가?",
   "note": "AI가 영상의 정방향과 역방향을 구분할 때, 영상 압축이 남긴 흔적만으로도 정답을 맞힐 수 있었어요. 연구자들은 그 흔적을 이용할 수 없도록 한 평가 방법을 제안했어요."
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45376",
+  "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-28T18:56:44+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45361",
+  "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-28T18:50:34+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45359",
+  "title": "A predictive framework for non-stationary change-point detection",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-28T18:49:54+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45328",
+  "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-28T18:34:09+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45322",
+  "title": "CoDiet: What went wrong? A methodological retrospective",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-28T18:32:30+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45316",
+  "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-28T18:27:41+00:00",
+  "ko": "",
+  "note": ""
  },
  {
   "url": "https://arxiv.org/abs/2612.44685",
@@ -387,57 +441,66 @@
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44607",
-  "title": "Approximate Graph Networks Contain Exact Dynamic Programs",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.45377",
+  "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-28T10:22:13+00:00",
-  "ko": "근사 그래프 네트워크에는 정확한 동적 계획법이 포함되어 있다",
+  "published": "2026-12-28T18:57:20+00:00",
+  "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44597",
-  "title": "Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.45358",
+  "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-28T10:14:31+00:00",
-  "ko": "물리 정보 신경망 학습의 준뉴턴 단계를 위한 소볼-레버리지 콜로케이션 세트",
+  "published": "2026-12-28T18:49:14+00:00",
+  "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44592",
-  "title": "The Price of Joint Differential Privacy in Bandits",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.45318",
+  "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-28T10:10:36+00:00",
-  "ko": "멀티armed 밴딧에서 결합 차분 사생활 보호의 대가",
+  "published": "2026-12-28T18:29:30+00:00",
+  "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44591",
-  "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.45317",
+  "title": "$η_0$-RL Towards General Embodied Intelligence",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-28T10:10:20+00:00",
-  "ko": "AdaPolar: 딥러닝을 위한 노이즈 인지형 폴라 최적화",
+  "published": "2026-12-28T18:29:10+00:00",
+  "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.41978",
-  "title": "How Programmable Is a Neural Network? A Theory of Sparse Weight Editing",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.45315",
+  "title": "Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-25T09:11:41+00:00",
-  "ko": "신경망은 얼마나 프로그래밍 가능한가? 희소 가중치 편집 이론",
+  "published": "2026-12-28T18:27:09+00:00",
+  "ko": "",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.41970",
-  "title": "Inverse Propensity Weighting for In-Context Treatment Effect Estimation",
-  "group": "learn",
+  "url": "https://arxiv.org/abs/2612.45266",
+  "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+  "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-25T09:04:53+00:00",
-  "ko": "컨텍스트 내 치료 효과 추정을 위한 역성향 가중치",
+  "published": "2026-12-28T17:59:54+00:00",
+  "ko": "",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45239",
+  "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-28T17:47:35+00:00",
+  "ko": "",
   "note": ""
  },
  {
@@ -482,69 +545,6 @@
   "group": "robot",
   "source": "arXiv",
   "published": "2026-12-28T16:04:28+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.45040",
-  "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T15:47:54+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.45039",
-  "title": "Assessing Embodiment of an Ankle Exoskeleton: Can Wearable Robotic Assistance Preserve Agency?",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T15:47:12+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.45018",
-  "title": "Learning Which Experiences to Reuse in World Action Models",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T15:33:49+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.45000",
-  "title": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T15:22:31+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44993",
-  "title": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T15:16:11+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44968",
-  "title": "VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T14:55:52+00:00",
-  "ko": "",
-  "note": ""
- },
- {
-  "url": "https://arxiv.org/abs/2612.44926",
-  "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T14:34:38+00:00",
   "ko": "",
   "note": ""
  },
