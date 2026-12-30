@@ -333,219 +333,219 @@
   "note": "AI가 영상의 정방향과 역방향을 구분할 때, 영상 압축이 남긴 흔적만으로도 정답을 맞힐 수 있었어요. 연구자들은 그 흔적을 이용할 수 없도록 한 평가 방법을 제안했어요."
  },
  {
-  "url": "https://arxiv.org/abs/2612.45376",
-  "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+  "url": "https://arxiv.org/abs/2612.45945",
+  "title": "Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates",
   "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T18:56:44+00:00",
-  "ko": "RL은 해독될 수 있다: LLM 체크포인트가 실제로 보상받은 것을 보여준다",
-  "note": "강화학습을 거친 AI 모델의 기록이 잘못되거나 사라져도 모델 내부의 가중치 변화를 거꾸로 추적하면 어떤 보상을 받았는지 알아낼 수 있다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45361",
-  "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-28T18:50:34+00:00",
-  "ko": "화학 공간 전반에 걸친 보편적 해밀턴 유동 맵을 이용한 분자 동역학",
-  "note": "단백질이나 분자의 움직임을 시뮬레이션할 때는 아주 짧은 시간 간격을 하나씩 계산해야 해서 시간이 오래 걸려요. 이 연구는 기존의 방대한 데이터로 학습한 단일 모델이 시간 간격을 넓게 잡아도 분자의 복잡한 움직임을 정확히 재현할 수 있다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45359",
-  "title": "A predictive framework for non-stationary change-point detection",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-28T18:49:54+00:00",
-  "ko": "비정상 변화점 검출을 위한 예측 프레임워크",
-  "note": "시간이 흐르면서 상태가 변하는 환경에서 이상 현상을 미리 감지하는 것은 어려운 일이에요. 이 연구는 예측 모델과 구간별 추정을 결합한 방법이 오탐지율을 낮추면서도 변화를 효과적으로 감지할 수 있음을 수학적으로 증명했다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45328",
-  "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-28T18:34:09+00:00",
-  "ko": "AcceleGrad#: 적응형 기하 인식 가속",
-  "note": "신경망을 학습시키는 최적화 도구에서 적응형 방식과 기하학적 구조를 결합하는 새로운 방법을 제안했어요. 이 연구는 이미지 분류와 언어 모델 학습에서 기존 방식보다 더 나은 성능과 속도를 보여주었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45322",
-  "title": "CoDiet: What went wrong? A methodological retrospective",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-28T18:32:30+00:00",
-  "ko": "CoDiet: 무엇이 잘못되었나? 방법론적 회고",
-  "note": "식습관 변화가 건강에 미치는 영향을 맞춤형으로 분석하려던 연구 프로젝트가 초기 설계의 오류로 실패했어요. 이 연구는 관찰 데이터에서 인과관계를 제대로 밝히려면 더 엄격한 가설 설정과 검증 설계가 필요하다고 지적했어요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45316",
-  "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-28T18:27:41+00:00",
-  "ko": "2인용 제로섬 선형 마르코프 게임을 위한 거의 미니맥스 최적 강화학습",
-  "note": "두 플레이어가 경쟁하는 게임 환경에서 선형 함수로 상황을 예측하며 강화학습을 할 때 최적의 성능을 내기 어려웠어요. 이 연구는 미래의 불확실성을 상한선으로 잡아 탐색을 유도하는 새로운 알고리즘이 이론적으로 가장 효율적인 성능을 낸다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.44685",
-  "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
-  "group": "learn",
-  "source": "arXiv",
-  "published": "2026-12-28T11:33:29+00:00",
-  "ko": "ShiftMind: NMR 구조 규명을 위한 듀얼 시스템 강화 학습",
+  "published": "2026-12-29T04:56:02+00:00",
+  "ko": "정규화된 토큰 임베딩 재주입은 높은 학습률에서 트랜스포머 학습을 안정화한다",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44665",
-  "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
+  "url": "https://arxiv.org/abs/2612.45944",
+  "title": "Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting",
   "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T11:20:21+00:00",
-  "ko": "초이온성 고체 전해질 발견을 위한 보정된 불확실성: 멀티모달 사전 학습 모델 기반 체제 라우팅 캐스케이드",
+  "published": "2026-12-29T04:55:27+00:00",
+  "ko": "신경 흐름과 연산자 분할을 통한 현대 신경망의 통합 및 설명",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44648",
-  "title": "FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms",
+  "url": "https://arxiv.org/abs/2612.45937",
+  "title": "Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation",
   "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T11:02:20+00:00",
-  "ko": "FLARE: 드론 군집에서 LLM 선호도로부터 비행 거리 및 보상 추정",
+  "published": "2026-12-29T04:51:46+00:00",
+  "ko": "감독으로서의 스크리닝 테이블: 동시대 반응 벤치마크 및 데이터 효율적 조건 추천",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44646",
-  "title": "Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent",
+  "url": "https://arxiv.org/abs/2612.45930",
+  "title": "Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models",
   "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T11:01:34+00:00",
-  "ko": "투영된 온라인 경사 하강법을 위한 미니맥스 후회와 최적 스텝 사이즈의 유일성",
+  "published": "2026-12-29T04:44:34+00:00",
+  "ko": "임베딩 조율, 토큰 기울이기: 연속 확산 언어 모델을 위한 강화 학습",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44638",
-  "title": "Stability of human review allocation under shared Wasserstein uncertainty",
+  "url": "https://arxiv.org/abs/2612.45916",
+  "title": "Learning spatiotemporal preferences from online travelogues for tourist itinerary planning",
   "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T10:53:11+00:00",
-  "ko": "공유된 바서스타인 불확실성 하에서의 인간 검토 할당 안정성",
+  "published": "2026-12-29T04:29:21+00:00",
+  "ko": "관광객 일정 계획을 위한 온라인 여행기 기반 시공간적 선호도 학습",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.44628",
-  "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+  "url": "https://arxiv.org/abs/2612.45912",
+  "title": "Is Preventing Model Distillation Possible? A Theoretical Perspective",
   "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T10:45:10+00:00",
-  "ko": "GoodRUA: 로봇 사용 에이전트의 효율적인 사후 학습을 위한 실용적인 레시피",
+  "published": "2026-12-29T04:28:15+00:00",
+  "ko": "모델 증류 방지가 가능한가? 이론적 관점",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.45377",
-  "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
-  "group": "robot",
+  "url": "https://arxiv.org/abs/2612.45908",
+  "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+  "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T18:57:20+00:00",
-  "ko": "PodeRUA: 포인팅과 코딩을 통해 소형 VLM을 로봇 사용 에이전트로 전환하기",
-  "note": "로봇이 복잡한 조작 작업을 하려면 눈으로 보는 능력과 손으로 움직이는 능력을 함께 갖추어야 해요. 이 연구는 작은 규모의 시각 언어 모델이 매 순간 직접 파이썬 코드를 작성해 카메라와 로봇을 제어함으로써 기존 모델보다 훨씬 빠르고 정확하게 작업을 수행했다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45358",
-  "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T18:49:14+00:00",
-  "ko": "MimicDuo: 몇 분 만에 일반 휴머노이드 모션 트래킹을 구현하기 위한 공동 설계 미분 가능 물리 및 정책 학습",
-  "note": "휴머노이드 로봇이 다양한 동작을 자연스럽게 따라 하도록 학습시키는 일은 오랜 시간이 걸려요. 이 연구는 짧은 구간의 계산과 전체 동작의 흐름을 함께 고려하는 방식을 통해 단 몇 분 만에 오류 없이 동작 추적 정책을 학습할 수 있었다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45318",
-  "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T18:29:30+00:00",
-  "ko": "ABot-Sim 0: 시뮬레이션 준비 완료된 3D 에셋부터 실세계 로봇 조작까지",
-  "note": "로봇이 다양한 환경과 물체를 다루는 법을 배우려면 많은 데이터가 필요하지만 직접 모으기는 비용이 많이 들어요. 연구진은 가상 환경에서 만든 데이터를 활용해 실제 로봇의 물건 집기 성공률을 높였다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45317",
-  "title": "$η_0$-RL Towards General Embodied Intelligence",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T18:29:10+00:00",
-  "ko": "일반화된 체화 지능을 향한 $\\eta_0$-RL",
-  "note": "다양한 작업과 로봇에 두루 쓰이는 지능형 로봇을 만들기 위해 사람이 직접 시연하는 대신 가상 환경에서 스스로 학습하는 방식을 사용했어요. 연구진은 이 방법으로 여러 가상 시뮬레이터에서 성공률을 크게 높였다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45315",
-  "title": "Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T18:27:09+00:00",
-  "ko": "전신 접촉 기반 조작을 위한 하이브리드 강화학습 및 계획",
-  "note": "로봇이 물체를 온몸으로 다룰 때 물체에 닿지 않는 구간과 닿는 구간을 모두 능숙하게 처리하기는 어려워요. 연구진은 인공지능과 경로 계획 기술을 함께 써서 더 적은 비용으로 시뮬레이션에서 높은 성공률을 달성했다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45266",
-  "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T17:59:54+00:00",
-  "ko": "LARGE-TRE: 대규모 언어 모델 미세 조정과 유전 프로그래밍을 통한 행동 트리의 로봇 작업 계획",
-  "note": "로봇이 복잡한 환경에서 어떤 순서로 일할지 빠르게 계획을 세우기는 쉽지 않아요. 연구진은 언어 모델과 프로그래밍 기법을 합쳐서 단 몇 초 만에 더 알맞은 작업 계획을 만들어 냈다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45239",
-  "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T17:47:35+00:00",
-  "ko": "OmniRUA: 실시간 및 전이중 로봇 사용 에이전트를 위한 통합 모델",
-  "note": "말과 행동을 동시에 처리하는 인공지능은 대화를 주고받을 때 반응이 느려지는 문제가 있어요. 연구진은 음성과 시각 정보를 한 번에 처리하면서도 빠르게 응답하는 새로운 통합 모델을 선보였다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45193",
-  "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T17:25:48+00:00",
-  "ko": "ORA: 개방형 로봇 사용 에이전트를 위한 비계(Scaffolding) 및 행동 추상화에 대한 통제 연구",
-  "note": "공개된 인공지능 모델이 로봇을 자유롭게 조종하려면 어떤 주변 환경과 도구가 필요한지 아직 명확하지 않아요. 연구진은 정밀한 위치 측정 기능과 직접 코딩하는 능력이 있으면 추가 학습 없이도 로봇을 잘 제어할 수 있다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45141",
-  "title": "Feedback Controller Design for Camera-Guided Precision Insertion Task for an Industrial Robot Arm for Robust Performance",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T16:54:47+00:00",
-  "ko": "강건한 성능을 위한 산업용 로봇 팔의 카메라 유도 정밀 삽입 작업을 위한 피드백 제어기 설계",
-  "note": "공장 로봇이 부품을 정확히 끼워 넣을 때 시간이 지나면서 위치가 틀어지면 오류가 발생해요. 연구진은 카메라로 위치를 실시간으로 확인하고 바로잡는 제어 방식을 시뮬레이션에서 검증했다고 해요."
- },
- {
-  "url": "https://arxiv.org/abs/2612.45130",
-  "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
-  "group": "robot",
-  "source": "arXiv",
-  "published": "2026-12-28T16:42:32+00:00",
-  "ko": "S$^2$Ctrl: 비차단 VLA 제어를 위한 투기적 조향",
+  "published": "2026-12-29T04:24:46+00:00",
+  "ko": "ReKey: 비디오 생성을 위한 에이전틱 키프레임 리플렉션 벤치마킹 및 학습",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.45080",
-  "title": "In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing",
-  "group": "robot",
+  "url": "https://arxiv.org/abs/2612.45901",
+  "title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
+  "group": "learn",
   "source": "arXiv",
-  "published": "2026-12-28T16:07:02+00:00",
-  "ko": "우주 정비선 강화학습 로코매니퓰레이션: 시뮬레이션 훈련 및 지상 테스트",
+  "published": "2026-12-29T04:16:43+00:00",
+  "ko": "테트라펩타이드 및 펜타펩타이드 물성 예측을 위한 빠른 대수적 균등 설계 및 데이터 기반 역반응 이중 샘플링",
   "note": ""
  },
  {
-  "url": "https://arxiv.org/abs/2612.45075",
-  "title": "Gamification Is All You Need",
+  "url": "https://arxiv.org/abs/2612.45899",
+  "title": "Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-29T04:16:03+00:00",
+  "ko": "해상도 인식 크기 조절을 통한 솔버 없는 적응형 메시 생성",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45895",
+  "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-29T04:12:24+00:00",
+  "ko": "ClaimPilot: 감사 가능한 헬스케어 청구 이상 조사를 위한 에이전틱 시스템",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45890",
+  "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-29T04:08:45+00:00",
+  "ko": "SQUID: 구조 및 양자장 기반 역분자 디자이너",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45881",
+  "title": "Classical-Quantum Hybrid Support Vector Regression Based on Quantum Regression Loss Function",
+  "group": "learn",
+  "source": "arXiv",
+  "published": "2026-12-29T03:57:44+00:00",
+  "ko": "양자 회귀 손실 함수 기반의 고전-양자 하이브리드 서포트 벡터 회귀",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45925",
+  "title": "Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation",
   "group": "robot",
   "source": "arXiv",
-  "published": "2026-12-28T16:04:28+00:00",
-  "ko": "게이미피케이션이 전부다",
+  "published": "2026-12-29T04:39:50+00:00",
+  "ko": "시각적으로 유사하고 재질이 다른 경우: 로봇 재질 식별 및 조작을 위한 데이터셋",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45884",
+  "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T04:05:12+00:00",
+  "ko": "입체 영상을 이용한 드론 비행 계획용 3차원 실내 공간 사이징",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45878",
+  "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T03:53:30+00:00",
+  "ko": "SchemaRUA: 로봇 사용 에이전트를 위한 모터 스킬 부트스트래핑 및 재부트스트래핑",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45862",
+  "title": "Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T03:35:15+00:00",
+  "ko": "어디서 언제 조율할 것인가: 비전-언어-행동 정책을 위한 학습 없는 이중 공간 가이드",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45861",
+  "title": "A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T03:33:27+00:00",
+  "ko": "내강 내비게이션을 위한 체현된 접촉 센싱 기능을 갖춘 유압식 로봇 카테터",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45830",
+  "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T03:02:20+00:00",
+  "ko": "LongcheerVLA-1: 비전-언어-행동 사전 학습을 위한 시선 정규화 교차 타워 조건화",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45801",
+  "title": "When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T02:37:09+00:00",
+  "ko": "로봇 계획은 언제 변경되어야 하는가? 언어 모델에서의 안전성 판단 및 행동 변화",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45777",
+  "title": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T02:10:23+00:00",
+  "ko": "SurfInst-GS: 경량 의미 정제 및 다중 평면 편집을 갖춘 표면 정렬 대조 인스턴스 가우스 스플래팅 SLAM",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45721",
+  "title": "Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-29T00:56:08+00:00",
+  "ko": "춤의 어떤 부분을 변경해야 하는가? 휴머노이드 댄싱을 위한 이벤트 보존 전신 제어",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45610",
+  "title": "Can Large Language Models Directly Construct Neural Robot Policies?",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-28T22:12:23+00:00",
+  "ko": "대형 언어 모델이 신경망 로봇 정책을 직접 구축할 수 있는가?",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45594",
+  "title": "EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-28T21:52:41+00:00",
+  "ko": "EmoLo: 저비용 이족 보행 로봇에서의 단일 정책 강화 학습을 통한 감성 영감 표현형 보행",
+  "note": ""
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.45578",
+  "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+  "group": "robot",
+  "source": "arXiv",
+  "published": "2026-12-28T21:28:45+00:00",
+  "ko": "MapNavBench: 맵-투-월드 갭 환경에서 비전-언어 모델을 이용한 내비게이션 진단",
   "note": ""
  },
  {
