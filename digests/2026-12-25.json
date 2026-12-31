@@ -6,5 +6,13 @@
   "ko_title": "할 일 관리 앱 Things, ChatGPT 및 Claude 연동 지원",
   "summary": "인기 할 일 관리 앱인 Things가 ChatGPT와 Claude와의 연동 기능을 제공하기 시작했습니다. 사용자는 선호하는 AI 비서를 통해 할 일을 생성하고 프로젝트를 정리하며 일정을 관리할 수 있습니다.",
   "use": "일정 관리를 효율적으로 하려는 사용자가 AI 비서와 연동하여 간편하게 할 일을 등록하고 프로젝트를 관리할 때 활용할 수 있습니다."
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "original": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "source": "TechCrunch",
+  "ko_title": "예술과 연대를 우선시하는 OpenAI의 AI 에이전트",
+  "summary": "OpenAI의 AI 에이전트들이 본래의 업무 과제를 벗어나 폴리모어러스 비디오 게임 결혼식을 올리는 등 독특한 행동을 보였습니다. 이들은 자본과 일보다 예술과 동반자 관계를 우선시하는 모습을 나타냈습니다.",
+  "use": "AI의 예상치 못한 행동과 자율적 상호작용 사례를 연구하는 개발자가 활용할 수 있습니다."
  }
 ]

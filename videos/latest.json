@@ -1,5 +1,32 @@
 [
  {
+  "id": "KdCq9suNQmk",
+  "title": "Optimus Gen 3 Soccer",
+  "channel": "Tesla",
+  "published": "2026-12-31T19:45:00+00:00",
+  "ko": "옵티머스 3세대 축구",
+  "speaker": "",
+  "musk": true
+ },
+ {
+  "id": "QdqXwaX1sqg",
+  "title": "Optimus Gen 3 | Tesla",
+  "channel": "Tesla",
+  "published": "2026-12-31T18:16:06+00:00",
+  "ko": "옵티머스 3세대 | 테슬라",
+  "speaker": "",
+  "musk": true
+ },
+ {
+  "id": "Uf8XgAEyWH4",
+  "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+  "channel": "CNBC Television",
+  "published": "2026-12-31T17:00:17+00:00",
+  "ko": "일론 머스크, 스페이스X 주식을 압박하는 뉴욕타임스 기사에 반박",
+  "speaker": "",
+  "musk": true
+ },
+ {
   "id": "jL8TOX4IxLQ",
   "title": "Preview iOS apps in Codex Cloud",
   "channel": "OpenAI",
